@@ -1,0 +1,12 @@
+# MADADESK — redirection de langue (une seule fois, uniquement sur la page d'accueil)
+# Un visiteur dont le navigateur est en anglais et qui n'a pas encore choisi de langue
+# est envoyé vers /en/. Son choix est mémorisé 6 mois (cookie "lang").
+# Les robots (Google) n'envoient pas d'en-tête de langue : ils voient les deux versions.
+RewriteEngine On
+RewriteCond %{REQUEST_URI} ^/$
+RewriteCond %{HTTP_COOKIE} !(^|;\s*)lang=
+RewriteCond %{HTTP:Accept-Language} ^en [NC]
+RewriteRule ^$ /en/ [R=302,L,CO=lang:en:.madadesk.agency:259200:/]
+
+# Pages sans extension
+DirectoryIndex index.html
