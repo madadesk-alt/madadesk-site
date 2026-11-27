@@ -1,5 +1,5 @@
 import os
-BASE="/home/claude/madadesk"
+import pathlib; BASE=str(pathlib.Path(__file__).resolve().parent.parent)
 def ph(t): return f'<span class="ph">[{t}]</span>'
 TPL='''<!DOCTYPE html>
 <html lang="fr">
@@ -52,7 +52,7 @@ TPL='''<!DOCTYPE html>
 <header><div class="wrap"><a class="logo" href="/">mada<span>desk</span></a><a class="back" href="/">Retour à l'accueil</a></div></header>
 <main><div class="wrap">
 <h1>{title}</h1>
-<p class="updated">Dernière mise à jour : 26 novembre 2026</p>
+<p class="updated">Dernière mise à jour : 27 novembre 2026</p>
 {body}
 </div></main>
 <footer><div class="wrap"><span>© 2026 MADADESK</span><nav aria-label="Informations légales">
@@ -93,7 +93,7 @@ conf=f'''<p>Cette page explique quelles informations MADADESK collecte via ce si
 <p>Quand vous remplissez le formulaire de demande d'audit, nous recevons :</p>
 <ul><li>votre nom ;</li><li>votre adresse email ;</li><li>le message que vous écrivez, y compris les tâches cochées sur la page.</li></ul>
 <p>Si vous nous écrivez directement par email, nous recevons votre adresse et le contenu de votre message.</p>
-<p>Nous ne collectons pas d'autres informations personnelles par ce site. {ph("Si vous ajoutez plus tard Google Analytics, Google Tag Manager ou un pixel publicitaire : le mentionner ici et installer un bandeau de consentement aux cookies")}</p>
+<p>Si vous l'acceptez dans le bandeau affiché à votre première visite, nous mesurons aussi la fréquentation du site avec Google Analytics (voir « Cookies » ci-dessous). Nous ne collectons pas d'autres informations personnelles par ce site.</p>
 <h2>Pourquoi nous les utilisons</h2>
 <ul><li>Répondre à votre demande et réaliser l'audit gratuit.</li><li>Si vous devenez client : assurer le suivi de la collaboration et la facturation.</li></ul>
 <p>Nous ne vendons pas vos données, nous ne les louons pas et nous ne les utilisons pas pour de la publicité. Pour les personnes situées dans l'UE, la base légale est votre demande (mesures précontractuelles) puis l'exécution du contrat.</p>
@@ -105,7 +105,7 @@ conf=f'''<p>Cette page explique quelles informations MADADESK collecte via ce si
 <p>Vous pouvez à tout moment demander à consulter, corriger ou supprimer vos données, ou vous opposer à leur utilisation. Écrivez-nous à <a href="mailto:contact@madadesk.agency">contact@madadesk.agency</a>. Nous répondons dans un délai d'un mois au plus.</p>
 <p>Si vous êtes situé dans l'Union européenne, vous pouvez aussi déposer une réclamation auprès de l'autorité de protection des données de votre pays (en France : la CNIL, <a href="https://www.cnil.fr">cnil.fr</a>).</p>
 <h2>Cookies</h2>
-<p>Ce site n'utilise pas de cookies de suivi ou publicitaires. Il enregistre un seul cookie pour mémoriser votre choix de langue (FR ou EN) pendant 6 mois. La police d'écriture est chargée depuis Google Fonts {ph("à retirer quand la police sera hébergée sur le site")}.</p>
+<p>Ce site n'utilise aucun cookie publicitaire. Il enregistre un cookie pour mémoriser votre choix de langue (FR ou EN) pendant 6 mois, et votre choix dans le bandeau de consentement est gardé dans votre navigateur. Si vous acceptez la mesure d'audience, Google Analytics (Google Ireland Ltd) dépose des cookies pour compter les visites et les pages vues, de façon statistique. Si vous refusez, aucun cookie Google Analytics n'est déposé. Pour changer d'avis, effacez les données de ce site dans votre navigateur : le bandeau s'affichera de nouveau. La police d'écriture est chargée depuis Google Fonts {ph("à retirer quand la police sera hébergée sur le site")}.</p>
 <h2>Sécurité</h2>
 <p>Le site est servi en HTTPS. Les échanges liés à une collaboration sont encadrés par un contrat de confidentialité signé.</p>'''
 
@@ -153,7 +153,7 @@ print("ok")
 # ================= English versions =================
 TPL_EN = (TPL.replace('<html lang="fr">','<html lang="en">')
   .replace('https://madadesk.agency/{slug}/','https://madadesk.agency/en/{slug}/')
-  .replace('Dernière mise à jour : 26 novembre 2026','Last updated: 26 November 2026')
+  .replace('Dernière mise à jour : 27 novembre 2026','Last updated: 27 November 2026')
   .replace('<a class="logo" href="/">','<a class="logo" href="/en/">')
   .replace('<a class="back" href="/">Retour à l\'accueil</a>','<a class="back" href="/en/">Back to home</a>')
   .replace('aria-label="Informations légales"','aria-label="Legal information"')
@@ -189,7 +189,7 @@ privacy_en=f'''<p>This page explains what information MADADESK collects through 
 <p>When you fill in the audit request form, we receive:</p>
 <ul><li>your name;</li><li>your email address;</li><li>the message you write, including the tasks you ticked on the page.</li></ul>
 <p>If you email us directly, we receive your address and the content of your message.</p>
-<p>We collect no other personal information through this website. {ph("If you later add Google Analytics, Google Tag Manager or an ad pixel: mention it here and add a cookie consent banner")}</p>
+<p>If you agree in the banner shown on your first visit, we also measure site traffic with Google Analytics (see "Cookies" below). We collect no other personal information through this website.</p>
 <h2>Why we use it</h2>
 <ul><li>To answer your request and carry out the free audit.</li><li>If you become a client: to run the engagement and handle invoicing.</li></ul>
 <p>We don't sell or rent your data, and we don't use it for advertising. For people in the EU, the legal basis is your request (pre-contractual steps), then performance of the contract.</p>
@@ -201,7 +201,7 @@ privacy_en=f'''<p>This page explains what information MADADESK collects through 
 <p>You can ask at any time to see, correct or delete your data, or object to its use. Email <a href="mailto:contact@madadesk.agency">contact@madadesk.agency</a>. We reply within one month at most.</p>
 <p>If you are in the European Union, you can also complain to your country's data protection authority.</p>
 <h2>Cookies</h2>
-<p>This website uses no tracking or advertising cookies. It stores a single cookie to remember your language choice (FR or EN) for 6 months. The font is loaded from Google Fonts {ph("remove once the font is hosted on the site")}.</p>
+<p>This website uses no advertising cookies. It stores a cookie to remember your language choice (FR or EN) for 6 months, and your choice in the consent banner is kept in your browser. If you accept audience measurement, Google Analytics (Google Ireland Ltd) sets cookies to count visits and page views statistically. If you decline, no Google Analytics cookie is set. To change your mind, clear this site's data in your browser and the banner will appear again. The font is loaded from Google Fonts {ph("remove once the font is hosted on the site")}.</p>
 <h2>Security</h2>
 <p>The website is served over HTTPS. Work carried out for clients is covered by a signed NDA.</p>'''
 terms_en=f'''<p>These terms of sale apply to all services provided by MADADESK. Placing an order means accepting them.</p>
