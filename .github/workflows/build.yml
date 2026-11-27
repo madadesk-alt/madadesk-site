@@ -1,0 +1,33 @@
+name: Générer le site
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'tools/**'
+      - 'index.html'
+      - '.github/workflows/build.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Générer les pages
+        run: |
+          python3 tools/legal.py
+          python3 tools/build_pages.py
+          python3 tools/build_en.py
+          python3 tools/build_blog.py
+          python3 tools/analytics.py
+      - name: Enregistrer les pages générées
+        run: |
+          git config user.name "madadesk-bot"
+          git config user.email "madadesk@gmail.com"
+          git add -A
+          git diff --cached --quiet || git commit -m "Pages régénérées automatiquement"
+          git push
