@@ -2,6 +2,61 @@
 # body : HTML simple (h2, p, ul, li, a, strong). Le générateur ajoute le reste.
 POSTS = [
  dict(
+  slug="assistante-virtuelle-freelance-ou-madadesk",
+  date="2026-11-28",
+  title="Assistante virtuelle freelance ou assistant MADADESK : ce qui change vraiment",
+  seo_title="Assistante virtuelle freelance ou assistant MADADESK : les différences | MADADESK",
+  desc="Assistante virtuelle indépendante, plateforme de freelances ou assistant supervisé avec l'IA : les différences de fonctionnement, de prix et de fiabilité, et comment choisir.",
+  intro="Vous avez décidé de déléguer. Bonne nouvelle. Reste à savoir à qui. Entre l'assistante virtuelle indépendante trouvée sur LinkedIn, les plateformes de freelances et les agences comme la nôtre, on s'y perd vite. On va essayer d'être justes, y compris sur les cas où une freelance sera un meilleur choix que nous.",
+  service=("/assistant-virtuel/", "Voir notre offre d'assistant virtuel"),
+  body="""
+<h2>L'assistante virtuelle « classique », comment ça marche</h2>
+<p>Le plus souvent, c'est une indépendante qui travaille pour plusieurs clients à la fois. Vous la payez à l'heure ou au forfait d'heures. Elle a ses méthodes, ses outils, ses horaires.</p>
+<p>Quand ça se passe bien, c'est vraiment bien. Vous avez une personne de confiance qui connaît votre activité et qui finit par anticiper. Beaucoup de dirigeants travaillent avec la même assistante depuis des années et ne changeraient pour rien au monde.</p>
+<p>Mais il y a quelques limites qu'on découvre en général après coup :</p>
+<ul>
+<li><strong>Les heures qui défilent.</strong> Au taux horaire, chaque petite demande compte. On finit par hésiter à envoyer une tâche « parce que ça va prendre une heure ».</li>
+<li><strong>Les vacances et les arrêts maladie.</strong> Quand elle n'est pas là, personne ne prend le relais. C'est normal, elle est seule, mais vos emails, eux, continuent d'arriver.</li>
+<li><strong>Le plafond de temps.</strong> Elle a d'autres clients. Si votre volume double d'un coup, elle ne pourra pas forcément suivre.</li>
+<li><strong>Tout repose sur une personne.</strong> Si elle arrête son activité, vous repartez de zéro, avec tout ce qu'elle savait de vos dossiers.</li>
+</ul>
+
+<h2>Ce que nous faisons différemment</h2>
+<p>Chez MADADESK, vous avez aussi une personne dédiée, toujours la même. Ça, on n'y touche pas : c'est ce qui marche dans le modèle classique. Ce qui change, c'est tout ce qu'il y a autour.</p>
+<p><strong>Un abonnement par mission, pas des heures.</strong> Vous payez une formule mensuelle selon les tâches et le volume, à partir de 300 € par mois. Vous n'avez pas à compter chaque demande, et votre budget reste le même d'un mois sur l'autre.</p>
+<p><strong>L'IA pour aller plus vite, une personne pour vérifier.</strong> Votre assistant s'appuie sur des outils d'IA pour trier, préparer des brouillons, faire des recherches. Mais rien ne part sans avoir été relu. On ne vous vend pas un robot, et on ne fait pas semblant de tout faire à la main non plus.</p>
+<p><strong>Un cadre écrit dès le départ.</strong> Avant de commencer, on liste avec vous les tâches, les règles à suivre et les accès nécessaires. Ce n'est pas de la paperasse : c'est ce qui permet de ne pas tout réexpliquer à chaque fois.</p>
+<p><strong>Un point écrit régulier</strong> sur ce qui a été fait. Vous savez où on en est sans avoir à demander.</p>
+<p><strong>Sans engagement minimum.</strong> Si ça ne vous convient pas, vous arrêtez.</p>
+
+<h2>Ce qui peut ne pas vous convenir chez nous</h2>
+<p>Autant le dire franchement. Chez nous, tout se fait par écrit : email, WhatsApp, Slack, Notion. Pas d'appel, pas de visio. Pour beaucoup de dirigeants, c'est un soulagement. Mais si vous aimez faire le point au téléphone tous les matins, une assistante indépendante sera sans doute plus à votre goût.</p>
+<p>Même chose si votre besoin est très ponctuel, quelques heures par mois de temps en temps : un forfait d'heures chez une freelance peut revenir moins cher qu'un abonnement.</p>
+
+<h2>En résumé</h2>
+<ul>
+<li><strong>Freelance au taux horaire</strong> : idéal pour un besoin léger et irrégulier, ou si vous tenez au contact par téléphone. Attention aux absences et aux heures qui s'additionnent.</li>
+<li><strong>Plateformes de freelances</strong> : rapide pour trouver quelqu'un, mais c'est à vous de tester, de former et de contrôler. Et la qualité varie beaucoup d'une personne à l'autre.</li>
+<li><strong>MADADESK</strong> : pour un besoin régulier, avec un budget fixe, une personne dédiée qui s'appuie sur l'IA, et une relecture avant chaque envoi.</li>
+</ul>
+
+<h2>Quelques questions à poser, à nous comme aux autres</h2>
+<ol>
+<li>Qui fait le travail si mon assistante est absente ?</li>
+<li>Comment est calculé le prix, et que se passe-t-il si mon volume augmente ?</li>
+<li>Y a-t-il un engagement minimum ?</li>
+<li>Comment mes accès et mes données sont-ils protégés ? Y a-t-il un contrat de confidentialité ?</li>
+<li>Est-ce que vous utilisez l'IA, et qui relit avant l'envoi ?</li>
+</ol>
+<p>Si les réponses sont floues, c'est déjà une réponse.</p>
+""",
+  faq=[
+   ("Une assistante virtuelle freelance coûte-t-elle moins cher ?", "Pour quelques heures par mois, souvent oui. Pour un besoin régulier, un abonnement fixe évite les mauvaises surprises et le décompte des heures."),
+   ("Est-ce que je parle à un robot chez MADADESK ?", "Non. Vous avez une personne dédiée, toujours la même. Elle utilise des outils d'IA pour aller plus vite et relit tout avant l'envoi."),
+   ("Puis-je passer d'une freelance à MADADESK sans tout perdre ?", "Oui. Lors du cadrage, on reprend vos règles, vos modèles et vos accès pour démarrer là où votre ancienne organisation s'était arrêtée."),
+  ],
+ ),
+ dict(
   slug="repondre-voyageurs-24h-24",
   date="2026-11-27",
   title="Agence de voyage : répondre à vos voyageurs 24 h/24 sans recruter",
