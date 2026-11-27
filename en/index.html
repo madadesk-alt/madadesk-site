@@ -836,7 +836,7 @@ figure{ margin:0; }
 (function(){
   var en=(document.documentElement.lang||"").indexOf("en")===0;
   var T=en?{t:'We use Google Analytics to count visits and improve the site, only if you agree. No advertising cookies. <a href="/en/privacy/" style="color:#9fe3e8">Privacy</a>',y:"Accept",n:"Decline"}
-          :{t:'Nous utilisons Google Analytics pour mesurer les visites et améliorer le site, seulement si vous l\'acceptez. Aucun cookie publicitaire. <a href="/confidentialite/" style="color:#9fe3e8">Confidentialité</a>',y:"Accepter",n:"Refuser"};
+          :{t:'Nous utilisons Google Analytics pour mesurer les visites et améliorer le site, seulement si vous l\'acceptez. Aucun cookie publicitaire. <a href="/en/privacy/" style="color:#9fe3e8">Confidentiality</a>',y:"Accepter",n:"Refuser"};
   var c=null;try{c=localStorage.getItem("md_consent");}catch(e){}
   if(c) return;
   var box=document.getElementById("md-consent");
