@@ -2,6 +2,99 @@
 # body : HTML simple (h2, p, ul, li, a, strong). Le générateur ajoute le reste.
 POSTS = [
  dict(
+  slug="repondre-voyageurs-24h-24",
+  date="2026-11-27",
+  title="Agence de voyage : répondre à vos voyageurs 24 h/24 sans recruter",
+  seo_title="Agence de voyage : répondre aux voyageurs 24 h/24 sans recruter | MADADESK",
+  desc="Demandes de devis le soir, voyageurs bloqués à l'autre bout du monde, questions le dimanche : comment une agence de voyage peut répondre à toute heure sans embaucher.",
+  intro="Il est 22 h 40, un mardi. Un couple qui hésite entre la Crète et les Pouilles vous envoie une demande de devis. Le lendemain à 9 h, quand vous ouvrez votre boîte mail, ils ont déjà réservé ailleurs. Ça vous est sûrement déjà arrivé.",
+  service=("/support-client/", "Voir notre offre de support client"),
+  body="""
+<h2>Vos clients ne voyagent pas aux heures de bureau</h2>
+<p>Et ils ne préparent pas leurs vacances aux heures de bureau non plus. On rêve de voyage le soir, sur le canapé, ou le dimanche après-midi. C'est à ce moment-là que les demandes tombent.</p>
+<p>Et puis il y a ceux qui sont déjà partis. Un vol annulé à Bangkok, un chauffeur qui n'est pas là à l'aéroport de Marrakech, un hôtel qui « ne trouve pas la réservation ». Ces messages-là n'attendent pas lundi matin. Un voyageur sans réponse pendant trois heures, c'est presque à coup sûr un avis à une étoile en rentrant.</p>
+
+<h2>D'abord, regardez ce que vous recevez vraiment</h2>
+<p>Avant de chercher une solution, prenez une heure pour relire les messages du mois dernier. Vous verrez qu'ils rentrent à peu près tous dans trois cases :</p>
+<ul>
+<li><strong>Les questions pratiques.</strong> Passeport ou carte d'identité, ce qui est inclus, le poids des bagages… Ce sont toujours les mêmes, et vous connaissez la réponse par cœur.</li>
+<li><strong>Les demandes commerciales.</strong> Un devis, une dispo, un changement de dates. Pas besoin de tout boucler le soir même, mais il faut que le client sache qu'on s'occupe de lui.</li>
+<li><strong>Les urgences en voyage.</strong> Là, il faut quelqu'un de joignable, et une procédure claire.</li>
+</ul>
+<p>En général, la première case est de loin la plus grosse. Et c'est justement celle qui peut se gérer sans vous.</p>
+
+<h2>Les solutions qu'on voit le plus souvent</h2>
+<p><strong>Le message d'absence automatique.</strong> Ça ne coûte rien et ça rassure un peu. Mais soyons honnêtes : le client attend quand même jusqu'au lendemain.</p>
+<p><strong>Le chatbot.</strong> Pratique pour les horaires et les formalités. Beaucoup moins pour un devis sur mesure, et franchement risqué pour un voyageur coincé quelque part. Une réponse à côté de la plaque dans ce cas-là, c'est pire que pas de réponse.</p>
+<p><strong>La permanence en interne.</strong> Ça marche… jusqu'au jour où toute l'équipe en a marre d'avoir le téléphone pro sur la table de nuit. Dans une petite agence, ça finit souvent par retomber sur le gérant.</p>
+<p><strong>Le support externalisé.</strong> Une équipe répond dans vos outils, sous votre nom, en suivant vos règles, et vous fait remonter ce qui demande une vraie décision. C'est ce que nous faisons, donc on n'est pas tout à fait neutres. Mais c'est aussi la seule option qui couvre les trois cases sans vous épuiser.</p>
+
+<h2>Ce qu'il faut préparer (quelle que soit la solution)</h2>
+<p>C'est la partie la moins drôle, mais c'est elle qui fait la différence :</p>
+<ul>
+<li>une fiche par circuit ou par produit : ce qui est compris, les conditions d'annulation, les formalités, le point de rendez-vous ;</li>
+<li>des réponses types pour vos quinze questions les plus fréquentes. Pas des copier-coller tout faits, plutôt une base qu'on adapte à chaque client ;</li>
+<li>une procédure d'urgence écrite : qui appeler sur place, ce qu'on peut décider sans vous, et à partir de quand on a le droit de vous réveiller ;</li>
+<li>vos règles commerciales : ce qu'on peut promettre dans un premier message (« vous aurez votre devis détaillé demain avant midi », par exemple) et ce qui reste chez vous, comme les remises.</li>
+</ul>
+
+<h2>Et le soir, le week-end, concrètement ?</h2>
+<p>Chez MADADESK, l'équipe est à Madagascar. Le décalage avec la France n'est que d'une à deux heures selon la saison, et tout le monde y parle français. On organise donc des créneaux le soir et le week-end, à l'heure française, pour que les messages ne restent pas en plan. Les demandes de devis reçoivent une réponse dans la foulée, les urgences suivent votre procédure, et le matin vous trouvez un petit récap de ce qui s'est passé.</p>
+
+<h2>Pour démarrer sans tout chambouler</h2>
+<p>Pas besoin d'un grand projet. Commencez par trier les messages d'un mois, notez les heures où ils restent le plus longtemps sans réponse, et rédigez les fiches de vos deux ou trois circuits phares. Ensuite, testez une couverture du soir pendant un mois et comparez. Les chiffres parlent d'eux-mêmes, ou pas, et dans ce cas vous aurez au moins appris quelque chose sur vos clients.</p>
+""",
+  faq=[
+   ("Mes clients sauront-ils qu'ils ne parlent pas directement à l'agence ?", "Pas forcément. Les réponses partent de votre boîte mail, de votre WhatsApp ou de votre chat, sous votre nom et dans votre ton."),
+   ("Qui gère les urgences pendant le voyage ?", "C'est vous qui fixez la procédure : ce que l'équipe peut régler seule, quels prestataires appeler, et à partir de quand on vous prévient."),
+   ("Faut-il changer d'outils ?", "Non. On travaille dans ce que vous utilisez déjà : email, WhatsApp, Messenger, logiciel de réservation."),
+  ],
+ ),
+ dict(
+  slug="repondre-avis-negatifs-tourisme",
+  date="2026-11-27",
+  title="Répondre aux avis négatifs sur Google et TripAdvisor : la méthode pour les professionnels du tourisme",
+  seo_title="Répondre aux avis négatifs (Google, TripAdvisor) : méthode tourisme | MADADESK",
+  desc="Comment répondre à un avis négatif quand on est agence de voyage, tour-opérateur ou hébergeur : les règles, une structure de réponse simple et les erreurs à éviter.",
+  intro="Une étoile. « Transfert en retard, personne pour répondre au téléphone, vacances gâchées dès le premier jour. » Ça pique, surtout quand on sait que le reste du séjour s'est bien passé. La première envie, c'est de répondre tout de suite pour rétablir la vérité. Attendez un peu.",
+  service=("/support-client/", "Voir notre offre de support client"),
+  body="""
+<h2>Votre réponse n'est pas vraiment pour le client mécontent</h2>
+<p>C'est le point qu'on oublie le plus souvent. Le client qui a laissé l'avis, vous ne le ferez peut-être pas changer d'avis. Mais des dizaines de personnes qui hésitent entre vous et une autre agence vont lire votre réponse. C'est à elles que vous écrivez.</p>
+<p>Un avis négatif sans réponse donne l'impression que personne ne s'en soucie. Une réponse agacée, c'est encore pire. Une réponse calme et précise, en revanche, peut presque jouer en votre faveur.</p>
+
+<h2>Une trame simple, en quatre temps</h2>
+<p><strong>1. Remercier et reconnaître le problème.</strong> Sans « nous sommes navrés de l'expérience que vous avez pu ressentir » : ça ne veut rien dire. Plutôt : « Merci d'avoir pris le temps d'écrire. Le transfert de l'aéroport aurait dû être là à votre arrivée, et il ne l'était pas. »</p>
+<p><strong>2. Donner un peu de contexte, si ça aide.</strong> Une phrase, pas plus. Et sans jamais renvoyer la faute sur le client.</p>
+<p><strong>3. Dire ce que vous avez changé.</strong> « On a revu l'organisation des transferts avec notre partenaire sur place. » C'est cette phrase que les futurs clients retiennent.</p>
+<p><strong>4. Proposer d'en parler en privé.</strong> Un email ou un numéro direct. Les questions de remboursement ou de geste commercial se règlent là, pas en public.</p>
+
+<h2>Ce qu'il vaut mieux éviter</h2>
+<ul>
+<li>Répondre le soir même, encore énervé. Laissez passer une nuit, relisez, et faites relire si possible.</li>
+<li>Contester chaque point un par un. Même si vous avez raison sur tout, de l'extérieur ça ressemble à une dispute.</li>
+<li>Coller la même réponse sous tous les avis. Les lecteurs le remarquent tout de suite.</li>
+<li>Donner des détails sur la réservation ou sur le client. Ses données ne regardent personne.</li>
+<li>Annoncer un dédommagement en public : vous risquez de recevoir d'autres demandes du même genre.</li>
+</ul>
+
+<h2>Et quand l'avis est carrément faux ?</h2>
+<p>Ça arrive : quelqu'un qui n'a jamais voyagé avec vous, un concurrent un peu trop zélé, un message plein d'insultes. Google et TripAdvisor ont chacun une procédure de signalement, utilisez-la. En attendant que la plateforme tranche, une réponse courte et neutre suffit, du genre : « Nous ne retrouvons aucune réservation à ce nom. Pouvez-vous nous écrire directement pour qu'on vérifie ensemble ? »</p>
+
+<h2>Répondez aussi aux bons avis</h2>
+<p>On n'y pense pas toujours, mais ça compte. Un petit mot qui reprend un détail du voyage (« ravis que la journée en pirogue vous ait plu ! ») montre qu'il y a de vraies personnes derrière l'agence. Et ça rend vos réponses aux avis négatifs plus crédibles.</p>
+
+<h2>S'organiser pour ne pas se laisser déborder</h2>
+<p>Activez les alertes de nouveaux avis sur Google Business Profile et sur TripAdvisor. Fixez-vous une règle simple, par exemple une réponse sous 48 heures. Gardez trois ou quatre trames selon les problèmes qui reviennent (transfert, hébergement, guide, remboursement), mais personnalisez-les à chaque fois.</p>
+<p>Et une fois par mois, relisez tout d'un coup. Si le même sujet revient trois fois, ce n'est plus un avis à gérer : c'est quelque chose à corriger dans le voyage lui-même.</p>
+""",
+  faq=[
+   ("Combien de temps attendre avant de répondre à un avis négatif ?", "Assez pour répondre à froid, pas trop pour ne pas avoir l'air de l'ignorer. Dans les 48 heures, c'est un bon repère."),
+   ("Peut-on faire supprimer un avis négatif ?", "Seulement s'il enfreint les règles de la plateforme : faux client, insultes, données personnelles. Un avis négatif mais sincère reste en ligne, et votre réponse est alors votre meilleur outil."),
+   ("Faut-il répondre en anglais à un avis en anglais ?", "Oui, répondez dans la langue de l'avis. Vos futurs clients étrangers liront aussi votre réponse."),
+  ],
+ ),
+ dict(
   slug="externaliser-service-client",
   date="2026-11-27",
   title="Externaliser son service client : avantages, risques et comment bien s'y prendre",
