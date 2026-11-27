@@ -4,6 +4,14 @@ root = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(root / 'tools'))
 from blog import POSTS
 
+# Menu de l'accueil : Blog entre Formules et FAQ
+_blog = '        <a href="/blog/">Blog</a>\n'
+_form = '        <a href="#formules">Formules</a>\n'
+_idx = (root / 'index.html').read_text(encoding='utf-8')
+if _blog in _idx and _form + _blog not in _idx:
+    _idx = _idx.replace(_blog, '', 1).replace(_form, _form + _blog, 1)
+    (root / 'index.html').write_text(_idx, encoding='utf-8')
+
 home = (root / 'index.html').read_text(encoding='utf-8')
 css = re.search(r'<style>.*?</style>', home, re.S).group(0)
 css = css.replace('</style>', '''
@@ -65,7 +73,9 @@ HEAD = '''<!DOCTYPE html>
       <nav class="nav" aria-label="Navigation">
         <a href="/assistant-virtuel/">Assistant virtuel</a>
         <a href="/support-client/">Support client</a>
+        <a href="/#formules">Formules</a>
         <a href="/blog/"{blog_current}>Blog</a>
+        <a href="/#faq">FAQ</a>
       </nav>
       <a class="btn btn-primary" href="/#rdv">Demander mon audit gratuit</a>
     </div>
