@@ -3,6 +3,12 @@ import re, json, html, pathlib, sys
 root = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(root / 'tools'))
 from blog import POSTS
+import importlib.util
+# Articles supplémentaires : un fichier par article dans tools/posts/ (variable POST)
+for _f in sorted((root / 'tools' / 'posts').glob('*.py')):
+    _spec = importlib.util.spec_from_file_location(_f.stem.replace('-', '_'), _f)
+    _m = importlib.util.module_from_spec(_spec); _spec.loader.exec_module(_m)
+    POSTS = POSTS + [_m.POST]
 
 # Menu de l'accueil : Blog entre Formules et FAQ
 _blog = '        <a href="/blog/">Blog</a>\n'
