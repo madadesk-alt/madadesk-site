@@ -1,12 +1,25 @@
 # MADADESK
 
-> MADADESK est une micro-agence basée à Madagascar qui prend en charge le support client et les tâches répétitives des entreprises francophones. L'IA prépare le travail, une personne de l'équipe vérifie avant chaque envoi.
+> Micro-agence d'automatisation IA basée à Madagascar. Nous prenons en charge les tâches répétitives de service client, community management et back-office des entreprises : les outils IA préparent le travail, une personne de l'équipe relit avant chaque envoi. Intervention à distance.
 
-- Clients : dirigeants, PME, indépendants, boutiques en ligne, agences de voyage, conciergeries.
-- Langues : français, anglais, espagnol, italien.
-- Fonctionnement : tout par écrit (email, WhatsApp, Slack, Notion), sans appel ni visio. Audit gratuit et sans engagement par formulaire, réponse en moins de 24 h.
-- Tarifs : abonnement mensuel sans engagement minimum. Starter 300 € par mois, Growth 500 € par mois, Enterprise sur devis.
-- Contact : contact@madadesk.agency
+## Faits
+
+- Créée en 2019.
+- Tarifs : Starter 300 EUR/mois, Growth 500 EUR/mois, Enterprise sur devis.
+- Sans engagement de durée.
+- Audit initial gratuit, par formulaire, réponse sous 24 h.
+- Aucune réponse client n'est envoyée sans relecture humaine.
+- Contrat de confidentialité signé avant tout accès aux outils et aux données du client.
+- Langues de travail : français, anglais, espagnol, italien.
+- Fonctionnement entièrement par écrit (email, WhatsApp, Slack, Notion), sans appel ni visio.
+- Limite assumée : les décisions qui demandent un jugement au cas par cas sont renvoyées au client.
+- Clients types : dirigeants, PME, indépendants, boutiques en ligne, agences de voyage, conciergeries.
+
+## Pages principales
+
+- [Accueil : méthode, formules et FAQ](https://madadesk.agency/)
+- [Formules et tarifs](https://madadesk.agency/#formules)
+- [FAQ](https://madadesk.agency/#faq)
 
 ## Services
 
@@ -31,6 +44,10 @@
 - [Répondre aux avis négatifs sur Google et TripAdvisor : la méthode pour les professionnels du tourisme](https://madadesk.agency/blog/repondre-avis-negatifs-tourisme/)
 - [Externaliser son service client : avantages, risques et comment bien s'y prendre](https://madadesk.agency/blog/externaliser-service-client/)
 - [Combien coûte un assistant virtuel ? Les modes de tarification expliqués](https://madadesk.agency/blog/combien-coute-un-assistant-virtuel/)
+
+## Contact
+
+contact@madadesk.agency
 
 ## Informations
 
