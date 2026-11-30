@@ -1,0 +1,40 @@
+# MADADESK
+
+> MADADESK est une micro-agence basée à Madagascar qui prend en charge le support client et les tâches répétitives des entreprises francophones. L'IA prépare le travail, une personne de l'équipe vérifie avant chaque envoi.
+
+- Clients : dirigeants, PME, indépendants, boutiques en ligne, agences de voyage, conciergeries.
+- Langues : français, anglais, espagnol, italien.
+- Fonctionnement : tout par écrit (email, WhatsApp, Slack, Notion), sans appel ni visio. Audit gratuit et sans engagement par formulaire, réponse en moins de 24 h.
+- Tarifs : abonnement mensuel sans engagement minimum. Starter 300 € par mois, Growth 500 € par mois, Enterprise sur devis.
+- Contact : contact@madadesk.agency
+
+## Services
+
+- [Assistant virtuel](https://madadesk.agency/assistant-virtuel/) : emails, agenda, relances, saisie, recherches, réseaux sociaux.
+- [Support client externalisé](https://madadesk.agency/support-client/) : emails, chats, WhatsApp, réseaux sociaux et avis, 24h/24.
+- [Community management](https://madadesk.agency/community-management/) : Publication sur vos réseaux, réponses aux commentaires et aux messages, veille de votre réputation en ligne.
+- [Chat en direct](https://madadesk.agency/chat-en-direct/) : Les messages de votre site, WhatsApp et Messenger pris en charge rapidement, de jour comme de nuit, avec l'aide de l'IA et une relecture humaine.
+- [Avis clients](https://madadesk.agency/avis-clients/) : Collecte d'avis, réponses aux avis Google et Trustpilot, suivi de la satisfaction client.
+- [Facturation et relances](https://madadesk.agency/facturation-relances/) : Création et envoi des factures, relance des impayés, suivi des fournisseurs.
+- [Back-office e-commerce](https://madadesk.agency/back-office-e-commerce/) : Suivi des commandes, synchronisation Shopify, WooCommerce et Prestashop, expéditions, fiches produits.
+- [Montage vidéo](https://madadesk.agency/montage-video/) : Vos longues vidéos découpées en Reels, Shorts et TikToks, sous-titrées et prêtes à publier.
+- [Visibilité dans les IA](https://madadesk.agency/referencement-ia/) : Faites citer votre entreprise par ChatGPT, Perplexity et Gemini : contenus structurés, fiables et à jour.
+- [Marketing et contenu](https://madadesk.agency/marketing-contenu/) : Articles SEO, newsletters, séquences email, synthèses de veille.
+- [Automatisation](https://madadesk.agency/automatisation/) : Réponses types, routage des demandes, séquences de relance, synchronisation de vos outils.
+
+## Articles
+
+- [Conciergerie Airbnb : répondre aux voyageurs la nuit et le week-end sans s'épuiser](https://madadesk.agency/blog/conciergerie-airbnb-repondre-voyageurs-nuit-week-end/)
+- [IA ou humain pour votre service client ? Ce que l'IA fait bien, et ce qu'elle rate](https://madadesk.agency/blog/ia-ou-humain-service-client/)
+- [Assistante virtuelle freelance ou assistant MADADESK : ce qui change vraiment](https://madadesk.agency/blog/assistante-virtuelle-freelance-ou-madadesk/)
+- [Agence de voyage : répondre à vos voyageurs 24 h/24 sans recruter](https://madadesk.agency/blog/repondre-voyageurs-24h-24/)
+- [Répondre aux avis négatifs sur Google et TripAdvisor : la méthode pour les professionnels du tourisme](https://madadesk.agency/blog/repondre-avis-negatifs-tourisme/)
+- [Externaliser son service client : avantages, risques et comment bien s'y prendre](https://madadesk.agency/blog/externaliser-service-client/)
+- [Combien coûte un assistant virtuel ? Les modes de tarification expliqués](https://madadesk.agency/blog/combien-coute-un-assistant-virtuel/)
+
+## Informations
+
+- [Version anglaise](https://madadesk.agency/en/)
+- [Mentions légales](https://madadesk.agency/mentions-legales/)
+- [Conditions générales de vente](https://madadesk.agency/cgv/)
+- [Politique de confidentialité](https://madadesk.agency/confidentialite/)

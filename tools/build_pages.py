@@ -46,6 +46,8 @@ def footer(cur):
 for slug, p in PAGES.items():
     body = (root/'tools/pages'/f'{slug}.body.html').read_text(encoding='utf-8') if (root/'tools/pages'/f'{slug}.body.html').exists() else (root/'tools/pages'/'assistant.body.html').read_text(encoding='utf-8')
     body = body.replace('<!--FOOTER-->', footer(slug))
+    # Lien Blog dans le menu du haut (liens internes vers les articles)
+    body = body.replace('        <a href="#faq">FAQ</a>\n      </nav>', '        <a href="#faq">FAQ</a>\n        <a href="/blog/">Blog</a>\n      </nav>', 1)
     faq = re.findall(r'<button class="faq-q"[^>]*>(.*?)<span.*?<div class="faq-a"[^>]*><p>(.*?)</p>', body, re.S)
     ld = {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":q.strip(),"acceptedAnswer":{"@type":"Answer","text":a.strip()}} for q,a in faq]}
     url = f"https://madadesk.agency/{slug}/"
