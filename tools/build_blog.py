@@ -3,6 +3,7 @@ import re, json, html, pathlib, sys
 root = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(root / 'tools'))
 from blog import POSTS
+import icons; icons.write(root)  # favicon et icônes
 import importlib.util
 # Articles supplémentaires : un fichier par article dans tools/posts/ (variable POST)
 for _f in sorted((root / 'tools' / 'posts').glob('*.py')):
