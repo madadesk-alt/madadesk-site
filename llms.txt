@@ -37,6 +37,7 @@
 
 ## Articles
 
+- [Externaliser à Madagascar : ce qu'il faut vraiment savoir avant de se lancer](https://madadesk.agency/blog/externaliser-a-madagascar/)
 - [Conciergerie Airbnb : répondre aux voyageurs la nuit et le week-end sans s'épuiser](https://madadesk.agency/blog/conciergerie-airbnb-repondre-voyageurs-nuit-week-end/)
 - [IA ou humain pour votre service client ? Ce que l'IA fait bien, et ce qu'elle rate](https://madadesk.agency/blog/ia-ou-humain-service-client/)
 - [Assistante virtuelle freelance ou assistant MADADESK : ce qui change vraiment](https://madadesk.agency/blog/assistante-virtuelle-freelance-ou-madadesk/)
