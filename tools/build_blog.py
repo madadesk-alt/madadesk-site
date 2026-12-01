@@ -185,3 +185,6 @@ entries = f'  <url><loc>{url}</loc><lastmod>{posts[0]["date"]}</lastmod></url>\n
 sm = sm.replace('</urlset>', entries + '</urlset>')
 (root / 'sitemap.xml').write_text(sm, encoding='utf-8')
 print('sitemap ok')
+
+# Blog anglais (/en/blog/), généré après le blog français
+import build_blog_en  # noqa: F401
