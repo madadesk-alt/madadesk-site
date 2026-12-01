@@ -4,6 +4,7 @@ Site statique de MADADESK, déployé automatiquement sur Hostinger à chaque mod
 
 - Pages métiers : `python3 tools/build_pages.py`
 - Version anglaise : `python3 tools/build_en.py`
-- Blog : ajouter un article dans `tools/blog.py`, puis `python3 tools/build_blog.py` (met aussi à jour sitemap.xml)
+- Blog : ajouter un article dans `tools/blog.py` ou un fichier par article dans `tools/posts/`, puis `python3 tools/build_blog.py` (met aussi à jour sitemap.xml)
+- Icônes (favicon, apple-touch, manifest) : encodées dans `tools/icons.py`, écrites à la racine par `build_blog.py`
 
 Le dossier `tools/` n'est pas accessible depuis le web (tools/.htaccess).
