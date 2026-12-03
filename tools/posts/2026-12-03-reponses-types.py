@@ -4,7 +4,7 @@ POST = dict(
   title="Réponses types : écrire des modèles qui ne sonnent pas comme du copier-coller",
   seo_title="Réponses types pour le service client : écrire des modèles naturels | MADADESK",
   desc="Comment repérer les questions qui reviennent, construire des réponses types avec des parties à personnaliser, garder le ton de votre marque, et un exemple avant/après.",
-  intro="Vos clients posent souvent les mêmes questions, et vous tapez souvent les mêmes réponses. Les réponses types vous font gagner ce temps. Mal écrites, elles donnent au client l'impression de parler à un robot. Bien écrites, il ne voit pas la différence avec un message rédigé pour lui.",
+  intro="Vos clients posent souvent les mêmes questions, et vous tapez souvent les mêmes réponses. Les réponses types vous font gagner ce temps. Mal écrites, elles donnent au client l'impression de parler à un robot. Quelques règles simples vous évitent ce problème.",
   service=("/support-client/", "Voir notre offre de support client"),
   body="""
 <h2>Repérez les dix questions qui reviennent</h2>
@@ -32,7 +32,7 @@ POST = dict(
 
 <h2>Exemple avant/après</h2>
 <p><strong>Avant :</strong> « Bonjour, nous avons bien reçu votre demande et nous vous remercions pour votre message. Votre commande est en cours de traitement et sera expédiée dans les meilleurs délais. Nous restons à votre disposition pour toute question complémentaire. Cordialement. »</p>
-<p>Ce message pourrait partir à n'importe quel client, et votre client ne sait toujours pas quand il recevra son colis.</p>
+<p>Ce message pourrait partir à n'importe qui, et le client ne sait toujours pas quand il recevra son colis.</p>
 <p><strong>Après :</strong> « Bonjour Marc, votre commande du 2 décembre (n° 1187) part demain chez Colissimo. Vous recevrez le lien de suivi par email dès l'expédition, et la livraison prend en général 2 à 3 jours. Je reste disponible si vous avez besoin d'autre chose. »</p>
 <p>Le cœur du message (expédition, lien de suivi, délai de livraison) reste le même pour chaque client. Le prénom, le numéro, la date et le transporteur changent.</p>
 

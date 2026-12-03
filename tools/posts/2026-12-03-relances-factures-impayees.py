@@ -16,24 +16,24 @@ POST = dict(
 <p>Vous éviterez une partie des retards avec une facture claire :</p>
 <ul>
 <li>une date d'échéance précise (« à régler avant le 15 janvier ») plutôt que « à 30 jours » ;</li>
-<li>le bon destinataire : chez beaucoup de clients, la comptabilité paie, pas la personne qui a commandé ;</li>
+<li>le bon destinataire : chez beaucoup de clients, le service comptable paie les factures ;</li>
 <li>les références que le client attend, comme un numéro de bon de commande ;</li>
 <li>vos coordonnées bancaires et un moyen de paiement simple.</li>
 </ul>
-<p>Une facture envoyée à la mauvaise adresse attend dans une boîte que personne ne lit, et vous perdez trois semaines.</p>
+<p>Si vous l'envoyez à la mauvaise adresse, personne ne la lit et vous perdez trois semaines.</p>
 
 <h2>Un calendrier de relance simple</h2>
 <p>Fixez vos étapes une fois et suivez-les pour chaque facture. Un exemple que vous pouvez adapter :</p>
 <ol>
 <li><strong>Trois jours avant l'échéance :</strong> un rappel amical. « Petit rappel : la facture n° 2041 arrive à échéance vendredi. »</li>
-<li><strong>Le lendemain de l'échéance :</strong> une relance neutre, avec la facture en pièce jointe. La plupart des retards viennent d'un oubli ou d'une facture égarée.</li>
+<li><strong>Le lendemain de l'échéance :</strong> une relance neutre, avec la facture en pièce jointe. Souvent, le client a oublié ou égaré la facture.</li>
 <li><strong>Quinze jours après :</strong> une relance plus directe, qui demande une date de paiement.</li>
 <li><strong>Trente jours après :</strong> un message ferme, qui rappelle les pénalités prévues sur la facture.</li>
 <li><strong>Ensuite :</strong> la mise en demeure, puis, si rien ne bouge, les recours prévus par la loi. Cette étape vous revient.</li>
 </ol>
 
 <h2>Le ton : ferme sur le fond, courtois sur la forme</h2>
-<p>Votre client reste votre client. Une relance agressive vous fait perdre la relation pour gagner quelques jours. Une relance trop timide se perd au milieu des autres emails.</p>
+<p>Vous voulez être payé et garder le client. Une relance agressive peut vous coûter la relation pour quelques jours gagnés. Une relance trop timide, votre client ne la remarque pas au milieu de ses autres emails.</p>
 <p>Quelques règles qui marchent :</p>
 <ul>
 <li>Un message court, avec le numéro de facture, le montant et la date d'échéance dans les premières lignes.</li>
@@ -61,7 +61,7 @@ POST = dict(
 <p>Chez MADADESK, nous envoyons les factures et les relances depuis vos outils, selon vos règles, et une personne vérifie chaque montant et chaque destinataire avant l'envoi. Nous n'avons pas accès à vos comptes bancaires.</p>
 
 <h2>Par où commencer</h2>
-<p>Sortez la liste de vos factures en retard et classez-les par ancienneté. Écrivez trois modèles de relance, du plus doux au plus ferme. Puis décidez de qui s'en occupe chaque semaine, vous ou quelqu'un d'autre. Une fois le calendrier en place, les relances partent chaque semaine sans que vous ayez à y penser.</p>
+<p>Sortez la liste de vos factures en retard et classez-les par ancienneté. Écrivez trois modèles de relance, du plus doux au plus ferme. Puis décidez de qui s'en occupe chaque semaine, vous ou quelqu'un d'autre. Une fois le calendrier en place, vous n'avez plus à y penser.</p>
 """,
   faq=[
     ("Quand relancer une facture impayée ?",

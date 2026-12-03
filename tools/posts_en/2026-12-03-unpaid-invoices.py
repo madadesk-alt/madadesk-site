@@ -17,24 +17,24 @@ POST = dict(
 <p>A clear invoice prevents some of the delays:</p>
 <ul>
 <li>an exact due date ("payable by January 15") rather than "net 30";</li>
-<li>the right recipient: at many clients, accounts payable pays, and the person who ordered doesn't;</li>
+<li>the right recipient: at many clients, the accounts team pays the invoices;</li>
 <li>the references the client expects, such as a purchase order number;</li>
 <li>your bank details and an easy way to pay.</li>
 </ul>
-<p>Send the invoice to the wrong address and it sits in an inbox nobody reads while you lose three weeks.</p>
+<p>Send it to the wrong address and nobody reads it, and you lose three weeks.</p>
 
 <h2>A simple reminder schedule</h2>
 <p>Set your steps once and follow them for every invoice. An example you can adapt:</p>
 <ol>
 <li><strong>Three days before the due date:</strong> a friendly reminder. "Quick reminder: invoice no. 2041 is due on Friday."</li>
-<li><strong>The day after the due date:</strong> a neutral reminder with the invoice attached. Most late payments come from a forgotten or misplaced invoice.</li>
+<li><strong>The day after the due date:</strong> a neutral reminder with the invoice attached. Often the client forgot or misplaced the invoice.</li>
 <li><strong>Fifteen days later:</strong> a more direct reminder that asks for a payment date.</li>
 <li><strong>Thirty days later:</strong> a firm message that mentions the penalties stated on the invoice.</li>
 <li><strong>After that:</strong> a formal notice, then the legal remedies if nothing moves. You handle this step.</li>
 </ol>
 
 <h2>Tone: firm on substance, polite in form</h2>
-<p>Your client is still your client. An aggressive reminder costs you the relationship to gain a few days. A timid one gets lost among other emails.</p>
+<p>You want to get paid and keep the client. An aggressive reminder can cost you the relationship for a few days gained. Your client may not even notice a timid one among their other emails.</p>
 <p>A few rules that work:</p>
 <ul>
 <li>A short message, with the invoice number, amount and due date in the first lines.</li>
@@ -62,7 +62,7 @@ POST = dict(
 <p>At MADADESK, we send invoices and reminders from your tools, following your rules, and a person checks every amount and every recipient before sending. We have no access to your bank accounts.</p>
 
 <h2>Where to start</h2>
-<p>Pull the list of your overdue invoices and sort them by age. Write three reminder templates, from gentle to firm. Then decide who sends them each week, you or someone else. Once the schedule is in place, reminders go out every week without you thinking about them.</p>
+<p>Pull the list of your overdue invoices and sort them by age. Write three reminder templates, from gentle to firm. Then decide who sends them each week, you or someone else. Once the schedule is in place, you no longer have to think about it.</p>
 """,
   faq=[
     ("When should I chase an unpaid invoice?",

@@ -5,7 +5,7 @@ POST = dict(
   title="Template replies: writing customer service templates that don't sound copy-pasted",
   seo_title="Customer service template replies that sound natural | MADADESK",
   desc="How to spot the questions that keep coming back, build template replies with parts to personalize, keep your brand's tone, plus a before/after example.",
-  intro="Your customers often ask the same questions, and you often type the same answers. Template replies save you that time. Written badly, they make the customer feel they're talking to a robot. Written well, the customer can't tell them from a message written for them.",
+  intro="Your customers often ask the same questions, and you often type the same answers. Template replies save you that time. Written badly, they make the customer feel they're talking to a robot. A few rules help you avoid that.",
   service=("/en/#formules", "See our plans and pricing"),
   body="""
 <h2>Find the ten questions that keep coming back</h2>
@@ -33,7 +33,7 @@ POST = dict(
 
 <h2>Before and after</h2>
 <p><strong>Before:</strong> "Hello, we have received your request and thank you for your message. Your order is being processed and will be shipped as soon as possible. Please do not hesitate to contact us with any further questions. Kind regards."</p>
-<p>This message could go to any customer, and yours still doesn't know when the parcel will arrive.</p>
+<p>This message could go to anyone, and the customer still doesn't know when the parcel will arrive.</p>
 <p><strong>After:</strong> "Hi Mark, your order from December 2 (no. 1187) ships tomorrow. You'll get the tracking link by email as soon as it leaves, and delivery usually takes 2 to 3 days. Let me know if you need anything else."</p>
 <p>The core of the message (shipping, tracking link, delivery time) stays the same for every customer. The name, order number, date and timing change.</p>
 
