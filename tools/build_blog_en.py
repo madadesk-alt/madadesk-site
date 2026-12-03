@@ -76,6 +76,7 @@ HEAD = '''<!DOCTYPE html>
   <div class="offer" role="region" aria-label="Current offer">
     Free audit, no commitment, by simple form. Reply within 24 hours.
     <a href="/en/#formules">See plans</a>
+    <span aria-hidden="true">·</span>
     <a href="{fr_url}" lang="fr" hreflang="fr">Français</a>
   </div>
   <header class="header">
