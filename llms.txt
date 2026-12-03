@@ -37,8 +37,10 @@
 
 ## Articles
 
+- [Réponses types : écrire des modèles qui ne sonnent pas comme du copier-coller](https://madadesk.agency/blog/reponses-types-service-client/)
+- [Factures impayées : déléguer vos relances sans fâcher vos clients](https://madadesk.agency/blog/relances-factures-impayees/)
 - [SAV e-commerce : gérer les retours, colis perdus et réclamations sans y passer vos soirées](https://madadesk.agency/blog/sav-e-commerce-retours-reclamations/)
-- [Externaliser à Madagascar : ce qu'il faut vraiment savoir avant de se lancer](https://madadesk.agency/blog/externaliser-a-madagascar/)
+- [Externaliser à Madagascar : ce qu'il faut savoir avant de se lancer](https://madadesk.agency/blog/externaliser-a-madagascar/)
 - [Conciergerie Airbnb : répondre aux voyageurs la nuit et le week-end sans s'épuiser](https://madadesk.agency/blog/conciergerie-airbnb-repondre-voyageurs-nuit-week-end/)
 - [IA ou humain pour votre service client ? Ce que l'IA fait bien, et ce qu'elle rate](https://madadesk.agency/blog/ia-ou-humain-service-client/)
 - [Assistante virtuelle freelance ou assistant MADADESK : ce qui change vraiment](https://madadesk.agency/blog/assistante-virtuelle-freelance-ou-madadesk/)
@@ -50,11 +52,13 @@
 ## Articles in English
 
 - [Blog in English](https://madadesk.agency/en/blog/)
+- [Template replies: writing customer service templates that don't sound copy-pasted](https://madadesk.agency/en/blog/customer-service-template-replies/)
+- [Unpaid invoices: delegating your payment reminders without upsetting your clients](https://madadesk.agency/en/blog/chasing-unpaid-invoices/)
 - [E-commerce customer service: handling returns, lost parcels and complaints without losing your evenings](https://madadesk.agency/en/blog/ecommerce-customer-service-returns-claims/)
-- [Outsourcing to Madagascar: what you really need to know before you start](https://madadesk.agency/en/blog/outsourcing-to-madagascar/)
+- [Outsourcing to Madagascar: what to know before you start](https://madadesk.agency/en/blog/outsourcing-to-madagascar/)
 - [AI or humans for your customer service? What AI does well, and what it gets wrong](https://madadesk.agency/en/blog/ai-or-human-customer-service/)
 - [Airbnb property managers: answering guests at night and at weekends without burning out](https://madadesk.agency/en/blog/airbnb-host-answer-guests-nights-weekends/)
-- [Freelance virtual assistant or a MADADESK assistant: what actually changes](https://madadesk.agency/en/blog/freelance-virtual-assistant-or-madadesk/)
+- [Freelance virtual assistant or a MADADESK assistant: what changes](https://madadesk.agency/en/blog/freelance-virtual-assistant-or-madadesk/)
 - [Responding to negative reviews on Google and TripAdvisor: a method for tourism professionals](https://madadesk.agency/en/blog/respond-negative-reviews-tourism/)
 - [Outsourcing your customer service: benefits, risks and how to do it right](https://madadesk.agency/en/blog/outsource-customer-service/)
 - [Travel agencies: answering your travelers 24/7 without hiring](https://madadesk.agency/en/blog/travel-agency-answer-travelers-24-7/)
