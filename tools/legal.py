@@ -52,7 +52,7 @@ TPL='''<!DOCTYPE html>
 <header><div class="wrap"><a class="logo" href="/">mada<span>desk</span></a><a class="back" href="/">Retour à l'accueil</a></div></header>
 <main><div class="wrap">
 <h1>{title}</h1>
-<p class="updated">Dernière mise à jour : 27 novembre 2026</p>
+<p class="updated">Dernière mise à jour : 4 décembre 2026</p>
 {body}
 </div></main>
 <footer><div class="wrap"><span>© 2026 MADADESK</span><nav aria-label="Informations légales">
@@ -62,12 +62,11 @@ TPL='''<!DOCTYPE html>
 </html>
 '''
 SOC=f'''<dl>
-<dt>Raison sociale</dt><dd>MADADESK</dd>
-<dt>Forme juridique</dt><dd>{ph("SARL, SARLU, SA…")} au capital de {ph("montant")} Ariary</dd>
+<dt>Nom commercial</dt><dd>MADADESK</dd>
+<dt>Forme juridique</dt><dd>Micro-entreprise (entreprise individuelle)</dd>
 <dt>Siège social</dt><dd>{ph("adresse complète")}, Madagascar</dd>
-<dt>NIF</dt><dd>{ph("numéro d'identification fiscale")}</dd>
-<dt>STAT</dt><dd>{ph("numéro statistique")}</dd>
-<dt>RCS</dt><dd>{ph("ville et numéro RCS")}</dd>
+<dt>NIF</dt><dd>3003962200</dd>
+<dt>STAT</dt><dd>70209-11-2024-0-03427</dd>
 <dt>Email</dt><dd><a href="mailto:contact@madadesk.agency">contact@madadesk.agency</a></dd>
 </dl>'''
 
@@ -86,7 +85,7 @@ mentions=f'''<h2>Éditeur du site</h2>
 <h2>Contact</h2>
 <p>Pour toute question sur ce site : <a href="mailto:contact@madadesk.agency">contact@madadesk.agency</a>.</p>'''
 
-conf=f'''<p>Cette page explique quelles informations MADADESK collecte via ce site, pourquoi, et quels sont vos droits. MADADESK est une société établie à Madagascar. Nous appliquons la loi malgache n° 2014-038 sur la protection des données à caractère personnel et, pour les personnes situées dans l'Union européenne, le Règlement général sur la protection des données (RGPD).</p>
+conf=f'''<p>Cette page explique quelles informations MADADESK collecte via ce site, pourquoi, et quels sont vos droits. MADADESK est une micro-entreprise établie à Madagascar. Nous appliquons la loi malgache n° 2014-038 sur la protection des données à caractère personnel et, pour les personnes situées dans l'Union européenne, le Règlement général sur la protection des données (RGPD).</p>
 <h2>Responsable du traitement</h2>
 {SOC}
 <h2>Les données que nous collectons</h2>
@@ -153,19 +152,18 @@ print("ok")
 # ================= English versions =================
 TPL_EN = (TPL.replace('<html lang="fr">','<html lang="en">')
   .replace('https://madadesk.agency/{slug}/','https://madadesk.agency/en/{slug}/')
-  .replace('Dernière mise à jour : 27 novembre 2026','Last updated: 27 November 2026')
+  .replace('Dernière mise à jour : 4 décembre 2026','Last updated: 4 December 2026')
   .replace('<a class="logo" href="/">','<a class="logo" href="/en/">')
   .replace('<a class="back" href="/">Retour à l\'accueil</a>','<a class="back" href="/en/">Back to home</a>')
   .replace('aria-label="Informations légales"','aria-label="Legal information"')
   .replace('<a href="/mentions-legales/"{c1}>Mentions légales</a><a href="/cgv/"{c2}>CGV</a><a href="/confidentialite/"{c3}>Confidentialité</a>',
            '<a href="/en/legal-notice/"{c1}>Legal notice</a><a href="/en/terms/"{c2}>Terms</a><a href="/en/privacy/"{c3}>Privacy</a>'))
 SOC_EN=f'''<dl>
-<dt>Company name</dt><dd>MADADESK</dd>
-<dt>Legal form</dt><dd>{ph("SARL, SARLU, SA…")} with share capital of {ph("amount")} Ariary</dd>
+<dt>Trade name</dt><dd>MADADESK</dd>
+<dt>Legal form</dt><dd>Micro-enterprise (sole proprietorship)</dd>
 <dt>Registered office</dt><dd>{ph("full address")}, Madagascar</dd>
-<dt>Tax ID (NIF)</dt><dd>{ph("NIF number")}</dd>
-<dt>Statistical no. (STAT)</dt><dd>{ph("STAT number")}</dd>
-<dt>Trade register (RCS)</dt><dd>{ph("city and RCS number")}</dd>
+<dt>Tax ID (NIF)</dt><dd>3003962200</dd>
+<dt>Statistical no. (STAT)</dt><dd>70209-11-2024-0-03427</dd>
 <dt>Email</dt><dd><a href="mailto:contact@madadesk.agency">contact@madadesk.agency</a></dd>
 </dl>'''
 notice_en=f'''<h2>Publisher</h2>
@@ -182,7 +180,7 @@ notice_en=f'''<h2>Publisher</h2>
 <p>How we handle information sent through the form is explained in our <a href="/en/privacy/">privacy policy</a>.</p>
 <h2>Contact</h2>
 <p>For any question about this website: <a href="mailto:contact@madadesk.agency">contact@madadesk.agency</a>.</p>'''
-privacy_en=f'''<p>This page explains what information MADADESK collects through this website, why, and what your rights are. MADADESK is a company based in Madagascar. We follow Malagasy Law No. 2014-038 on the protection of personal data and, for people in the European Union, the General Data Protection Regulation (GDPR).</p>
+privacy_en=f'''<p>This page explains what information MADADESK collects through this website, why, and what your rights are. MADADESK is a micro-enterprise based in Madagascar. We follow Malagasy Law No. 2014-038 on the protection of personal data and, for people in the European Union, the General Data Protection Regulation (GDPR).</p>
 <h2>Data controller</h2>
 {SOC_EN}
 <h2>What we collect</h2>
