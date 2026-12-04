@@ -22,8 +22,13 @@ PAGES = {
 }
 import sys; sys.path.insert(0, str(root/'tools'))
 from metiers import M
+# Titres allongés pour Bing (« titre trop court ») ; prioritaires sur metiers.py
+TITRES = {
+ 'community-management': "Community management, modération et e-réputation | MADADESK",
+ 'facturation-relances': "Facturation et relance des impayés pour PME et indépendants | MADADESK",
+}
 for m in M:
-    PAGES[m['slug']] = dict(title=m['title'], desc=m['desc'], prefix=m['prefix'].replace('"','\\"')+'\\n', empty="Chacune de ces tâches peut être prise en charge sans vous.")
+    PAGES[m['slug']] = dict(title=TITRES.get(m['slug'], m['title']), desc=m['desc'], prefix=m['prefix'].replace('"','\\"')+'\\n', empty="Chacune de ces tâches peut être prise en charge sans vous.")
 NAV = [('assistant-virtuel','Assistant virtuel'),('support-client','Support client')] + [(m['slug'], m['nav']) for m in M]
 def footer(cur):
     links = ''.join(f'\n      <a href="/{s}/">{n}</a>' for s,n in NAV if s!=cur)
