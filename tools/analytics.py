@@ -60,4 +60,5 @@ if __name__ == '__main__':
         if patch(p):
             n += 1
     print(n, 'page(s) équipée(s)')
+    import og  # noqa: F401  (image de partage og-image.png sur toutes les pages)
     import indexnow  # noqa: F401  (signale les pages modifiées à Bing via IndexNow)
