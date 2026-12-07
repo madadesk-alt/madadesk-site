@@ -21,7 +21,7 @@ POST = dict(
 
 <h2>Ce que le RGPD vous demande</h2>
 <p>Si votre prestataire manipule des données personnelles pour votre compte (noms, emails, adresses de vos clients), le RGPD le considère comme votre sous-traitant. L'article 28 impose alors un contrat écrit qui précise ce qu'il a le droit de faire avec ces données, pour combien de temps, et ce qu'il en fait à la fin de la mission.</p>
-<p>Si l'équipe travaille hors de l'Union européenne, il s'agit aussi d'un transfert de données. Madagascar ne fait pas partie des pays que la Commission européenne reconnaît comme offrant une protection adéquate. Le transfert s'encadre donc en général avec les clauses contractuelles types publiées par la Commission. Posez la question à tout prestataire, nous compris, et gardez le document avec votre registre des traitements.</p>
+<p>Si l'équipe travaille hors de l'Union européenne, il s'agit aussi d'un transfert de données. Madagascar ne fait pas partie des pays que la Commission européenne reconnaît comme offrant une protection adéquate. Le transfert s'encadre donc en général avec les clauses contractuelles types publiées par la Commission.</p>
 <p>Si un doute subsiste sur votre cas, le site de la CNIL détaille ces obligations, et un juriste peut vérifier votre contrat.</p>
 
 <h2>Le contrat de confidentialité</h2>

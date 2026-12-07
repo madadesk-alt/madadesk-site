@@ -22,7 +22,7 @@ POST = dict(
 
 <h2>What GDPR asks of you</h2>
 <p>If your provider handles personal data on your behalf (your customers' names, emails, addresses), GDPR treats them as your processor. Article 28 then requires a written contract setting out what they may do with that data, for how long, and what happens to it when the work ends.</p>
-<p>If the team works outside the European Union, that's also a data transfer. Madagascar isn't on the European Commission's list of countries with an adequate level of protection, so the transfer is usually covered by the Commission's standard contractual clauses. Ask any provider about this, us included, and keep the document with your records of processing.</p>
+<p>If the team works outside the European Union, that's also a data transfer. Madagascar isn't on the European Commission's list of countries with an adequate level of protection, so the transfer is usually covered by the Commission's standard contractual clauses.</p>
 <p>If you're unsure about your own case, your data protection authority's website sets out these duties, and a lawyer can check your contract.</p>
 
 <h2>The NDA</h2>
