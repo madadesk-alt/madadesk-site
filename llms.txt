@@ -37,6 +37,8 @@
 
 ## Articles
 
+- [Les 30 premiers jours avec une équipe externalisée](https://madadesk.agency/blog/externalisation-30-premiers-jours/)
+- [Externaliser sans exposer vos données : accès, mots de passe, RGPD](https://madadesk.agency/blog/externaliser-securite-donnees/)
 - [Réponses types : écrire des modèles qui ne sonnent pas comme du copier-coller](https://madadesk.agency/blog/reponses-types-service-client/)
 - [Factures impayées : déléguer vos relances sans fâcher vos clients](https://madadesk.agency/blog/relances-factures-impayees/)
 - [SAV e-commerce : gérer les retours, colis perdus et réclamations sans y passer vos soirées](https://madadesk.agency/blog/sav-e-commerce-retours-reclamations/)
@@ -52,6 +54,8 @@
 ## Articles in English
 
 - [Blog in English](https://madadesk.agency/en/blog/)
+- [The first 30 days with an outsourced team](https://madadesk.agency/en/blog/outsourcing-first-30-days/)
+- [Outsourcing without exposing your data: access, passwords, GDPR](https://madadesk.agency/en/blog/outsourcing-data-security/)
 - [Template replies: writing customer service templates that don't sound copy-pasted](https://madadesk.agency/en/blog/customer-service-template-replies/)
 - [Unpaid invoices: delegating your payment reminders without upsetting your clients](https://madadesk.agency/en/blog/chasing-unpaid-invoices/)
 - [E-commerce customer service: handling returns, lost parcels and complaints without losing your evenings](https://madadesk.agency/en/blog/ecommerce-customer-service-returns-claims/)
