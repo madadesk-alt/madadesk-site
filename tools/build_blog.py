@@ -4,6 +4,11 @@ root = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(root / 'tools'))
 from blog import POSTS
 import icons; icons.write(root)  # favicon et icônes
+# Menu du haut de l'accueil : sans « Assistant virtuel » ni « Support client » (10/12/2026)
+_home = root / 'index.html'
+_h = _home.read_text(encoding='utf-8')
+_h2 = _h.replace('        <a href="/assistant-virtuel/">Assistant virtuel</a>\n        <a href="/support-client/">Support client</a>\n        <a href="#comment">', '        <a href="#comment">', 1)
+if _h2 != _h: _home.write_text(_h2, encoding='utf-8')
 import importlib.util
 # Articles supplémentaires : un fichier par article dans tools/posts/ (variable POST)
 for _f in sorted((root / 'tools' / 'posts').glob('*.py')):
@@ -78,8 +83,6 @@ HEAD = '''<!DOCTYPE html>
     <div class="wrap">
       <a class="logo" href="/" aria-label="MADADESK, accueil">mada<span>desk</span></a>
       <nav class="nav" aria-label="Navigation">
-        <a href="/assistant-virtuel/">Assistant virtuel</a>
-        <a href="/support-client/">Support client</a>
         <a href="/#formules">Formules</a>
         <a href="/blog/"{blog_current}>Blog</a>
         <a href="/#faq">FAQ</a>
