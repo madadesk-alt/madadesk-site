@@ -1,0 +1,26 @@
+@@ 75306334d9
+Solicitud recibida | MADADESK
+
+@@ 21784df438
+=
+
+@@ be4e5a1677
+Solicitud recibida. Gracias.
+
+@@ 1ce64f5dd0
+Hemos recibido su solicitud de auditoría gratuita.
+
+@@ 081bcb0894
+Revisamos lo que nos ha contado.
+
+@@ 4db7849a5e
+Le respondemos por email en menos de 24 horas con lo que se puede automatizar en su empresa.
+
+@@ 3cd75f5940
+Si le conviene, empezamos. Si no, no se compromete a nada.
+
+@@ 9e7d90ce26
+¿Algo que añadir? Escríbanos a <a href="mailto:contact@madadesk.agency">contact@madadesk.agency</a>.
+
+@@ 34ac37f56e
+Volver al inicio
