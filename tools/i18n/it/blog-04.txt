@@ -1,0 +1,119 @@
+@@ 2a42165983
+Risposte predefinite per il servizio clienti che suonano naturali | MADADESK
+
+@@ 442a6c6564
+Come individuare le domande che tornano, creare risposte predefinite con parti da personalizzare e mantenere il tono del marchio, con un esempio prima/dopo.
+
+@@ 4cf0c23c40
+Di quante risposte predefinite ho bisogno?
+
+@@ 0a883182f6
+Cominci con una decina, per le domande che riceve più spesso. Ne aggiunga altre man mano che arrivano nuovi messaggi.
+
+@@ 216bc33d53
+Come evito che una risposta predefinita sembri robotica?
+
+@@ 3925fc0b58
+Apra con il nome del cliente e una frase che riprende la sua domanda, mantenga un nucleo fisso e chiuda con il passo successivo per quel cliente.
+
+@@ decfee7932
+L'IA può sostituire le risposte predefinite?
+
+@@ 944b7a4f0b
+Può adattarle più in fretta, a patto che lavori a partire dai suoi modelli e dalle sue regole. Faccia rileggere le sue risposte a una persona prima dell'invio.
+
+@@ 54574cf44d
+I suoi clienti fanno spesso le stesse domande, e lei scrive spesso le stesse risposte. Le risposte predefinite le fanno risparmiare quel tempo. Scritte male, danno al cliente l'impressione di parlare con un robot. Qualche regola aiuta a evitarlo.
+
+@@ 62c09eca36
+Trovare le dieci domande che tornano più spesso
+
+@@ 919991a70e
+Apra gli ultimi cinquanta messaggi dei clienti e annoti in una riga la domanda di ciascuno. Poi raggruppi le domande simili. Una decina di temi di solito copre la maggior parte: tracciamento di ordini o prenotazioni, tempi di consegna, modifiche, cancellazioni, pagamento, informazioni pratiche.
+
+@@ b72f918ec5
+Cominci da queste dieci. Scriva i modelli per i casi più rari quando si presentano.
+
+@@ b47161faa5
+Un modello fa da base
+
+@@ 6737f273d8
+Costruisca ogni risposta predefinita in tre parti:
+
+@@ d5d042b2f7
+<strong>Un'apertura personale.</strong> Il nome del cliente e una frase che riprende la sua domanda con le sue parole. «Buongiorno Claire, mi chiede se può arrivare a Roma un giorno prima.»
+
+@@ 6b88224cb1
+<strong>Il cuore della risposta.</strong> La parte fissa: l'informazione, la procedura, il link utile. La scrive una volta, con cura.
+
+@@ 040eeb1454
+<strong>Una chiusura su misura.</strong> Il passo successivo per questo cliente: cosa farà lei, cosa deve fare lui e quando.
+
+@@ 9d590d30a2
+Segnali chiaramente nei modelli le parti da completare, per esempio [NOME] o [DATA]. Chi risponde non può saltarle, ed eviterà di inviare per errore «Buongiorno [NOME]».
+
+@@ 9da0219f1b
+Mantenere il proprio tono
+
+@@ f912512302
+Un modello deve suonare come lei. Prima di scrivere, rilegga cinque delle sue risposte migliori e annoti alcuni punti di riferimento:
+
+@@ e1bc52cf38
+del lei o del tu;
+
+@@ 9f3dde2799
+la lunghezza abituale dei suoi messaggi;
+
+@@ a9d39092d9
+le sue formule di apertura e di chiusura;
+
+@@ 30a6c055aa
+le parole che usa e quelle che evita.
+
+@@ e17aec53a9
+Scriva questi punti in cima al file dei modelli. Chiunque risponda a suo nome li usa, e i suoi clienti ritrovano lo stesso tono da un messaggio all'altro.
+
+@@ 840d8774dd
+Prima e dopo
+
+@@ 671043fda3
+<strong>Prima:</strong> «Buongiorno, abbiamo ricevuto la sua richiesta e la ringraziamo per il messaggio. Il suo ordine è in lavorazione e sarà spedito il prima possibile. Non esiti a contattarci per qualsiasi ulteriore domanda. Cordiali saluti.»
+
+@@ 5ebe199149
+Questo messaggio potrebbe andare a chiunque, e il cliente non sa ancora quando arriverà il pacco.
+
+@@ 8f8b35c5e9
+<strong>Dopo:</strong> «Buongiorno Marco, il suo ordine del 2 dicembre (n. 1187) parte domani. Riceverà il link di tracciamento via email appena viene spedito, e la consegna richiede di solito da 2 a 3 giorni. Mi faccia sapere se le serve altro.»
+
+@@ be09a20152
+Il cuore del messaggio (spedizione, link di tracciamento, tempi di consegna) resta uguale per tutti i clienti. Cambiano il nome, il numero d'ordine, la data e i tempi.
+
+@@ 1c90d93c58
+Gli errori che tradiscono il copia e incolla
+
+@@ dc5b77d748
+Rispondere a lato: il cliente fa due domande, il modello risponde a una.
+
+@@ 475f3903e5
+Incollare un modello lungo quando il cliente si aspetta una riga.
+
+@@ 2f58013e67
+Tenere informazioni superate: vecchi tempi di consegna, un link non funzionante, il prezzo dell'anno scorso.
+
+@@ 1338356f50
+Mandare tre volte lo stesso messaggio allo stesso cliente.
+
+@@ 046353c4d9
+Riveda i modelli una volta a trimestre e dopo ogni cambio di prezzi, tempi o procedure.
+
+@@ b4810d9507
+Modelli e IA
+
+@@ 9495333205
+Uno strumento di IA può scegliere il modello giusto e adattarlo al messaggio del cliente. Può anche inventare informazioni che non sono nei suoi modelli. In MADADESK, l'IA prepara la risposta a partire dai suoi modelli e dalle sue regole, e una persona la rilegge prima dell'invio.
+
+@@ 803ff0bba2
+Questa settimana, scriva i tre modelli che userà di più. Li usi per due settimane, corregga ciò che suona male, poi passi ai sette successivi.
+
+@@ 6a17a4e026
+Apra con il nome del cliente e una frase che riprende la sua domanda, mantenga un nucleo fisso e chiuda con il passo successivo per quel cliente.

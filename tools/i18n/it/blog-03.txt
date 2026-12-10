@@ -1,0 +1,143 @@
+@@ 088bd10474
+Sollecitare le fatture non pagate: metodo, calendario e delega | MADADESK
+
+@@ 7ef603029b
+Quando devo sollecitare una fattura non pagata?
+
+@@ 420995166b
+Il giorno dopo la scadenza, con un messaggio neutro. Un promemoria cordiale qualche giorno prima della scadenza evita alcuni ritardi.
+
+@@ cfdf080360
+Cosa posso addebitare a un cliente professionale che paga in ritardo?
+
+@@ d679e89423
+Nell'UE, un cliente professionale che paga in ritardo deve gli interessi di mora e un indennizzo forfettario di 40 € per i costi di recupero per ogni fattura. Verifichi come il suo paese applica queste regole e le indichi in fattura.
+
+@@ c437440d37
+Posso esternalizzare i solleciti di pagamento?
+
+@@ 33f51c99dd
+Sì. Il fornitore invia i solleciti secondo il suo calendario, con i suoi modelli, e tiene traccia dei pagamenti. Piani di rientro, contestazioni e diffide restano a lei.
+
+@@ 79515bd3ed
+Pubblicato il 3 dicembre 2026 dal team MADADESK · <a href="§FR§" lang="fr" hreflang="fr">Lire en français</a>
+
+@@ 97a908f679
+Ha consegnato, ha fatturato e la scadenza è passata da tre settimane. Sa che dovrebbe mandare un sollecito e lo rimanda a domani, poi alla settimana prossima. Molti freelance e piccoli imprenditori si sentono a disagio a sollecitare un cliente. Può trasformarlo in una routine e affidarlo a qualcun altro.
+
+@@ 332b4fed3f
+Le regole, in breve
+
+@@ f9f41d43bc
+Nell'Unione europea, una direttiva del 2011 sui ritardi di pagamento fissa il quadro tra imprese. Ogni paese la applica nella propria legge. In Francia, per esempio, un cliente senza termine concordato ha 30 giorni dalla consegna o dalla prestazione per pagare. Con un accordo, il termine non può superare i 60 giorni dalla data della fattura, o i 45 giorni fine mese.
+
+@@ 3d6420619c
+Un cliente professionale che paga in ritardo le deve gli interessi di mora e un indennizzo forfettario di 40 € per i costi di recupero per ogni fattura. In Francia, entrambi devono comparire in fattura e nelle condizioni di vendita. Controlli i suoi modelli: molti freelance li dimenticano.
+
+@@ 7a4ba79074
+Le regole cambiano con i consumatori e da un paese all'altro. In caso di dubbio, chieda al suo commercialista.
+
+@@ 2020dea3c0
+Preparare prima di inviare la fattura
+
+@@ e1a3c1b3c4
+Una fattura chiara evita una parte dei ritardi:
+
+@@ 7aeac7b87d
+una data di scadenza precisa («da pagare entro il 15 gennaio») invece di «a 30 giorni»;
+
+@@ dc3650250f
+il destinatario giusto: presso molti clienti, le fatture le paga l'ufficio contabilità;
+
+@@ df7b8f50b7
+i riferimenti che il cliente si aspetta, come un numero d'ordine;
+
+@@ 7b825ca224
+le sue coordinate bancarie e un modo semplice per pagare.
+
+@@ 9558e453ae
+Se la manda all'indirizzo sbagliato nessuno la legge, e lei perde tre settimane.
+
+@@ 08328cc4d1
+Un calendario di solleciti semplice
+
+@@ 9437eafb32
+Fissi le tappe una volta e le segua per ogni fattura. Un esempio da adattare:
+
+@@ 142c79ec65
+<strong>Tre giorni prima della scadenza:</strong> un promemoria cordiale. «Le ricordo che la fattura n. 2041 scade venerdì.»
+
+@@ 8feab30dd7
+<strong>Il giorno dopo la scadenza:</strong> un sollecito neutro con la fattura allegata. Spesso il cliente l'ha dimenticata o persa.
+
+@@ 3d4b5e758b
+<strong>Quindici giorni dopo:</strong> un sollecito più diretto che chiede una data di pagamento.
+
+@@ abc68588db
+<strong>Trenta giorni dopo:</strong> un messaggio fermo che richiama le penali indicate in fattura.
+
+@@ 7f9c059a44
+<strong>Dopo:</strong> una diffida, poi le vie legali se nulla si muove. Questa tappa la gestisce lei.
+
+@@ c933093037
+Il tono: fermo nella sostanza, cortese nella forma
+
+@@ 1cac1390fa
+Vuole essere pagato e tenere il cliente. Un sollecito aggressivo può costarle il rapporto per pochi giorni guadagnati. Uno troppo timido può passare inosservato tra le altre email del cliente.
+
+@@ c154ad1164
+Alcune regole che funzionano:
+
+@@ fff8c3fbda
+Un messaggio breve, con numero di fattura, importo e scadenza nelle prime righe.
+
+@@ 151f345b4e
+Una domanda semplice alla fine: «Può confermarmi la data di pagamento?»
+
+@@ 9ec2ff1c67
+Niente rimproveri né sottintesi. Il cliente può avere un problema di liquidità, o la fattura può essere ferma sulla scrivania di un collega.
+
+@@ b1a09856f6
+Una risposta rapida quando il cliente risponde. Se propone un piano di pagamento, lo metta per iscritto e lo segua.
+
+@@ b27ce89b17
+Cosa può gestire da solo un assistente e cosa resta a lei
+
+@@ 5ed75aa398
+I solleciti di pagamento si prestano alla delega perché l'attività si ripete e segue regole. Scriva queste regole prima di delegare qualsiasi cosa.
+
+@@ 7f83d3dfe9
+<strong>L'assistente può gestire da solo:</strong>
+
+@@ 3e2cc30fbc
+l'invio dei solleciti secondo il suo calendario;
+
+@@ c531105d55
+il controllo dei pagamenti ricevuti e l'aggiornamento del foglio di monitoraggio;
+
+@@ 8f4d97e6f6
+il nuovo invio di una fattura persa o corretta (indirizzo, riferimento);
+
+@@ bafc3f2268
+un resoconto scritto regolare: chi ha pagato, chi è in ritardo, chi ha detto cosa.
+
+@@ bd93055072
+<strong>Restano a lei:</strong>
+
+@@ 62e6f2e974
+i piani di rientro e gli sconti;
+
+@@ 61aa68e4a0
+le contestazioni sul lavoro svolto;
+
+@@ 84d1df1fe8
+le diffide e ogni passo legale;
+
+@@ b12441ea16
+i clienti che vuole seguire di persona.
+
+@@ a24c7fd074
+In MADADESK inviamo fatture e solleciti dai suoi strumenti, secondo le sue regole, e una persona controlla ogni importo e ogni destinatario prima dell'invio. Non abbiamo accesso ai suoi conti bancari.
+
+@@ 01aedecd88
+Estragga l'elenco delle fatture scadute e le ordini per anzianità. Scriva tre modelli di sollecito, dal più gentile al più fermo. Poi decida chi li invia ogni settimana, lei o un'altra persona. Una volta fissato il calendario, non dovrà più pensarci.

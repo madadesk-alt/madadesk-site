@@ -1,0 +1,119 @@
+@@ 48ca1e2593
+Gestione Airbnb: rispondere agli ospiti di notte e nel fine settimana | MADADESK
+
+@@ 986e3b6dce
+Gli ospiti sanno che non sono io a rispondere?
+
+@@ fc3e107075
+Non necessariamente. Le risposte partono dai suoi account, a suo nome, con il tono che ha scelto.
+
+@@ 64168cc50d
+Cosa succede in caso di vera emergenza di notte?
+
+@@ 3a37b727bd
+Seguiamo la sua procedura: chiamare il tecnico previsto, rassicurare l'ospite e avvisarla se la situazione lo richiede.
+
+@@ 4ea917eef3
+Devo dare accesso ai miei account?
+
+@@ 480823a5a0
+Sì, alla messaggistica, con un accesso limitato allo stretto necessario e un accordo di riservatezza firmato.
+
+@@ aaced4e3e2
+Venerdì, 23:50. «Buonasera, siamo davanti alla porta, il codice della cassetta delle chiavi non funziona.» Se gestisce affitti brevi, conosce questo messaggio a memoria. E sa anche che l'ospite non aspetterà le 8 del mattino per toglierle una stella.
+
+@@ 4a3452a626
+Un gestore passa la giornata sui messaggi
+
+@@ f996baf791
+Pulizie, biancheria, check-in: tutto questo si può pianificare. I messaggi no. Arrivano durante la cena, in vacanza, nel cuore della notte. E più alloggi ha, più si accumulano: dieci appartamenti possono significare rapidamente decine di messaggi al giorno in alta stagione.
+
+@@ ecf8a39b35
+Sulle piattaforme di affitto, la rapidità di risposta conta. Incide sull'esperienza dell'ospite, sulle recensioni e sulla visibilità. Lasci un messaggio senza risposta per tre ore e rischia la valutazione oltre all'umore dell'ospite.
+
+@@ f429509521
+I messaggi che tornano sempre
+
+@@ d2b8fe001a
+Rilegga un mese di conversazioni e troverà questi:
+
+@@ 6a7b11c860
+prima dell'arrivo: l'indirizzo esatto, il parcheggio, l'orario di arrivo possibile, un check-out posticipato;
+
+@@ 847a996a93
+all'arrivo: la cassetta delle chiavi, il codice della porta, il piano, l'interruttore che nessuno trova;
+
+@@ 616c4e3aa2
+durante il soggiorno: il Wi-Fi, il riscaldamento, l'acqua calda, la macchina del caffè;
+
+@@ 8ef13d7c95
+alla partenza: dove lasciare le chiavi, a che ora andare via, le pulizie;
+
+@@ e59fa02a0d
+le vere emergenze: una perdita d'acqua, una porta bloccata, un vicino scontento.
+
+@@ 3c8a643c5f
+Per le prime quattro categorie conosce già le risposte. Le tenga a portata di mano.
+
+@@ 8a433c1777
+Prepari un «manuale della casa» per ogni alloggio
+
+@@ d05fbf45fc
+Cominci da qui, che gestisca da solo o con un aiuto. Per ogni appartamento, una scheda semplice:
+
+@@ 1c006f23f5
+accesso: indirizzo, codice, dove si trova la cassetta delle chiavi, foto dell'ingresso;
+
+@@ cf14da23d2
+dotazioni: Wi-Fi, riscaldamento, elettrodomestici, con le piccole stranezze proprie dell'alloggio;
+
+@@ ae5d4577d1
+regole: orari, rumore, rifiuti, animali;
+
+@@ 40a8719c36
+contatti: addetto alle pulizie, idraulico, fabbro, vicino di fiducia.
+
+@@ 96df73aaa3
+Con questo, chiunque può dare la risposta giusta alle 23:50. Senza, dipende dalla sua memoria e dal suo telefono.
+
+@@ eaed2b711e
+Emergenze: decidere prima che accadano
+
+@@ 243682abc5
+Decida chi chiamare prima della perdita delle 2 di notte. Scriva una breve procedura: cosa può aspettare il mattino e cosa no, quale tecnico chiamare, fino a quale importo qualcuno può autorizzare un intervento senza di lei e da che punto va svegliata. Con questa pagina scritta, dormirà meglio.
+
+@@ 2e08d1b555
+Le opzioni per coprire serate e fine settimana
+
+@@ 8982f903c8
+<strong>I messaggi automatici della piattaforma.</strong> Comodi per inviare le istruzioni di arrivo al momento giusto. Non possono rispondere a «il codice non funziona».
+
+@@ b69510ef4c
+<strong>I turni con soci o un familiare.</strong> Regge fino alle prime ferie.
+
+@@ 15bda3010d
+<strong>Il supporto esternalizzato.</strong> Un team risponde agli ospiti dai suoi account, con le sue schede e le sue regole, la sera, nel fine settimana e anche di notte. Le passa solo ciò che richiede una sua decisione. È ciò che facciamo in MADADESK, dal Madagascar, in francese, inglese, spagnolo, italiano e russo: quindi non siamo neutrali. Questo tipo di supporto può aiutarla a passare da 10 a 30 alloggi senza rinunciare alle serate.
+
+@@ 98aa05f1fd
+Da dove cominciare
+
+@@ 7f4e42253d
+Rilegga i messaggi del mese scorso e li divida nelle cinque categorie qui sopra.
+
+@@ 5583fc973a
+Scriva il manuale dei tre alloggi che generano più domande.
+
+@@ 7cd47dc6e5
+Scriva la sua procedura per le emergenze su una pagina.
+
+@@ 4506d9ae2e
+Provi per un mese la copertura di serate e fine settimana, e guardi i tempi di risposta e le recensioni.
+
+@@ fa04b56169
+Gli ospiti sanno che non sono io a rispondere?
+
+@@ c9a3793ff8
+Non necessariamente. Le risposte partono dai suoi account, a suo nome, con il tono che ha scelto.
+
+@@ 76ae0ccbd0
+Sì, alla messaggistica, con un accesso limitato allo stretto necessario e un accordo di riservatezza firmato.
