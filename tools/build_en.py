@@ -3,6 +3,15 @@
 import re, os, sys
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 s = open(os.path.join(BASE, "index.html"), encoding="utf-8").read()
+# Langues de travail : le russe s'ajoute au français, à l'anglais, à l'espagnol et à l'italien (10/12/2026)
+FR_FIX = [
+    ("<li>Français, anglais, espagnol, italien</li>", "<li>Français, anglais, espagnol, italien, russe</li>"),
+    ("Français, anglais, espagnol et italien. Vos clients", "Français, anglais, espagnol, italien et russe. Vos clients"),
+    ("<dt>Langues de travail : FR, EN, ES, IT</dt><dd>4</dd>", "<dt>Langues de travail : FR, EN, ES, IT, RU</dt><dd>5</dd>"),
+]
+_s0 = s
+for a, b in FR_FIX: s = s.replace(a, b)
+if s != _s0: open(os.path.join(BASE, "index.html"), "w", encoding="utf-8").write(s)
 
 # ---------- Structure, <head>, liens ----------
 STRUCT = [
@@ -60,7 +69,7 @@ TEXT = [
     ("Depuis 2019", "Since 2019"),
     ("Réponse en moins de 24 h", "Reply within 24 hours"),
     ("Équipe humaine 24h/24, 7j/7", "Human team, 24/7"),
-    ("Français, anglais, espagnol, italien", "English, French, Spanish, Italian"),
+    ("Français, anglais, espagnol, italien, russe", "English, French, Spanish, Italian, Russian"),
     ("Qu'est-ce qui vous prend du temps aujourd'hui ?", "What's eating your time right now?"),
     ("Cochez tout ce qui s'applique.", "Tick everything that applies."),
     ("Répondre aux emails clients", "Answering customer emails"),
@@ -219,7 +228,7 @@ TEXT = [
     ("Année de création", "Founded"),
     ("Outils IA et d'automatisation maîtrisés", "AI and automation tools we know inside out"),
     ("Clients actifs sur 3 continents", "Active clients on 3 continents"),
-    ("Langues de travail : FR, EN, ES, IT", "Working languages: EN, FR, ES, IT"),
+    ("Langues de travail : FR, EN, ES, IT, RU", "Working languages: EN, FR, ES, IT, RU"),
     # S12
     ("Trois formules. Vous choisissez.", "Three plans. You choose."),
     ("Vous ne payez que ce dont vous avez besoin. Pas d'engagement minimum, pas de frais cachés.", "Pay only for what you need. No minimum term, no hidden fees."),
@@ -275,7 +284,7 @@ TEXT = [
     ("Puis-je arrêter quand je veux ?", "Can I stop whenever I want?"),
     ("Oui, il n'y a pas d'engagement minimum.", "Yes. There's no minimum term."),
     ("Dans quelles langues travaillez-vous ?", "Which languages do you work in?"),
-    ("Français, anglais, espagnol et italien. Vos clients sont servis dans leur langue, sans erreur de registre.", "English, French, Spanish and Italian. Your customers are served in their own language, in the right tone."),
+    ("Français, anglais, espagnol, italien et russe. Vos clients sont servis dans leur langue, sans erreur de registre.", "English, French, Spanish, Italian and Russian. Your customers are served in their own language, in the right tone."),
     ("Quels modes de paiement acceptez-vous ?", "Which payment methods do you accept?"),
     ("Virement bancaire (SEPA et international), Bitcoin, altcoins (ETH, USDT, BNB, SOL…), Western Union et MoneyGram. Pour les cryptomonnaies, les frais de réseau sont à la charge de l'envoyeur.",
      "Bank transfer (SEPA and international), Bitcoin, altcoins (ETH, USDT, BNB, SOL…), Western Union and MoneyGram. For crypto payments, network fees are paid by the sender."),

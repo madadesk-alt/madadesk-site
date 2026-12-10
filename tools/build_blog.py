@@ -191,3 +191,6 @@ print('sitemap ok')
 
 # Blog anglais (/en/blog/), généré après le blog français
 import build_blog_en  # noqa: F401
+
+# Versions espagnole, italienne et russe (/es/, /it/, /ru/), générées depuis les pages anglaises
+import build_i18n  # noqa: F401
