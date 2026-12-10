@@ -1,0 +1,119 @@
+@@ 48ca1e2593
+Gestión de Airbnb: responder a los huéspedes de noche y los fines de semana | MADADESK
+
+@@ 986e3b6dce
+¿Saben los huéspedes que no soy yo quien responde?
+
+@@ fc3e107075
+No necesariamente. Las respuestas salen de sus cuentas, con su nombre y en el tono que usted ha elegido.
+
+@@ 64168cc50d
+¿Qué pasa si hay una urgencia real por la noche?
+
+@@ 3a37b727bd
+Seguimos su procedimiento: llamar al profesional previsto, tranquilizar al huésped y avisarle a usted si la situación lo requiere.
+
+@@ 4ea917eef3
+¿Tengo que dar acceso a mis cuentas?
+
+@@ 480823a5a0
+Sí, a la mensajería, con un acceso limitado a lo necesario y un acuerdo de confidencialidad firmado.
+
+@@ aaced4e3e2
+Viernes, 23:50. «Hola, estamos en la puerta y el código de la caja de llaves no funciona». Si gestiona alquileres de corta duración, se sabe este mensaje de memoria. Y también sabe que el huésped no esperará a las 8 de la mañana para quitarle una estrella.
+
+@@ 4a3452a626
+Un gestor se pasa el día con los mensajes
+
+@@ f996baf791
+Limpieza, ropa de cama, entradas: todo eso se puede planificar. Los mensajes, no. Llegan durante la cena, en sus vacaciones, en plena noche. Y cuantos más alojamientos tiene, más se acumulan: diez apartamentos pueden suponer rápidamente decenas de mensajes al día en temporada alta.
+
+@@ ecf8a39b35
+En las plataformas de alquiler, la rapidez de respuesta cuenta. Influye en la experiencia del huésped, en sus reseñas y en su visibilidad. Si deja un mensaje sin respuesta tres horas, arriesga su valoración además del humor del huésped.
+
+@@ f429509521
+Los mensajes que llegan una y otra vez
+
+@@ d2b8fe001a
+Relea un mes de conversaciones y encontrará estos:
+
+@@ 6a7b11c860
+antes de la llegada: la dirección exacta, el aparcamiento, la hora de llegada posible, una salida tardía;
+
+@@ 847a996a93
+a la llegada: la caja de llaves, el código de la puerta, el piso, el interruptor que nadie encuentra;
+
+@@ 616c4e3aa2
+durante la estancia: el wifi, la calefacción, el agua caliente, la cafetera;
+
+@@ 8ef13d7c95
+a la salida: dónde dejar las llaves, a qué hora irse, la limpieza;
+
+@@ e59fa02a0d
+urgencias reales: una fuga de agua, una puerta atascada, un vecino descontento.
+
+@@ 3c8a643c5f
+Las respuestas de las cuatro primeras categorías ya las conoce. Téngalas a mano.
+
+@@ 8a433c1777
+Prepare un «manual de la casa» para cada alojamiento
+
+@@ d05fbf45fc
+Empiece por aquí, gestione solo o con ayuda. Para cada apartamento, una ficha sencilla:
+
+@@ 1c006f23f5
+acceso: dirección, código, dónde está la caja de llaves, fotos de la entrada;
+
+@@ cf14da23d2
+equipamiento: wifi, calefacción, electrodomésticos, con las pequeñas manías propias del alojamiento;
+
+@@ ae5d4577d1
+normas: horarios, ruido, basura, mascotas;
+
+@@ 40a8719c36
+contactos: limpieza, fontanero, cerrajero, vecino de confianza.
+
+@@ 96df73aaa3
+Con eso, cualquiera puede dar la respuesta correcta a las 23:50. Sin eso, depende de su memoria y de su teléfono.
+
+@@ eaed2b711e
+Urgencias: decida antes de que ocurran
+
+@@ 243682abc5
+Decida a quién llamar antes de la fuga de las 2 de la madrugada. Escriba un procedimiento breve: qué puede esperar a la mañana y qué no, a qué profesional llamar, hasta qué importe alguien puede autorizar una intervención sin usted y a partir de qué momento hay que despertarle. Con esa página escrita, dormirá mejor.
+
+@@ 2e08d1b555
+Opciones para cubrir tardes y fines de semana
+
+@@ 8982f903c8
+<strong>Los mensajes automáticos de la plataforma.</strong> Prácticos para enviar las instrucciones de llegada en el momento adecuado. No pueden responder a «el código no funciona».
+
+@@ b69510ef4c
+<strong>Turnos con socios o con un familiar.</strong> Aguanta hasta las primeras vacaciones.
+
+@@ 15bda3010d
+<strong>Soporte externalizado.</strong> Un equipo responde a los huéspedes desde sus cuentas, con sus fichas y sus normas, por la tarde, los fines de semana e incluso de noche. Solo le pasa lo que requiere su decisión. Es lo que hacemos en MADADESK, desde Madagascar, en francés, inglés, español, italiano y ruso: así que no somos neutrales. Este tipo de soporte puede ayudarle a pasar de 10 a 30 alojamientos y conservar sus tardes.
+
+@@ 98aa05f1fd
+Por dónde empezar
+
+@@ 7f4e42253d
+Relea los mensajes del mes pasado y clasifíquelos en las cinco categorías anteriores.
+
+@@ 5583fc973a
+Escriba el manual de los tres alojamientos que generan más preguntas.
+
+@@ 7cd47dc6e5
+Escriba su procedimiento de urgencias en una página.
+
+@@ 4506d9ae2e
+Pruebe durante un mes la cobertura de tardes y fines de semana, y mire sus tiempos de respuesta y sus reseñas.
+
+@@ fa04b56169
+¿Saben los huéspedes que no soy yo quien responde?
+
+@@ c9a3793ff8
+No necesariamente. Las respuestas salen de sus cuentas, con su nombre y en el tono que usted ha elegido.
+
+@@ 76ae0ccbd0
+Sí, a la mensajería, con un acceso limitado a lo necesario y un acuerdo de confidencialidad firmado.

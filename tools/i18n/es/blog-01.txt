@@ -1,0 +1,134 @@
+@@ fd2349ddaf
+¿IA o personas para la atención al cliente? Lo que la IA hace bien y en qué se equivoca | MADADESK
+
+@@ 6add826550
+¿Puede un chatbot sustituir por completo a un equipo de atención al cliente?
+
+@@ abc4ad238b
+Para preguntas sencillas y repetitivas, en parte. En cuanto hay dinero, una reclamación o una situación inusual de por medio, hace falta una persona que decida.
+
+@@ 0d552460c5
+¿La IA usa los datos de mis clientes?
+
+@@ 2cf68ec6a6
+Solo debería trabajar con la información que necesita, en herramientas controladas. Es un punto que hay que comprobar con cualquier proveedor, también con nosotros.
+
+@@ b53562fece
+¿Cómo usa MADADESK la IA?
+
+@@ c199eb4623
+Para clasificar, resumir y preparar borradores. Un miembro del equipo revisa y aprueba cada respuesta antes de enviarla.
+
+@@ 70f8bb9a8a
+Inicio
+
+@@ 0b9d2b2362
+Blog
+
+@@ d3b2bb33dd
+<a href="/en/#comment">Cómo funciona</a> <a href="/en/#formules">Planes</a> <a href="/en/blog/">Blog</a> <a href="/en/#faq">Preguntas</a>
+
+@@ 04e08fd8ac
+<a href="/en/">Inicio</a> / <a href="/en/blog/">Blog</a>
+
+@@ 8a2046b256
+Publicado el 29 de noviembre de 2026 por el equipo de MADADESK · <a href="§FR§" lang="fr" hreflang="fr">Lire en français</a>
+
+@@ 0f4ccd9995
+Seguramente ya le han ofrecido «un chatbot con IA que responde a todo, 24/7, por el precio de un café». Es tentador, y en parte es verdad. La otra parte le puede costar clientes.
+
+@@ 20f13be8d4
+Lo que la IA hace bien
+
+@@ ea1d7f8c4c
+La IA se ha vuelto buena en varias tareas:
+
+@@ 822721d1b7
+<strong>Redactar rápido.</strong> Un borrador de respuesta claro y educado en pocos segundos, en varios idiomas.
+
+@@ 315a806ec4
+<strong>Clasificar.</strong> Detectar que un mensaje trata de una devolución, un retraso en la entrega o una reclamación, y archivarlo.
+
+@@ 30fd73f814
+<strong>Resumir.</strong> Convertir un hilo de quince mensajes en tres líneas útiles.
+
+@@ 8f474f60ef
+<strong>Responder preguntas sencillas</strong> cuando la información es clara y está actualizada: horarios, plazos, procedimientos.
+
+@@ 8ada9e914a
+<strong>Trabajar de noche.</strong> Responde a las 3 de la madrugada tan rápido como a mediodía.
+
+@@ 45cb796f54
+Dónde se equivoca
+
+@@ fc4f7bc1c4
+Sus errores le cuestan dinero:
+
+@@ cc3b343184
+<strong>Se inventa cosas con total seguridad.</strong> Si la información no está en lo que se le ha dado, puede inventar una respuesta verosímil. Un plazo de reembolso inventado, un gesto comercial prometido, una política de cancelación que no existe.
+
+@@ 620e2c3396
+<strong>Interpreta mal las situaciones tensas.</strong> Un cliente enfadado, uno irónico o alguien que escribe medio en abreviaturas: la IA a menudo responde fuera de lugar, o con demasiada cortesía para la situación.
+
+@@ 0c1532457e
+<strong>No ve lo que se sale del marco.</strong> Una petición inusual, un cliente fiel que merece un trato especial, una señal de fraude: eso requiere criterio.
+
+@@ d25e164c2c
+<strong>No asume ninguna responsabilidad.</strong> Si se compromete en nombre de su empresa, es usted quien asume las consecuencias.
+
+@@ 430d9356b0
+Lo que aportan las personas
+
+@@ 3525dd038c
+Un buen agente sabe cuándo no responder enseguida, cuándo llamar a un compañero, cuándo tener un gesto y cuándo decir que no sin perder al cliente. También se da cuenta de que la misma pregunta llega diez veces en una semana y le avisa de que hay que reescribir la ficha del producto.
+
+@@ 619cfee671
+El inconveniente es conocido: una persona cuesta más, duerme por la noche y no escribe tan rápido como una máquina.
+
+@@ e571e6add8
+La combinación que funciona
+
+@@ 8bc6e1bc0a
+Reparta el trabajo entre ambas:
+
+@@ bbc50832cf
+<strong>La IA clasifica y prepara</strong> una respuesta a partir de su propia información.
+
+@@ 9b721215ab
+<strong>Una persona revisa</strong> antes de enviar, corrige, ajusta el tono y se encarga de todo lo que se sale de lo normal.
+
+@@ a8d048b655
+<strong>Los temas delicados siguen en manos humanas</strong> de principio a fin: reembolsos, litigios, reclamaciones, clientes clave.
+
+@@ f01cce7ede
+<strong>Usted conserva las decisiones</strong>: lo que el equipo puede conceder solo y lo que tiene que volver a usted.
+
+@@ b77f3beeee
+Así trabajamos en MADADESK: la IA acelera, una persona verifica. Tiene la rapidez de la máquina sin el riesgo de que una respuesta errónea llegue a un cliente que ya está descontento.
+
+@@ 13ac864d5a
+Cómo saber qué le conviene
+
+@@ 16e57eda35
+Si sus preguntas son muy repetitivas y con poco en juego (horarios, seguimiento de paquetes), un chatbot bien alimentado puede encargarse de una parte.
+
+@@ bf955cd4d2
+Si sus clientes le escriben sobre dinero, su viaje, su salud o su cuenta, mantenga a una persona en el circuito.
+
+@@ 245a017761
+En cualquier caso, pruébelo: haga que la IA responda a veinte mensajes reales del mes pasado y reléalos. Verá en qué puede confiar en ella.
+
+@@ 61e5a855fa
+<strong>¿Se pregunta qué podría delegar?</strong> Describa sus tareas en la auditoría gratuita: le respondemos por escrito en menos de 24 horas, sin llamadas y sin compromiso.
+
+@@ 6689f94daf
+<a href="/en/#formules">Ver nuestros planes y precios</a>
+
+@@ 5e98502088
+¿La IA usa los datos de mis clientes?
+
+@@ 64971cef1b
+Solo debería trabajar con la información que necesita, en herramientas controladas. Es un punto que hay que comprobar con cualquier proveedor, también con nosotros.
+
+@@ c33b121868
+<a href="/en/blog/">← Todos los artículos</a>
