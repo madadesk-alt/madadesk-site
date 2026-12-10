@@ -1,0 +1,119 @@
+@@ 2a42165983
+Respuestas tipo de atención al cliente que suenan naturales | MADADESK
+
+@@ 442a6c6564
+Cómo detectar las preguntas que se repiten, crear respuestas tipo con partes personalizables y mantener el tono de su marca, con un ejemplo de antes y después.
+
+@@ 4cf0c23c40
+¿Cuántas respuestas tipo necesito?
+
+@@ 0a883182f6
+Empiece con una decena, para las preguntas que más recibe. Añada otras a medida que lleguen mensajes nuevos.
+
+@@ 216bc33d53
+¿Cómo evito que una respuesta tipo suene a robot?
+
+@@ 3925fc0b58
+Empiece con el nombre del cliente y una frase que retome su pregunta, mantenga un núcleo fijo y termine con el siguiente paso para ese cliente.
+
+@@ decfee7932
+¿Puede la IA sustituir a las respuestas tipo?
+
+@@ 944b7a4f0b
+Puede adaptarlas más rápido, siempre que trabaje a partir de sus plantillas y sus reglas. Haga que una persona revise sus respuestas antes de enviarlas.
+
+@@ 54574cf44d
+Sus clientes hacen a menudo las mismas preguntas, y usted escribe a menudo las mismas respuestas. Las respuestas tipo le ahorran ese tiempo. Mal escritas, hacen que el cliente sienta que habla con un robot. Unas pocas reglas le ayudan a evitarlo.
+
+@@ 62c09eca36
+Encuentre las diez preguntas que más se repiten
+
+@@ 919991a70e
+Abra sus cincuenta últimos mensajes de clientes y anote en una línea la pregunta de cada cliente. Después agrupe las preguntas parecidas. Una decena de temas suele cubrir la mayoría: seguimiento de pedidos o reservas, plazos de entrega, cambios, cancelaciones, pago, información práctica.
+
+@@ b72f918ec5
+Empiece por esas diez. Escriba plantillas para los casos más raros a medida que aparezcan.
+
+@@ b47161faa5
+Una plantilla sirve de base
+
+@@ 6737f273d8
+Construya cada respuesta tipo en tres partes:
+
+@@ d5d042b2f7
+<strong>Una apertura personal.</strong> El nombre del cliente y una frase que retoma su pregunta con sus palabras. «Hola, Claire: me pregunta si puede llegar a Roma un día antes».
+
+@@ 6b88224cb1
+<strong>El núcleo de la respuesta.</strong> La parte fija: la información, el procedimiento, el enlace útil. La escribe una vez, con cuidado.
+
+@@ 040eeb1454
+<strong>Un final a medida.</strong> El siguiente paso para este cliente: qué hará usted, qué tiene que hacer él y cuándo.
+
+@@ 9d590d30a2
+Marque con claridad en sus plantillas las partes que hay que completar, por ejemplo [NOMBRE] o [FECHA]. Quien responda no podrá pasarlas por alto, y evitará enviar «Hola, [NOMBRE]» por error.
+
+@@ 9da0219f1b
+Mantenga su tono
+
+@@ f912512302
+Una plantilla debe sonar como usted. Antes de escribir, relea cinco de sus mejores respuestas y anote algunas pautas:
+
+@@ e1bc52cf38
+de usted o de tú;
+
+@@ 9f3dde2799
+la extensión habitual de sus mensajes;
+
+@@ a9d39092d9
+sus fórmulas de saludo y de despedida;
+
+@@ 30a6c055aa
+las palabras que usa y las que evita.
+
+@@ e17aec53a9
+Escriba estas pautas al principio de su archivo de plantillas. Cualquiera que responda en su nombre las usa, y sus clientes reciben el mismo tono de un mensaje a otro.
+
+@@ 840d8774dd
+Antes y después
+
+@@ 671043fda3
+<strong>Antes:</strong> «Buenos días, hemos recibido su solicitud y le agradecemos su mensaje. Su pedido se está procesando y se enviará lo antes posible. No dude en contactarnos para cualquier otra consulta. Atentamente».
+
+@@ 5ebe199149
+Este mensaje podría enviarse a cualquiera, y el cliente sigue sin saber cuándo llegará el paquete.
+
+@@ 8f8b35c5e9
+<strong>Después:</strong> «Hola, Marc: su pedido del 2 de diciembre (n.º 1187) sale mañana. Recibirá el enlace de seguimiento por email en cuanto se envíe, y la entrega suele tardar de 2 a 3 días. Dígame si necesita cualquier otra cosa».
+
+@@ be09a20152
+El núcleo del mensaje (envío, enlace de seguimiento, plazo de entrega) es el mismo para todos los clientes. Cambian el nombre, el número de pedido, la fecha y el plazo.
+
+@@ 1c90d93c58
+Los errores que delatan el copiar y pegar
+
+@@ dc5b77d748
+No responder a lo que se pregunta: el cliente hace dos preguntas y la plantilla responde a una.
+
+@@ 475f3903e5
+Pegar una plantilla larga cuando el cliente espera una línea.
+
+@@ 2f58013e67
+Mantener información desfasada: un plazo de entrega antiguo, un enlace roto, el precio del año pasado.
+
+@@ 1338356f50
+Enviar tres veces el mismo mensaje al mismo cliente.
+
+@@ 046353c4d9
+Revise sus plantillas una vez por trimestre y después de cualquier cambio de precios, plazos o procedimientos.
+
+@@ b4810d9507
+Plantillas e IA
+
+@@ 9495333205
+Una herramienta de IA puede elegir la plantilla adecuada y adaptarla al mensaje del cliente. También puede inventar información que no está en sus plantillas. En MADADESK, la IA prepara la respuesta a partir de sus plantillas y sus reglas, y una persona la revisa antes de enviarla.
+
+@@ 803ff0bba2
+Esta semana, escriba las tres plantillas que más va a usar. Úselas dos semanas, corrija lo que suene raro y pase después a las siete siguientes.
+
+@@ 6a17a4e026
+Empiece con el nombre del cliente y una frase que retome su pregunta, mantenga un núcleo fijo y termine con el siguiente paso para ese cliente.

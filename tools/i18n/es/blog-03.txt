@@ -1,0 +1,143 @@
+@@ 088bd10474
+Reclamar facturas impagadas: método, calendario y delegación | MADADESK
+
+@@ 7ef603029b
+¿Cuándo debo reclamar una factura impagada?
+
+@@ 420995166b
+Al día siguiente del vencimiento, con un mensaje neutro. Un recordatorio amable unos días antes del vencimiento evita algunos retrasos.
+
+@@ cfdf080360
+¿Qué puedo cobrar a un cliente profesional que paga tarde?
+
+@@ d679e89423
+En la UE, un cliente profesional que paga tarde debe intereses de demora y una indemnización fija de 40 € por costes de cobro por cada factura. Compruebe cómo aplica su país estas normas e indíquelas en sus facturas.
+
+@@ c437440d37
+¿Puedo externalizar mis recordatorios de pago?
+
+@@ 33f51c99dd
+Sí. El proveedor envía los recordatorios según su calendario, con sus plantillas, y lleva el seguimiento de los pagos. Los planes de pago, los litigios y los requerimientos formales quédeselos usted.
+
+@@ 79515bd3ed
+Publicado el 3 de diciembre de 2026 por el equipo de MADADESK · <a href="§FR§" lang="fr" hreflang="fr">Lire en français</a>
+
+@@ 97a908f679
+Entregó, facturó y el vencimiento pasó hace tres semanas. Sabe que debería enviar un recordatorio y lo deja para mañana, luego para la semana que viene. A muchos autónomos y pequeños empresarios les incomoda reclamar a un cliente. Puede convertirlo en una rutina y dejarlo en manos de otra persona.
+
+@@ 332b4fed3f
+Las normas, en resumen
+
+@@ f9f41d43bc
+En la Unión Europea, una directiva de 2011 sobre morosidad fija el marco entre empresas. Cada país la aplica en su propia legislación. En Francia, por ejemplo, un cliente sin plazo pactado tiene 30 días desde la entrega o la prestación para pagar. Con acuerdo, el plazo no puede superar 60 días desde la fecha de la factura, o 45 días fin de mes.
+
+@@ 3d6420619c
+Un cliente profesional que paga tarde le debe intereses de demora y una indemnización fija de 40 € por costes de cobro por cada factura. En Francia, ambos deben figurar en sus facturas y en sus condiciones de venta. Revise sus plantillas: muchos autónomos los olvidan.
+
+@@ 7a4ba79074
+Las normas cambian con los particulares y de un país a otro. Si tiene dudas, pregunte a su asesor.
+
+@@ 2020dea3c0
+Prepárelo antes de enviar la factura
+
+@@ e1a3c1b3c4
+Una factura clara evita parte de los retrasos:
+
+@@ 7aeac7b87d
+una fecha de vencimiento exacta («a pagar antes del 15 de enero») en lugar de «a 30 días»;
+
+@@ dc3650250f
+el destinatario correcto: en muchos clientes, las facturas las paga el departamento de contabilidad;
+
+@@ df7b8f50b7
+las referencias que espera el cliente, como un número de pedido;
+
+@@ 7b825ca224
+sus datos bancarios y una forma fácil de pagar.
+
+@@ 9558e453ae
+Si la envía a la dirección equivocada, nadie la lee y pierde tres semanas.
+
+@@ 08328cc4d1
+Un calendario de recordatorios sencillo
+
+@@ 9437eafb32
+Fije sus pasos una vez y aplíquelos a cada factura. Un ejemplo que puede adaptar:
+
+@@ 142c79ec65
+<strong>Tres días antes del vencimiento:</strong> un recordatorio amable. «Le recuerdo que la factura n.º 2041 vence el viernes».
+
+@@ 8feab30dd7
+<strong>Al día siguiente del vencimiento:</strong> un recordatorio neutro con la factura adjunta. A menudo el cliente se olvidó o perdió la factura.
+
+@@ 3d4b5e758b
+<strong>Quince días después:</strong> un recordatorio más directo que pide una fecha de pago.
+
+@@ abc68588db
+<strong>Treinta días después:</strong> un mensaje firme que menciona las penalizaciones indicadas en la factura.
+
+@@ 7f9c059a44
+<strong>Después:</strong> un requerimiento formal y, si nada se mueve, las vías legales. Este paso lo gestiona usted.
+
+@@ c933093037
+El tono: firme en el fondo, educado en la forma
+
+@@ 1cac1390fa
+Quiere cobrar y conservar al cliente. Un recordatorio agresivo puede costarle la relación por unos pocos días ganados. Uno demasiado tímido puede pasar desapercibido entre los demás emails de su cliente.
+
+@@ c154ad1164
+Algunas reglas que funcionan:
+
+@@ fff8c3fbda
+Un mensaje corto, con el número de factura, el importe y el vencimiento en las primeras líneas.
+
+@@ 151f345b4e
+Una pregunta sencilla al final: «¿Podría confirmarme la fecha de pago?».
+
+@@ 9ec2ff1c67
+Sin reproches ni insinuaciones. Puede que su cliente tenga un problema de tesorería, o que la factura esté en la mesa de un compañero.
+
+@@ b1a09856f6
+Una respuesta rápida cuando el cliente contesta. Si propone un plan de pagos, déjelo por escrito y haga el seguimiento.
+
+@@ b27ce89b17
+Lo que un asistente puede gestionar solo y lo que se queda con usted
+
+@@ 5ed75aa398
+Los recordatorios de pago se prestan a la delegación porque la tarea se repite y sigue reglas. Escriba esas reglas antes de delegar nada.
+
+@@ 7f83d3dfe9
+<strong>El asistente puede gestionar solo:</strong>
+
+@@ 3e2cc30fbc
+el envío de recordatorios según su calendario;
+
+@@ c531105d55
+la comprobación de los pagos recibidos y la actualización de la hoja de seguimiento;
+
+@@ 8f4d97e6f6
+el reenvío de una factura perdida o corregida (dirección, referencia);
+
+@@ bafc3f2268
+un informe escrito periódico: quién ha pagado, quién va con retraso, quién ha dicho qué.
+
+@@ bd93055072
+<strong>Usted conserva:</strong>
+
+@@ 62e6f2e974
+los planes de pago y los descuentos;
+
+@@ 61aa68e4a0
+los litigios sobre el trabajo en sí;
+
+@@ 84d1df1fe8
+los requerimientos formales y cualquier paso legal;
+
+@@ b12441ea16
+los clientes que quiere tratar en persona.
+
+@@ a24c7fd074
+En MADADESK enviamos las facturas y los recordatorios desde sus herramientas, siguiendo sus reglas, y una persona revisa cada importe y cada destinatario antes de enviar. No tenemos acceso a sus cuentas bancarias.
+
+@@ 01aedecd88
+Saque la lista de sus facturas vencidas y ordénelas por antigüedad. Escriba tres plantillas de recordatorio, de la más suave a la más firme. Después decida quién las envía cada semana, usted u otra persona. Una vez fijado el calendario, ya no tendrá que pensar en ello.
