@@ -5,9 +5,12 @@
 $destinataire = 'contact@madadesk.agency';
 $expediteur   = 'contact@madadesk.agency'; // doit être une adresse du domaine pour ne pas finir en spam
 
-$en     = (($_POST['lang'] ?? '') === 'en');
-$accueil = $en ? '/en/' : '/';
-$merci   = $en ? '/en/thank-you.html' : '/merci.html';
+$langues = ['en' => 'anglais', 'es' => 'espagnol', 'it' => 'italien', 'ru' => 'russe'];
+$lang    = $_POST['lang'] ?? '';
+$lang    = isset($langues[$lang]) ? $lang : 'fr';
+$en      = ($lang !== 'fr'); // toute version étrangère
+$accueil = $en ? "/$lang/" : '/';
+$merci   = $en ? "/$lang/thank-you.html" : '/merci.html';
 
 if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
     header('Location: /');
@@ -34,10 +37,10 @@ if ($nom === '' || !$email || $message === '' || mb_strlen($message) > 5000 || m
     exit;
 }
 
-$sujet = '=?UTF-8?B?' . base64_encode(($en ? '[EN] ' : '') . 'Demande d\'audit gratuit - ' . $nom) . '?=';
+$sujet = '=?UTF-8?B?' . base64_encode(($en ? '[' . strtoupper($lang) . '] ' : '') . 'Demande d\'audit gratuit - ' . $nom) . '?=';
 
 $corps  = "Nouvelle demande d'audit depuis madadesk.agency\n\n";
-$corps .= "Langue du site : " . ($en ? "anglais" : "français") . "\n";
+$corps .= "Langue du site : " . ($langues[$lang] ?? "français") . "\n";
 $corps .= "Nom : $nom\n";
 $corps .= "Email : $email\n\n";
 $corps .= "Ce qui lui prend le plus de temps :\n$message\n\n";
