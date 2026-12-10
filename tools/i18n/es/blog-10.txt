@@ -1,0 +1,104 @@
+@@ bef87d14e9
+Externalizar: los primeros 30 días, semana a semana | MADADESK
+
+@@ cdc42f5c7c
+¿Cuánto tiempo me exige el arranque?
+
+@@ 17c1f097d3
+La primera semana es la que más: preparar accesos, procedimientos y ejemplos, y después responder preguntas. A partir de ahí, su tiempo disminuye a medida que se escriben las reglas.
+
+@@ 3529d4f3e8
+¿Necesito procedimientos escritos antes de empezar?
+
+@@ fefb8d71e4
+No. Para empezar bastan unas notas o unos ejemplos. El equipo completa los procedimientos con sus respuestas a sus preguntas.
+
+@@ 69b5b60c67
+¿Qué tareas debo delegar primero?
+
+@@ 3b81ffbff4
+Las que son fáciles de comprobar, como clasificar emails o introducir datos. Las respuestas a clientes vienen después, una vez fijados el tono y las reglas.
+
+@@ af409ba55b
+¿Puedo dejarlo después del primer mes?
+
+@@ 86e9336792
+En MADADESK, sí: nuestros planes no tienen permanencia mínima.
+
+@@ ed05a1dccc
+El primer mes dedica algo de tiempo a explicar, el equipo hace preguntas y después usted revisa cada vez menos. Así puede repartir esas cuatro semanas para que el esfuerzo inicial siga dando fruto.
+
+@@ 2e0c9347e4
+Antes de empezar: la auditoría
+
+@@ 0121511ee4
+Nos describe lo que le quita tiempo, por formulario o por email. En MADADESK le respondemos por escrito en menos de 24 horas con lo que podemos asumir. Sabe qué tareas se quita de encima antes de comprometerse a nada.
+
+@@ f46b105eea
+Semana 1: puesta en marcha
+
+@@ 73b7800eaf
+Juntos hacemos la lista de las tareas, las reglas que hay que seguir y los accesos necesarios. Es la semana que más tiempo le pide. Prepare:
+
+@@ f19722dc9e
+los accesos, en forma de cuentas de miembros del equipo;
+
+@@ 6cbd4326d7
+sus respuestas tipo y procedimientos, aunque estén incompletos;
+
+@@ 1f4230ba49
+algunos ejemplos de lo que usted consideraría un buen trabajo;
+
+@@ 3ff504b1f9
+los casos en que el equipo debe consultarle antes de actuar: un reembolso, un cliente descontento, una compra;
+
+@@ bc37dedaed
+cómo localizarle en caso de urgencia.
+
+@@ 81567b6fb5
+No pasa nada si los documentos están incompletos: el equipo completa sus procedimientos a medida que hace preguntas. Con nosotros, de la auditoría al lanzamiento pasa menos de una semana.
+
+@@ e5ccf1ead7
+Semana 2: primeras tareas
+
+@@ 3a4790c0a7
+El equipo empieza y hace preguntas. Es normal, y una buena señal: alguien que no pregunta nada al principio está adivinando.
+
+@@ 31fbe3682a
+Responda por escrito, en un solo hilo o un solo documento. Cada respuesta se convierte en una regla sobre la que el equipo no tendrá que volver a preguntar. Empiece por tareas fáciles de comprobar, como clasificar emails o introducir datos, antes que las que ponen su nombre delante de los clientes.
+
+@@ a4cb88bec5
+Revise lo que sale, al menos por muestreo.
+
+@@ 34587d034c
+Semana 3: revisar menos, corregir mejor
+
+@@ cbc9895485
+Las preguntas disminuyen. Puede revisar menos, sin perder de vista los casos delicados.
+
+@@ fefabf04e6
+Cuando algo no está bien, corrija la regla en lugar del mensaje. «Responda a este cliente así» corrige un caso. «Cuando un cliente pide un gesto comercial, ofrezca primero un vale» corrige todos los siguientes.
+
+@@ c3ed1f37c2
+Semana 4: primer balance
+
+@@ 491d7dd97b
+Mire tres cuestiones: qué funciona, qué sigue necesitándole a usted y qué podría añadir. Durante los dos primeros meses le enviamos un informe escrito cada semana, lo que hace este balance rápido.
+
+@@ d696044434
+También es el momento de decidir lo que sigue. Nuestros planes no tienen permanencia mínima: añade tareas, quita algunas o lo deja.
+
+@@ b09781ec13
+Señales de que todo empieza bien
+
+@@ 3e2918e141
+Las preguntas del equipo tratan de casos nuevos, no otra vez de los mismos temas.
+
+@@ 9b3c36d514
+Revisa por muestreo, no mensaje a mensaje.
+
+@@ f604d7418d
+Sus procedimientos están más completos que el primer día.
+
+@@ e093da179c
+Si al cabo de un mes sigue revisándolo todo y respondiendo a las mismas preguntas, háblelo con su proveedor y busquen juntos las reglas que todavía no están claras.

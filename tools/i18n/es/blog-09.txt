@@ -1,0 +1,134 @@
+@@ cb4782aa41
+Externalizar con seguridad: accesos, contraseñas y RGPD | MADADESK
+
+@@ fa6ca44578
+¿Debo dar mi contraseña a un asistente externo?
+
+@@ 9c9ee60733
+No. Cree una cuenta de miembro del equipo con permisos limitados. Si la herramienta no lo permite, comparta el acceso mediante un gestor de contraseñas y no por email.
+
+@@ ceabfddc6d
+¿El RGPD prohíbe trabajar con un equipo fuera de la UE?
+
+@@ 5cc39c0224
+No, pero la transferencia tiene que estar cubierta, normalmente por las cláusulas contractuales tipo de la Comisión Europea, y un contrato de encargo del tratamiento tiene que establecer qué hace el proveedor con sus datos.
+
+@@ 4471d46d33
+¿Basta con un acuerdo de confidencialidad?
+
+@@ 55eb1d0cf5
+Protege la información de su negocio. Para los datos personales de sus clientes, también necesita el contrato de encargo del tratamiento que exige el artículo 28 del RGPD.
+
+@@ a6420d776a
+¿Qué hago cuando termina la colaboración?
+
+@@ a3174101f6
+Desactive las cuentas, retire los accesos compartidos, cambie las contraseñas compartidas, recupere sus documentos de trabajo y pida una confirmación por escrito de que los datos se han eliminado.
+
+@@ 600b71b48e
+Publicado el 7 de diciembre de 2026 por el equipo de MADADESK · <a href="§FR§" lang="fr" hreflang="fr">Lire en français</a>
+
+@@ acdc146326
+Confiar su bandeja de entrada o su back office a alguien de fuera significa abrir cuentas que contienen sus fichas de clientes y sus facturas. Muchos empresarios preguntan por la seguridad antes que por el precio, y hacen bien. Esto es lo que conviene dejar resuelto antes del primer día, trabaje con quien trabaje.
+
+@@ ff29938291
+Empiece por una lista de accesos
+
+@@ 9f856da2a7
+Repase las tareas que quiere delegar y anote, para cada una, la herramienta que necesita. Responder a los clientes requiere el buzón de soporte. No requiere su buzón personal ni el banco.
+
+@@ 5c14b3ce32
+Esa lista fija el perímetro. Lo que no está en ella sigue cerrado. Si más adelante aparece una tarea nueva, añade entonces el acceso que necesita.
+
+@@ 0b18cf9b0b
+Una cuenta por persona, nunca la suya
+
+@@ 9d96c61648
+La mayoría de las herramientas permiten crear una cuenta de miembro del equipo con permisos limitados: Google Workspace, Microsoft 365, Shopify, programas de facturación y de reservas. Cree una a nombre de la persona que trabaja para usted, solo con los permisos que necesita.
+
+@@ 3794805561
+Si comparte su propio acceso, pierde el rastro de quién hizo qué, y cortar el acceso le obliga a cambiar su contraseña en todos los sitios donde la usa. Con una cuenta dedicada, el historial muestra quién hizo cada acción, y cierra esa cuenta sin tocar la suya.
+
+@@ f36f4957fb
+Las contraseñas no se envían por email
+
+@@ 0e0286410b
+Una contraseña enviada por email o por WhatsApp se queda en el historial de los dos lados. Si una herramienta no tiene cuentas de miembros del equipo, comparta el acceso mediante un gestor de contraseñas que permita compartir, como Bitwarden o 1Password. La persona puede iniciar sesión sin leer la contraseña, y usted retira el acceso compartido con un clic.
+
+@@ 99608bfbfb
+Mantenga activada la verificación en dos pasos. En una cuenta de miembro del equipo, funciona en el teléfono de esa persona. En un acceso compartido, acuerde con su proveedor quién recibe el código y cómo.
+
+@@ 020a1bca95
+Lo que le pide el RGPD
+
+@@ 23ac356ec2
+Si su proveedor trata datos personales por cuenta suya (nombres, emails y direcciones de sus clientes), el RGPD lo considera su encargado del tratamiento. El artículo 28 exige entonces un contrato escrito que establezca qué puede hacer con esos datos, durante cuánto tiempo y qué pasa con ellos cuando termina el trabajo.
+
+@@ 3746b4dfe9
+Si el equipo trabaja fuera de la Unión Europea, también hay una transferencia de datos. Madagascar no está en la lista de la Comisión Europea de países con un nivel de protección adecuado, así que la transferencia suele cubrirse con las cláusulas contractuales tipo de la Comisión.
+
+@@ 202410842c
+Si tiene dudas sobre su propio caso, la web de la autoridad de protección de datos de su país explica estas obligaciones, y un abogado puede revisar su contrato.
+
+@@ 6e68db88d6
+El RGPD cubre los datos personales. Sus precios, márgenes, proveedores y proyectos no son datos personales. Eso lo cubre un acuerdo de confidencialidad, firmado antes de dar cualquier acceso. Compruebe lo que dice sobre el final de la colaboración y su duración: la confidencialidad debe continuar después de que dejen de trabajar juntos.
+
+@@ d04d640ae2
+El día que lo deja
+
+@@ 9bcad6518a
+Prepare la salida desde el principio, porque es entonces cuando los accesos olvidados se quedan abiertos. El último día:
+
+@@ abc0b105a6
+desactive las cuentas de miembros del equipo;
+
+@@ d953a534ef
+retire los accesos compartidos del gestor de contraseñas;
+
+@@ a6eb62a05a
+cambie las contraseñas que no pudo compartir de otra forma;
+
+@@ 99cf999ad6
+recupere sus documentos de trabajo: respuestas tipo, procedimientos, archivos de seguimiento;
+
+@@ 4d098395af
+pida una confirmación por escrito de que las copias de sus datos se han eliminado.
+
+@@ 50cdc89c8f
+Si ha mantenido al día la lista de accesos desde el principio, sabe exactamente qué cerrar.
+
+@@ 33252e5c2f
+Preguntas que hacer a un proveedor
+
+@@ 1c3a7acefb
+¿Qué accesos necesita, herramienta por herramienta?
+
+@@ 68e3f951ef
+¿Quién verá mis datos en su equipo?
+
+@@ cb1524913f
+¿Firma un acuerdo de confidencialidad antes de empezar?
+
+@@ 8cc2d3f3a7
+¿Cómo cubre la transferencia de datos si trabaja fuera de la UE?
+
+@@ 20906ebe5c
+¿Qué hace con mis datos cuando termina el trabajo?
+
+@@ 6d5ab681c9
+Pida las respuestas por escrito.
+
+@@ 2a38537dab
+En MADADESK
+
+@@ 019c582859
+Trabajamos con accesos limitados a lo que necesitan las tareas, y puede retirar cualquiera de ellos en cualquier momento. Cada colaboración empieza con un acuerdo de confidencialidad firmado. Elaboramos la lista de accesos durante la puesta en marcha, antes del primer día de trabajo.
+
+@@ 3104d78ee5
+No. Cree una cuenta de miembro del equipo con permisos limitados. Si la herramienta no lo permite, comparta el acceso mediante un gestor de contraseñas y no por email.
+
+@@ cc520ad277
+No, pero la transferencia tiene que estar cubierta, normalmente por las cláusulas contractuales tipo de la Comisión Europea, y un contrato de encargo del tratamiento tiene que establecer qué hace el proveedor con sus datos.
+
+@@ f3f89db00e
+Protege la información de su negocio. Para los datos personales de sus clientes, también necesita el contrato de encargo del tratamiento que exige el artículo 28 del RGPD.

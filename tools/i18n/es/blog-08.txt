@@ -1,0 +1,95 @@
+@@ 578179224c
+Externalizar la atención al cliente: ventajas, riesgos, método | MADADESK
+
+@@ ff06a8a383
+¿Cuánto se tarda en poner en marcha una atención al cliente externalizada?
+
+@@ 43ce3ce341
+Con reglas claras y acceso a sus herramientas, bastan unos días para empezar con las preguntas sencillas. El resto se añade poco a poco.
+
+@@ 3fc86f1236
+¿Sabrán mis clientes que el servicio está externalizado?
+
+@@ fdbcdbeee3
+No necesariamente. Las respuestas salen de sus herramientas y con su nombre, en el tono que usted ha definido.
+
+@@ 65a89b3a0b
+¿Puedo quedarme algunos temas?
+
+@@ 4ea3318b08
+Sí. Incluso es recomendable: los reembolsos importantes, los litigios o los clientes clave pueden volver siempre a usted.
+
+@@ 8a06c1157f
+Sus clientes escriben por la tarde, los fines de semana, durante sus reuniones. A partir de cierto volumen, responder a todo usted mismo deja de ser sostenible. Externalizar puede resolver el problema, siempre que lo haga con método.
+
+@@ a86578c864
+Lo que gana
+
+@@ ef6f2f26f1
+<strong>Tiempo.</strong> Las preguntas repetitivas (seguimiento de pedidos, horarios, devoluciones, contraseñas) pasan a otra persona. Usted conserva las decisiones.
+
+@@ c1d201cd10
+<strong>Respuestas más rápidas.</strong> Un equipo dedicado responde también por la tarde y los fines de semana, cuando usted no puede.
+
+@@ 9951a6ea87
+<strong>Un coste que sigue a su actividad.</strong> Paga por un volumen o un plan. Una contratación a tiempo completo cuesta lo mismo en los periodos tranquilos.
+
+@@ 782d557345
+<strong>Varios idiomas.</strong> Útil en cuanto vende en el extranjero.
+
+@@ dc3c0796d7
+Los riesgos reales
+
+@@ 669300abba
+Externalizar tiene riesgos. La mayoría de los problemas vienen de cuatro sitios:
+
+@@ 5d1840ba9f
+<strong>Respuestas genéricas.</strong> El cliente siente que habla con alguien que no conoce su producto.
+
+@@ ab4c1a74b7
+<strong>Errores en temas delicados</strong>: reembolsos, gestos comerciales, reclamaciones.
+
+@@ 224a56364b
+<strong>Perder el contacto con sus clientes.</strong> Deja de saber qué preguntan o qué les molesta.
+
+@@ f03c66cd63
+<strong>La confidencialidad de los datos.</strong> Un proveedor accede a sus pedidos, sus emails y a veces sus pagos.
+
+@@ 77d1f1e690
+Cómo hacerlo bien
+
+@@ 05b8af8d19
+<strong>Empiece por lo que se repite.</strong> Haga la lista de sus 10 preguntas más frecuentes y empiece por ahí. Deje para más adelante las reclamaciones delicadas.
+
+@@ 4b03759283
+<strong>Ponga sus reglas por escrito.</strong> Lo que el proveedor puede decidir solo (reenviar un paquete, por ejemplo) y lo que tiene que volver a usted (un reembolso por encima de cierto importe).
+
+@@ c15d8e594e
+<strong>Mantenga sus herramientas.</strong> El proveedor debe trabajar en su buzón, su herramienta de tickets o su chat, sin una plataforma nueva que usted tenga que aprender.
+
+@@ a7fa4b293c
+<strong>Exija un acuerdo de confidencialidad</strong> y accesos limitados a lo necesario.
+
+@@ 6060352111
+<strong>Revise al principio.</strong> Durante las primeras semanas, compruebe cada semana una muestra de respuestas, y después con menos frecuencia.
+
+@@ bb28b97fa1
+<strong>Pida informes periódicos</strong>: volúmenes, tiempos de respuesta, preguntas recurrentes. Estos informes le mantienen en contacto con sus clientes.
+
+@@ b2672d97c2
+El lugar de la IA
+
+@@ 294c9c93c8
+La IA escribe rápido y trabaja de noche, y a veces se equivoca con mucha seguridad. Deje que la IA prepare las respuestas y que una persona las revise antes de enviarlas y se ocupe de todo lo inusual. Va rápido sin arriesgarse a dar una respuesta errónea a un cliente descontento.
+
+@@ f95c0fb3fe
+Para quién tiene sentido
+
+@@ 32464d3496
+Externalizar vale la pena en cuanto la atención al cliente le ocupa varias horas a la semana, se le escapan mensajes por la tarde o los fines de semana, o sus tiempos de respuesta se alargan. Se ve en tiendas online, agencias de viajes, gestores de alquileres de corta duración y negocios independientes en crecimiento.
+
+@@ 464272609e
+No necesariamente. Las respuestas salen de sus herramientas y con su nombre, en el tono que usted ha definido.
+
+@@ 9fbc6e972d
+Sí. Incluso es recomendable: los reembolsos importantes, los litigios o los clientes clave pueden volver siempre a usted.
