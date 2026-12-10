@@ -519,9 +519,13 @@ figure{ margin:0; }
 </div></div>
 <script>
 (function(){
-  var en=(document.documentElement.lang||"").indexOf("en")===0;
-  var T=en?{t:'We use Google Analytics to count visits and improve the site, only if you agree. No advertising cookies. <a href="/en/privacy/" style="color:#9fe3e8">Privacy</a>',y:"Accept",n:"Decline"}
-          :{t:'Nous utilisons Google Analytics pour mesurer les visites et améliorer le site, seulement si vous l\'acceptez. Aucun cookie publicitaire. <a href="/confidentialite/" style="color:#9fe3e8">Confidentialité</a>',y:"Accepter",n:"Refuser"};
+  var L=(document.documentElement.lang||"fr").slice(0,2);
+  var M={en:{t:'We use Google Analytics to count visits and improve the site, only if you agree. No advertising cookies. <a href="/en/privacy/" style="color:#9fe3e8">Privacy</a>',y:"Accept",n:"Decline"},
+    es:{t:'Usamos Google Analytics para contar las visitas y mejorar el sitio, solo si usted lo acepta. Ninguna cookie publicitaria. <a href="/es/privacy/" style="color:#9fe3e8">Privacidad</a>',y:"Aceptar",n:"Rechazar"},
+    it:{t:'Usiamo Google Analytics per contare le visite e migliorare il sito, solo se lei accetta. Nessun cookie pubblicitario. <a href="/it/privacy/" style="color:#9fe3e8">Privacy</a>',y:"Accetto",n:"Rifiuto"},
+    ru:{t:'Мы используем Google Analytics, чтобы считать посещения и улучшать сайт, только с вашего согласия. Никаких рекламных cookie. <a href="/ru/privacy/" style="color:#9fe3e8">Конфиденциальность</a>',y:"Принять",n:"Отклонить"},
+    fr:{t:'Nous utilisons Google Analytics pour mesurer les visites et améliorer le site, seulement si vous l\'acceptez. Aucun cookie publicitaire. <a href="/confidentialite/" style="color:#9fe3e8">Confidentialité</a>',y:"Accepter",n:"Refuser"}};
+  var T=M[L]||M.fr;
   var c=null;try{c=localStorage.getItem("md_consent");}catch(e){}
   if(c) return;
   var box=document.getElementById("md-consent");
