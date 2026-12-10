@@ -1,0 +1,92 @@
+@@ a83e04ccf8
+Responder a las reseñas negativas (Google, TripAdvisor): un método para el turismo | MADADESK
+
+@@ 11d04e5125
+¿Cuánto debo esperar antes de responder a una reseña negativa?
+
+@@ eab7823863
+Lo suficiente para responder con la cabeza fría, pero no tanto que parezca que la ignora. Menos de 48 horas es una buena referencia.
+
+@@ 7831c0767f
+¿Puedo hacer que retiren una reseña negativa?
+
+@@ 9e07c0cd48
+Solo si incumple las normas de la plataforma: cliente falso, insultos, datos personales. Una reseña negativa pero auténtica se queda publicada, y entonces su respuesta es su mejor herramienta.
+
+@@ 7024c4c81b
+¿Debo responder en inglés a una reseña en inglés?
+
+@@ 8c0495d8bf
+Sí, responda en el idioma de la reseña. Sus futuros clientes internacionales también leerán su respuesta.
+
+@@ b6e0c0639a
+Una estrella. «Traslado con retraso, nadie al teléfono, vacaciones arruinadas desde el primer día». Duele, sobre todo cuando sabe que el resto de la estancia fue bien. Su primer impulso es responder enseguida para poner las cosas en su sitio. Espere un poco.
+
+@@ 6c1bc886f2
+Escribe para los futuros clientes
+
+@@ 4572f8cf40
+Quizá no cambie la opinión del cliente que dejó la reseña. Decenas de personas que dudan entre usted y otra agencia leerán su respuesta, y escribe para ellas.
+
+@@ 9e2f4bfca9
+Si deja una reseña negativa sin respuesta, los lectores entienden que no le importa. Si responde irritado, lo empeora. Una respuesta tranquila y precisa puede incluso jugar a su favor.
+
+@@ 5fba20c39f
+Una estructura sencilla en cuatro pasos
+
+@@ 920bb7b26e
+<strong>1. Dé las gracias y reconozca el problema.</strong> Olvide el «lamentamos las molestias que haya podido sufrir» y escriba algo como: «Gracias por tomarse el tiempo de escribirnos. El traslado desde el aeropuerto debía estar allí a su llegada, y no estaba».
+
+@@ bc146fba28
+<strong>2. Dé un poco de contexto, si ayuda.</strong> Una frase como mucho, y sin echar la culpa al cliente.
+
+@@ b71b29bf15
+<strong>3. Diga lo que ha cambiado.</strong> «Hemos reorganizado los traslados con nuestro socio local». Los futuros clientes recuerdan esta frase.
+
+@@ 00fc1af995
+<strong>4. Proponga hablar en privado.</strong> Una dirección de email o un número directo. Los reembolsos y gestos comerciales se resuelven ahí, lejos de la página pública.
+
+@@ e4f0079c02
+Errores que hay que evitar
+
+@@ 1f78f23552
+Responder esa misma tarde cuando todavía está molesto. Consultélo con la almohada, reléalo y, si puede, haga que otra persona lo lea.
+
+@@ d5ac86970c
+Rebatir cada punto uno por uno. Aunque tenga razón en todos, los lectores ven una discusión.
+
+@@ b2f7a4e45d
+Pegar la misma respuesta bajo todas las reseñas. Los lectores lo notan enseguida.
+
+@@ fb73460a44
+Compartir detalles de la reserva o del cliente. Mantenga sus datos en privado.
+
+@@ b9a86a62bd
+Anunciar una compensación en público: se arriesga a recibir más peticiones del mismo tipo.
+
+@@ 7a7c18be1f
+Cuando la reseña es falsa
+
+@@ d616828a8d
+Ocurre: alguien que nunca viajó con usted, un competidor demasiado entusiasta, un mensaje lleno de insultos. Google y TripAdvisor tienen cada uno un procedimiento de denuncia: úselo. Mientras la plataforma decide, basta una respuesta breve y neutra, del tipo: «No encontramos ninguna reserva a este nombre. ¿Podría escribirnos directamente para que lo comprobemos juntos?».
+
+@@ 25925339f0
+Responda también a las buenas reseñas
+
+@@ f70e7368bf
+Una nota breve que retome un detalle del viaje («¡nos alegra mucho que disfrutara del día en piragua!») muestra a los lectores que la agencia la llevan personas, y hace más creíbles sus respuestas a las reseñas negativas.
+
+@@ 3b3b359744
+Organizarse para que no se acumule
+
+@@ 8bfa188771
+Active las alertas de nuevas reseñas en Google Business Profile y en TripAdvisor. Fíjese una regla sencilla, por ejemplo responder en menos de 48 horas. Tenga tres o cuatro plantillas para los problemas que se repiten (traslado, alojamiento, guía, reembolso), pero personalícelas cada vez.
+
+@@ 03997752af
+Una vez al mes, relea todas sus reseñas de una sentada. Si el mismo tema aparece tres veces, corríjalo en el propio viaje.
+
+@@ dd4a47c84a
+Lo suficiente para responder con la cabeza fría, pero no tanto que parezca que la ignora. Menos de 48 horas es una buena referencia.
+
+@@ e2a8c6b4e7
+Solo si incumple las normas de la plataforma: cliente falso, insultos, datos personales. Una reseña negativa pero auténtica se queda publicada, y entonces su respuesta es su mejor herramienta.

@@ -1,0 +1,101 @@
+@@ d2a868b3a3
+Agencia de viajes: responder a los viajeros 24/7 sin contratar | MADADESK
+
+@@ 1692fbd137
+¿Sabrán mis clientes que no hablan directamente con la agencia?
+
+@@ 41867caba9
+No necesariamente. Las respuestas salen de su buzón, su WhatsApp o su chat, con su nombre y con su tono.
+
+@@ 13d779911d
+¿Quién gestiona las urgencias durante el viaje?
+
+@@ 3a7a6d3344
+Usted fija el procedimiento: lo que el equipo puede resolver solo, a qué proveedores llamar y a partir de qué momento se le informa.
+
+@@ 0c4bf47491
+¿Tengo que cambiar de herramientas?
+
+@@ 358bdb9b58
+No. Trabajamos en lo que ya usa: email, WhatsApp, Messenger, programa de reservas.
+
+@@ 1a0b6d346e
+Martes, 22:40. Una pareja que duda entre Creta y Apulia le envía una solicitud de presupuesto. A la mañana siguiente, a las 9, cuando abre el correo, ya han reservado en otro sitio. Seguramente lo ha vivido.
+
+@@ 7b165bde1e
+Sus clientes no viajan en horario de oficina
+
+@@ ca48e0e45d
+Preparan sus vacaciones por la noche, en el sofá, o un domingo por la tarde, y envían sus solicitudes en ese momento.
+
+@@ d36b96a147
+Y luego están los que ya se han ido. Un vuelo cancelado en Bangkok, un conductor que no está en el aeropuerto de Marrakech, un hotel que «no encuentra la reserva». Esos viajeros necesitan una respuesta antes del lunes por la mañana. Si deja a uno tres horas sin respuesta, cuente con una reseña de una estrella a su vuelta.
+
+@@ 6f78d8233c
+Primero, clasifique lo que recibe
+
+@@ ee2ba97bd7
+Antes de buscar una solución, dedique una hora a releer los mensajes del mes pasado. La mayoría caben en tres cajas:
+
+@@ e29473f76e
+<strong>Preguntas prácticas.</strong> Pasaporte o DNI, qué está incluido, franquicia de equipaje… Se sabe las respuestas de memoria.
+
+@@ cc01ad6d89
+<strong>Solicitudes comerciales.</strong> Un presupuesto, disponibilidad, un cambio de fechas. Puede terminar el presupuesto al día siguiente, siempre que el cliente sepa que alguien se está ocupando.
+
+@@ 99e48eedb0
+<strong>Urgencias durante el viaje.</strong> Aquí hace falta alguien localizable y un procedimiento claro.
+
+@@ 0936c8f609
+La primera caja suele ser la más grande, y otra persona puede encargarse de ella por usted.
+
+@@ eb3ce81604
+Las soluciones que más vemos
+
+@@ 41fedc4eed
+<strong>La respuesta automática de ausencia.</strong> No cuesta nada y tranquiliza un poco. El cliente sigue esperando al día siguiente.
+
+@@ 34316216c1
+<strong>El chatbot.</strong> Práctico para horarios y trámites de viaje. Menos para un presupuesto a medida, y arriesgado con un viajero bloqueado: ahí una respuesta fuera de lugar hace más daño que el silencio.
+
+@@ 911771f6da
+<strong>Una guardia interna.</strong> Funciona hasta que su equipo se cansa del teléfono de trabajo en la mesilla. En una agencia pequeña, a menudo acaba cargándola el dueño.
+
+@@ f3dfca0192
+<strong>Soporte externalizado.</strong> Un equipo responde en sus herramientas, con su nombre y siguiendo sus reglas, y le pasa lo que requiere una decisión real. Es nuestro oficio, así que no somos neutrales. Para nosotros es la única opción que cubre las tres cajas sin agotarle.
+
+@@ 52a10046a3
+Qué preparar (sea cual sea la solución)
+
+@@ 88c0d02488
+Esta parte es la menos divertida, y es la que decide el resultado:
+
+@@ 76c126f80e
+una ficha por circuito o producto: qué incluye, condiciones de cancelación, trámites, punto de encuentro;
+
+@@ deb16198a7
+respuestas tipo para sus quince preguntas más frecuentes, como base que adapta a cada cliente;
+
+@@ 88f5c99aec
+un procedimiento de urgencias escrito: a quién llamar en destino, qué se puede decidir sin usted y a partir de qué momento se le puede despertar;
+
+@@ e8480c6bc9
+sus reglas comerciales: lo que se puede prometer en un primer mensaje («tendrá su presupuesto detallado mañana antes de mediodía», por ejemplo) y lo que se queda con usted, como los descuentos.
+
+@@ 2952c50d99
+Tardes y fines de semana con MADADESK
+
+@@ 2e32f06ebe
+En MADADESK, el equipo está en Madagascar. La diferencia horaria con Francia y España es de una a dos horas según la estación, y el equipo trabaja en francés, inglés, español, italiano y ruso. Organizamos turnos de tarde y de fin de semana en horario europeo para que los mensajes no esperen. Respondemos enseguida a las solicitudes de presupuesto, las urgencias siguen su procedimiento y por la mañana encuentra un breve resumen de lo ocurrido.
+
+@@ 7da72f812f
+Empezar sin ponerlo todo patas arriba
+
+@@ 66201ccafd
+Empiece por clasificar un mes de mensajes, anote las horas en que se quedan más tiempo sin respuesta y escriba las fichas de sus dos o tres circuitos más vendidos. Después pruebe durante un mes la cobertura de tardes y compare sus reservas y sus tiempos de respuesta. Aunque las cifras no se muevan, habrá aprendido algo sobre sus clientes.
+
+@@ d696e3a664
+¿Sabrán mis clientes que no hablan directamente con la agencia?
+
+@@ 98e2d8087d
+Usted fija el procedimiento: lo que el equipo puede resolver solo, a qué proveedores llamar y a partir de qué momento se le informa.
