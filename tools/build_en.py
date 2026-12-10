@@ -11,6 +11,10 @@ FR_FIX = [
 ]
 _s0 = s
 for a, b in FR_FIX: s = s.replace(a, b)
+# Page d'accueil : on ne parle plus des modes de paiement (encadré sous les formules, question de la FAQ) (11/12/2026)
+s = re.sub(r'    <div class="pay">\n.*?\n    </div>\n', '', s, count=1, flags=re.S)
+s = re.sub(r'    \{"@type": "Question", "name": "Quels modes de paiement[^\n]*\n', '', s, count=1)
+s = re.sub(r'      <div class="faq-item"><h3><button[^\n]*Quels modes de paiement[^\n]*\n[^\n]*\n', '', s, count=1)
 if s != _s0: open(os.path.join(BASE, "index.html"), "w", encoding="utf-8").write(s)
 
 # ---------- Structure, <head>, liens ----------
@@ -261,9 +265,6 @@ TEXT = [
     ("Account manager attitré", "Dedicated account manager"),
     ("Engagement de niveau de service (SLA)", "Service level agreement (SLA)"),
     ("Mission ponctuelle plutôt qu'abonnement", "One-off project instead of a subscription"),
-    ("Modes de paiement :", "Payment methods:"),
-    ("virement bancaire (SEPA et international), Bitcoin, altcoins (ETH, USDT, BNB, SOL et autres), Western Union, MoneyGram. Pour les cryptomonnaies, les frais de réseau restent à la charge de l'envoyeur.",
-     "bank transfer (SEPA and international), Bitcoin, altcoins (ETH, USDT, BNB, SOL and more), Western Union, MoneyGram. For crypto payments, network fees are paid by the sender."),
     # S13
     ("Questions fréquentes", "Frequently asked questions"),
     ("Comment se passe la mise en place concrètement ?", "How does setup actually work?"),
@@ -285,9 +286,6 @@ TEXT = [
     ("Oui, il n'y a pas d'engagement minimum.", "Yes. There's no minimum term."),
     ("Dans quelles langues travaillez-vous ?", "Which languages do you work in?"),
     ("Français, anglais, espagnol, italien et russe. Vos clients sont servis dans leur langue, sans erreur de registre.", "English, French, Spanish, Italian and Russian. Your customers are served in their own language, in the right tone."),
-    ("Quels modes de paiement acceptez-vous ?", "Which payment methods do you accept?"),
-    ("Virement bancaire (SEPA et international), Bitcoin, altcoins (ETH, USDT, BNB, SOL…), Western Union et MoneyGram. Pour les cryptomonnaies, les frais de réseau sont à la charge de l'envoyeur.",
-     "Bank transfer (SEPA and international), Bitcoin, altcoins (ETH, USDT, BNB, SOL…), Western Union and MoneyGram. For crypto payments, network fees are paid by the sender."),
     # S14
     ("Vous ne prenez aucun risque", "No risk on your side"),
     ("Notre truc, c'est de construire des systèmes solides. Pas des automatisations qui impressionnent la première semaine et tombent en panne la deuxième.",
@@ -336,7 +334,6 @@ FAQ_EN = '''<script type="application/ld+json">
     {"@type": "Question", "name": "How does setup actually work?", "acceptedAnswer": {"@type": "Answer", "text": "We start with a free, no-commitment audit by email. Then we set up the workflows, test and fine-tune. For the first two months, you get a written update every week."}},
     {"@type": "Question", "name": "How do I get the results?", "acceptedAnswer": {"@type": "Answer", "text": "In the tools you already use: email, Slack, Notion, your CRM. No new platform to learn."}},
     {"@type": "Question", "name": "Is my data safe?", "acceptedAnswer": {"@type": "Answer", "text": "Every engagement is covered by a signed NDA. We don't sell anything, we don't share anything."}},
-    {"@type": "Question", "name": "Which payment methods do you accept?", "acceptedAnswer": {"@type": "Answer", "text": "Bank transfer (SEPA and international), Bitcoin, altcoins (ETH, USDT, BNB, SOL…), Western Union and MoneyGram."}},
     {"@type": "Question", "name": "Can I stop whenever I want?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. There's no minimum term."}}
   ]
 }
