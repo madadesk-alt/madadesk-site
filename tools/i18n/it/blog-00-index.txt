@@ -1,0 +1,131 @@
+@@ 929402bda0
+Blog: servizio clienti, assistenti virtuali e delega | MADADESK
+
+@@ 07322ff532
+Consigli pratici per esternalizzare il servizio clienti, lavorare con un assistente virtuale e risparmiare tempo, dal team MADADESK.
+
+@@ 670420719c
+Il blog di MADADESK
+
+@@ b17e110cdd
+Esternalizzare senza esporre i propri dati: accessi, password, GDPR
+
+@@ d523fd76c9
+I primi 30 giorni con un team esterno
+
+@@ 2d565bac52
+Risposte predefinite: scrivere modelli per il servizio clienti che non sembrino copiati e incollati
+
+@@ 9cbafecb9f
+Fatture non pagate: delegare i solleciti di pagamento senza irritare i clienti
+
+@@ 3ceb20bd06
+Servizio clienti e-commerce: gestire resi, pacchi persi e reclami senza perdere le serate
+
+@@ 4eb5b59b43
+Esternalizzare in Madagascar: cosa sapere prima di iniziare
+
+@@ 8f0c89ea0a
+IA o persone per il servizio clienti? Cosa l'IA fa bene e dove sbaglia
+
+@@ d20a050f67
+Gestori Airbnb: rispondere agli ospiti di notte e nel fine settimana senza esaurirsi
+
+@@ 592b63e11a
+Assistente virtuale freelance o assistente MADADESK: cosa cambia
+
+@@ 838d61242e
+Rispondere alle recensioni negative su Google e TripAdvisor: un metodo per i professionisti del turismo
+
+@@ ac2f4b24f6
+Esternalizzare il servizio clienti: vantaggi, rischi e come farlo bene
+
+@@ a79a5887ac
+Agenzie di viaggio: rispondere ai viaggiatori 24/7 senza assumere
+
+@@ 2ace42e39a
+Quanto costa un assistente virtuale? I modelli di prezzo spiegati
+
+@@ 66f432d4b1
+Audit gratuito e senza impegno, con un semplice modulo. Risposta entro 24 ore. <a href="/en/#formules">Vedi i piani</a> <span aria-hidden="true">·</span> <a href="§FR§" lang="fr" hreflang="fr">Français</a>
+
+@@ 931f806503
+MADADESK, home
+
+@@ cf03cf2e9c
+Navigazione
+
+@@ 1be8861cb2
+<a href="/en/#comment">Come funziona</a> <a href="/en/#formules">Piani</a> <a href="/en/blog/" aria-current="page">Blog</a> <a href="/en/#faq">FAQ</a>
+
+@@ 3b934b56ef
+<a href="/en/">Home</a> / Blog
+
+@@ d2f0c2c956
+Consigli pratici per delegare il servizio clienti e le attività quotidiane, senza perdere il controllo.
+
+@@ 152b82395e
+7 dicembre 2026
+
+@@ ab67edc7c9
+Cosa predisporre prima di affidare la casella email o il back office a un team esterno: accessi limitati, password, GDPR, un accordo di riservatezza firmato e cosa fare il giorno in cui si smette.
+
+@@ 0e735653a2
+Cosa succede nel primo mese quando si affidano attività a un team esterno: cosa preparare, quanto del proprio tempo richiede e i segnali che tutto parte bene.
+
+@@ ad79181c56
+3 dicembre 2026
+
+@@ e1b621618d
+Risposte predefinite: scrivere modelli per il servizio clienti che non sembrino copiati e incollati
+
+@@ 5a1abaef84
+Come individuare le domande che tornano, creare risposte predefinite con parti da personalizzare e mantenere il tono del marchio, con un esempio prima/dopo.
+
+@@ 2a192d08ff
+Quando inviare i solleciti, con che tono, con che frequenza e cosa può gestire da solo un assistente: un metodo semplice per farsi pagare senza rovinare il rapporto con il cliente.
+
+@@ 9e445583e7
+1 dicembre 2026
+
+@@ 2fd5a271ad
+«Dov'è il mio ordine?», resi, prodotti danneggiati: come organizzare il servizio clienti del negozio online per rispondere in fretta, tenere i clienti e riprendersi le serate.
+
+@@ 2db6067c86
+Fuso orario, livello di francese e di inglese, costi, connessione internet: cosa sapere prima di esternalizzare il servizio clienti o il lavoro amministrativo in Madagascar.
+
+@@ 91951da0bf
+29 novembre 2026
+
+@@ 8fc2123b98
+Chatbot, IA generativa, operatori umani: cosa può fare l'IA nel servizio clienti, dove sbaglia e come combinare le due cose in sicurezza.
+
+@@ d38e4e7d25
+Arrivi in ritardo, cassetta delle chiavi bloccata, Wi-Fi fuori uso: come chi gestisce affitti brevi può rispondere agli ospiti a qualsiasi ora senza rinunciare alle notti.
+
+@@ e653b47dad
+28 novembre 2026
+
+@@ eabfe34f4c
+Assistente virtuale indipendente, piattaforma di freelance o assistente supportato dall'IA e supervisionato: come cambiano il modo di lavorare, il prezzo e l'affidabilità, e come scegliere.
+
+@@ d21af4ea71
+27 novembre 2026
+
+@@ 452ba26e77
+Come rispondere a una recensione negativa per un'agenzia di viaggi, un tour operator o una struttura ricettiva: le regole, una struttura di risposta semplice e gli errori da evitare.
+
+@@ c89750b5e9
+Conviene esternalizzare il servizio clienti? Cosa si guadagna, i rischi reali e un metodo passo passo per mantenere alta la qualità.
+
+@@ 1d23d863f7
+Richieste di preventivo la sera, viaggiatori bloccati dall'altra parte del mondo, domande di domenica: come un'agenzia di viaggi può rispondere a qualsiasi ora senza assumere.
+
+@@ 8740fdea3f
+A ore, pacchetto di ore o abbonamento: come si calcola il prezzo di un assistente virtuale, cosa lo fa variare e come confrontare le offerte.
+
+@@ 5b6825d3c6
+Sito
+
+@@ 9e8cd7dbf8
+<a href="/en/">Home</a><a href="/en/#formules">Piani</a><a href="/en/blog/">Blog</a>
