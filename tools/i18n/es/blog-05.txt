@@ -1,0 +1,143 @@
+@@ e3edc875a4
+Atención al cliente en e-commerce: devoluciones, paquetes perdidos y reclamaciones | MADADESK
+
+@@ 5d2a7e0a1f
+«¿Dónde está mi pedido?», devoluciones, productos dañados: cómo organizar la atención al cliente de su tienda online para responder rápido, conservar a sus clientes y recuperar sus tardes.
+
+@@ 3eae85a927
+¿Cómo reduzco los mensajes de «¿dónde está mi pedido?»?
+
+@@ 23c684cb80
+Enviando el enlace de seguimiento automáticamente en cuanto sale el pedido, anunciando plazos de entrega realistas en la web y en el email de confirmación, y avisando a los clientes por adelantado cuando hay un retraso conocido.
+
+@@ 09db100cbb
+¿Cuánto tiempo tiene un cliente para devolver una compra online?
+
+@@ e95dedc487
+En la Unión Europea, los clientes tienen en general 14 días para desistir de una compra online. Los vendedores pueden ofrecer un plazo más largo en sus condiciones de venta.
+
+@@ d29cc92be9
+¿Quién debe ocuparse de un paquete perdido: el cliente o el vendedor?
+
+@@ c4d72bb5e8
+Mientras el cliente no haya recibido el paquete, el vendedor resuelve el problema con el transportista. El cliente debe obtener una solución (reenvío, reembolso o vale) sin tener que hacer él los trámites.
+
+@@ 4105e60fcd
+¿Puedo externalizar la atención al cliente de mi tienda online?
+
+@@ 0ee2a89cb7
+Sí. Empiece por las solicitudes repetitivas (seguimiento de pedidos, devoluciones sencillas) con reglas escritas y mantenga al principio las reclamaciones delicadas en la empresa. MADADESK gestiona este tipo de atención al cliente por escrito, con revisión humana de cada respuesta.
+
+@@ f4ed2dd3d0
+Publicado el 1 de diciembre de 2026 por el equipo de MADADESK · <a href="§FR§" lang="fr" hreflang="fr">Lire en français</a>
+
+@@ e4e790b374
+Abrió una tienda online para vender y se pasa las tardes escribiendo «su paquete está en camino». Cuanto más vende, más crece la atención al cliente. Un poco de organización le devuelve ese tiempo.
+
+@@ a695616d66
+Primero, clasifique lo que le preguntan sus clientes
+
+@@ 4b8536d548
+Antes de buscar una solución, tome sus treinta últimos mensajes de clientes y clasifíquelos. En la mayoría de las tiendas encontrará estas familias:
+
+@@ b89c867f3d
+<strong>«¿Dónde está mi pedido?»</strong> A menudo la parte más grande.
+
+@@ 3e784f9f49
+<strong>Devoluciones y cambios</strong>: talla equivocada, un producto que no gusta.
+
+@@ 78d5f67902
+<strong>Problemas</strong>: paquete dañado, producto defectuoso, error de preparación.
+
+@@ bf246d5007
+<strong>Preguntas antes de comprar</strong>: tallas, plazos de entrega, compatibilidad.
+
+@@ e9559ddc8d
+<strong>Todo lo demás</strong>: facturas, cambios de dirección, un código de descuento que no funciona.
+
+@@ 55033b8ad0
+Verá que dos o tres preguntas vuelven una y otra vez. Para esas, bastan unas buenas respuestas tipo y un poco de organización.
+
+@@ c36ab27136
+«¿Dónde está mi pedido?»: corte la pregunta de raíz
+
+@@ 8a41db2d0f
+Lo ideal es que el cliente nunca tenga que preguntar:
+
+@@ cb91b81276
+<strong>Envíe el enlace de seguimiento automáticamente</strong> en cuanto sale el pedido, junto con el número de seguimiento.
+
+@@ d8a6e18257
+<strong>Anuncie un plazo de entrega realista</strong> en la ficha del producto y en el email de confirmación. Un cliente que espera «de 3 a 5 días» no se preocupa el cuarto día.
+
+@@ 4450487cd7
+<strong>Avise a sus clientes antes de que le escriban</strong> cuando hay un retraso conocido (huelga, rotura de stock, pico de pedidos). Un email suyo ahorra decenas de mensajes.
+
+@@ bfc6072428
+Para los clientes que escriben de todos modos, suele bastar una respuesta tipo con el enlace de seguimiento y una frase tranquilizadora.
+
+@@ b410b1656a
+Devoluciones y cambios: una regla clara para todos
+
+@@ 0e36424527
+En la Unión Europea, los clientes que compran online tienen en general 14 días para cambiar de opinión. Más allá de ese mínimo legal, usted fija sus reglas: quién paga la devolución, en qué plazo reembolsa, si ofrece un cambio o un vale.
+
+@@ 4809aed3dc
+Escriba estas reglas, muéstrelas y aplíquelas <strong>igual para todos</strong>. Si negocia cada devolución, no acabará nunca. Con un procedimiento claro, quien gestiona sus mensajes tramita sola la mayoría de las devoluciones, sin molestarle.
+
+@@ 9a6fac700f
+Paquetes perdidos o dañados: primero, el cliente
+
+@@ 370cf718ee
+Mientras el cliente no haya recibido su paquete, es usted, el vendedor, quien resuelve el problema con el transportista. Deje al cliente fuera de esa discusión.
+
+@@ ecec4462e8
+<strong>Responda rápido</strong>, aunque todavía no tenga la solución: «Nos estamos ocupando, le respondemos antes de mañana».
+
+@@ ca2166e54d
+<strong>Pida una foto</strong> del paquete dañado; la necesitará para la reclamación ante el transportista.
+
+@@ b35d927027
+<strong>Proponga una solución concreta</strong>: reenvío, reembolso, vale. Después gestione la reclamación al transportista por su lado, sin hacer esperar al cliente.
+
+@@ dac9501808
+Si gestiona bien un problema de entrega, puede conservar a un cliente descontento, y a veces fidelizarlo. Si lo gestiona mal, cuente con una reseña negativa.
+
+@@ 837baa4038
+Las reclamaciones necesitan a una persona
+
+@@ 62f118d2e6
+Un producto defectuoso, un cliente enfadado, una petición de compensación: estos mensajes requieren criterio. Una respuesta enlatada, o generada por IA sin revisión, puede enfadar aún más al cliente.
+
+@@ 2869c09678
+Decida de antemano <strong>lo que la persona que gestiona su atención al cliente puede conceder sola</strong> (un reenvío, un pequeño vale, los gastos de envío) y <strong>lo que tiene que volver a usted</strong> (un reembolso importante, un litigio, un cliente que amenaza con acciones legales).
+
+@@ 7e87b0f500
+¿Cuándo delegar la atención al cliente?
+
+@@ b3a4129412
+Algunas señales:
+
+@@ 63f7724850
+Responde a los clientes por la tarde o los fines de semana, y se ha convertido en costumbre.
+
+@@ 40f824921e
+Hay mensajes que pasan más de un día sin respuesta.
+
+@@ 22bc5df7cf
+Aplaza una y otra vez el trabajo que hace crecer la tienda (productos, marketing) para responder a las mismas preguntas.
+
+@@ 9abe254800
+Ve llegar las rebajas o la Navidad con cierto temor.
+
+@@ 94ba580232
+Si le resulta familiar, empiece poco a poco: delegue primero las preguntas de «¿dónde está mi pedido?» y las devoluciones sencillas, con sus reglas escritas. Quédese con las reclamaciones delicadas mientras evalúa el resultado, y después amplíe.
+
+@@ fa7602c339
+¿Cómo reduzco los mensajes de «¿dónde está mi pedido?»?
+
+@@ c53bfda068
+Enviando el enlace de seguimiento automáticamente en cuanto sale el pedido, anunciando plazos de entrega realistas en la web y en el email de confirmación, y avisando a los clientes por adelantado cuando hay un retraso conocido.
+
+@@ acb7671a66
+¿Puedo externalizar la atención al cliente de mi tienda online?
