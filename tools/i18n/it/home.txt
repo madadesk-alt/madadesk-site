@@ -1,0 +1,752 @@
+@@ c01bdd5e28
+MADADESK: l'IA va veloce, il team umano controlla | Automazione IA gestita
+
+@@ 225ecb4237
+MADADESK sceglie, configura e gestisce gli strumenti di IA giusti per il suo servizio clienti, i social, la fatturazione e il CRM. Audit gratuito, senza impegno.
+
+@@ f7cfa75dd7
+MADADESK: l'IA va veloce, il team umano controlla.
+
+@@ 00f6ab5f47
+Gli strumenti di IA giusti, scelti e gestiti per lei. Un solo referente. Audit gratuito, senza impegno.
+
+@@ c342c9c297
+=
+
+@@ df9d7301fb
+Come funziona l'avvio?
+
+@@ 492d955dde
+Partiamo da un audit gratuito e senza impegno, via email. Poi configuriamo i flussi di lavoro, testiamo e perfezioniamo. Nei primi due mesi riceve un resoconto scritto ogni settimana.
+
+@@ 7f6223da0a
+Come ricevo i risultati?
+
+@@ b5ba347531
+Negli strumenti che usa già: email, Slack, Notion, il suo CRM. Nessuna nuova piattaforma da imparare.
+
+@@ 6b41bb7a24
+I miei dati sono al sicuro?
+
+@@ 7e39e58347
+Ogni collaborazione è coperta da un accordo di riservatezza firmato. Non vendiamo nulla e non condividiamo nulla.
+
+@@ 5db825bfa7
+Quali metodi di pagamento accettate?
+
+@@ bac8051371
+Bonifico bancario (SEPA e internazionale), Bitcoin, altcoin (ETH, USDT, BNB, SOL…), Western Union e MoneyGram.
+
+@@ 5a76d069b5
+Posso smettere quando voglio?
+
+@@ d4f73040ec
+Sì. Non c'è un vincolo minimo.
+
+@@ e090ff6e65
+Offerta in corso
+
+@@ 2d9b457fe2
+Audit gratuito e senza impegno, con un semplice modulo. Risposta entro 24 ore. <a href="#formules" data-track="offer_bar">Vedi i piani</a> <span class="lang-switch"></span>
+
+@@ d5cffd145b
+MADADESK, torna su
+
+@@ a84d0af6ac
+=
+
+@@ 46e7cfa080
+=
+
+@@ cc57930f38
+Navigazione della pagina
+
+@@ e153d0e49c
+<a href="#comment">Come funziona</a> <a href="#formules">Piani</a> <a href="/en/blog/">Blog</a> <a href="#faq">FAQ</a>
+
+@@ d842f1b957
+Richiedi l'audit gratuito
+
+@@ 2551c815df
+L'IA va veloce. Il team umano controlla.
+
+@@ a8fc0878bc
+Gli strumenti di IA giusti, scelti e gestiti per lei. Un solo referente, un canone mensile, nessun vincolo minimo.
+
+@@ bc4e8130f5
+MADADESK è una micro-agenzia: un piccolo team di poche persone, con un unico referente che conosce il suo account. Non le vendiamo l'ennesimo strumento da imparare. Prendiamo i processi che le fanno perdere più tempo, li affidiamo alla migliore IA disponibile e gestiamo tutto noi.
+
+@@ e0c07f22db
+<a class="btn btn-primary js-cta" href="#rdv" data-cta="hero">Richiedi l'audit gratuito</a> <a class="btn btn-ghost" href="#comment">Scopri come funziona</a>
+
+@@ fca77b7e3a
+In breve
+
+@@ 284fbfe136
+Dal 2019
+
+@@ 46cd0c41a2
+Risposta entro 24 ore
+
+@@ 79298bd331
+Team umano, 24/7
+
+@@ c3e6a809c4
+Italiano, inglese, francese, spagnolo, russo
+
+@@ cf4a1d58e4
+Cosa le porta via tempo in questo momento?
+
+@@ 13b4333145
+Selezioni tutto ciò che la riguarda.
+
+@@ 1d6de6b192
+<input type="checkbox" value="emails">Rispondere alle email dei clienti
+
+@@ 8835322e3c
+<input type="checkbox" value="sav">Gestire l'assistenza e i reclami
+
+@@ 0dac3bc9e3
+<input type="checkbox" value="commandes">Seguire ordini e spedizioni
+
+@@ a35a4a73a4
+<input type="checkbox" value="factures">Inviare fatture e sollecitare i pagamenti in ritardo
+
+@@ e2e0672cbc
+<input type="checkbox" value="community">Gestione dei social
+
+@@ abaa6ec845
+<input type="checkbox" value="reputation">Monitorare la sua reputazione online
+
+@@ a1febd1713
+<input type="checkbox" value="chat">Rispondere alle chat: sito, WhatsApp, Messenger
+
+@@ d9997cf25a
+<input type="checkbox" value="video">Tagliare i suoi video in clip brevi
+
+@@ 0cc098a72e
+<input type="checkbox" value="contenu">Scrivere newsletter e articoli
+
+@@ ad3df87387
+<input type="checkbox" value="geo">Essere citati da ChatGPT e dalle altre IA
+
+@@ 727c2a7489
+<input type="checkbox" value="avis">Rispondere alle recensioni dei clienti
+
+@@ 3bcdffcc34
+<input type="checkbox" value="crm">Tenere aggiornato il CRM
+
+@@ 28077a37fe
+<input type="checkbox" value="rdv">Fissare appuntamenti
+
+@@ c9a80df33d
+Tutto questo può funzionare senza di lei.
+
+@@ 28e22fe3dd
+Clienti
+
+@@ 61b3376981
+Marchi che hanno lavorato con noi
+
+@@ 47a9f501c8
+=
+
+@@ 23310b46b9
+=
+
+@@ c5463bf42f
+=
+
+@@ 6641fd7ffa
+=
+
+@@ 279eebe608
+=
+
+@@ 489c9b0dd2
+=
+
+@@ 23af4821f4
+=
+
+@@ 482d28cee1
+Lavoro concreto, non promesse
+
+@@ 6401980e04
+Ogni flusso è configurato secondo i suoi standard. Niente modelli generici: impariamo come lavora prima di toccare qualsiasi cosa.
+
+@@ 8f6ee619f4
+<b>Prima facciamo l'audit.</b><span>Guardiamo come lavora davvero e le diciamo cosa vale la pena automatizzare.</span>
+
+@@ 085878850c
+<b>Scegliamo lo strumento adatto al suo caso.</b><span>Claude, GPT, Make, HubSpot AI e decine di altri. Se arriva uno strumento migliore, cambiamo. Senza attaccamenti.</span>
+
+@@ 8b24b353b8
+<b>Testiamo finché funziona.</b><span>Niente va in produzione prima di aver funzionato sui suoi casi reali.</span>
+
+@@ f36bb16b28
+<b>Nessuna risposta a un cliente parte senza controllo.</b><span>L'IA smista e scrive le bozze. Il nostro team controlla e invia. Così le risposte inventate dall'IA non arrivano ai suoi clienti.</span>
+
+@@ 8b6d4a7834
+<b>Un team umano vigila.</b><span>L'IA lavora da sola, ma qualcuno controlla i risultati e risolve i problemi prima che lei se ne accorga.</span>
+
+@@ eaf8b2d320
+<b>Resoconti settimanali all'inizio.</b><span>Nei primi due mesi riceve un resoconto scritto ogni settimana.</span>
+
+@@ 8ac7aa173f
+Cosa ottiene
+
+@@ 531e456560
+Sempre attivo
+
+@@ 96ebf48047
+I suoi processi continuano a funzionare di notte, nei fine settimana e nei giorni festivi, senza costi aggiuntivi. L'IA non va in ferie, e il nostro team, distribuito su più fusi orari, tiene il ritmo.
+
+@@ e5735c2908
+Qualcuno risponde sempre
+
+@@ fc1c86f2ad
+Una persona vera, raggiungibile via email o chat, qualunque sia il suo fuso orario. Il nostro team è distribuito su più fusi orari per coprire le 24 ore, 7 giorni su 7.
+
+@@ 267c2703fd
+Niente di nuovo da imparare
+
+@@ b5d3ab0957
+Ci colleghiamo a ciò che usa già: email, Slack, Notion, Google Workspace, il suo CRM. I risultati arrivano dove se li aspetta, nel formato che preferisce.
+
+@@ c73c4e9062
+I suoi dati restano suoi
+
+@@ f10c83bce9
+Ogni collaborazione è coperta da un accordo di riservatezza firmato. Nessun dato interno esce dal perimetro concordato. Non vendiamo nulla e non condividiamo nulla.
+
+@@ f09de76dbe
+Gratuito e senza impegno. Le diciamo quanto può guadagnarci.
+
+@@ 614b649984
+Come potrebbe essere nel suo caso
+
+@@ 5e853f6c13
+Tre esempi tipici, basati sulle attività che automatizziamo più spesso. I suoi numeri dipenderanno dai suoi volumi: l'audit le dà i suoi.
+
+@@ 0f01ed56a1
+Esempio
+
+@@ af3d1ac6b6
+Un negozio online che riceve 400 email di clienti al mese
+
+@@ 74f39697ac
+Prima
+
+@@ d939d64797
+La titolare passa circa 2 ore al giorno a rispondere a domande su consegne, resi e taglie.
+
+@@ 0dc24d82ac
+Come lo gestiamo
+
+@@ f83fcfc65c
+L'IA smista le email per argomento e urgenza. Poi il nostro team scrive le risposte con l'aiuto dell'IA, usando i dati di tracciamento di Shopify, e le controlla prima dell'invio. Le contestazioni passano alla titolare.
+
+@@ 00571c3635
+Cosa potrebbe cambiare
+
+@@ b42d6b268c
+La titolare si occupa solo dei casi delicati. Ogni risposta è controllata da una persona, quindi nessuna informazione inventata arriva a un cliente.
+
+@@ 605a090f6f
+Piano consigliato: Starter, 300 € / mese
+
+@@ bc7560e079
+Un marchio attivo su X, Facebook, LinkedIn, Reddit e Trustpilot
+
+@@ 65295904ff
+I messaggi privati si accumulano, i commenti e le recensioni su Trustpilot restano senza risposta, e nessuno vede le discussioni sul marchio su Reddit o X.
+
+@@ 0e93250689
+Monitoriamo menzioni, commenti, messaggi e recensioni su Trustpilot 24 ore su 24, li smistiamo e segnaliamo i temi delicati. Poi verifichiamo i fatti, scriviamo le risposte con l'aiuto dell'IA e le pubblichiamo.
+
+@@ 5f21e1e9bf
+Nessun messaggio sfugge, le critiche vengono intercettate prima che si diffondano e riceve un report mensile su cosa si dice del marchio.
+
+@@ 9efb9d6728
+Piano consigliato: Enterprise, preventivo su misura
+
+@@ 030465384f
+Un coach che pubblica 4 video lunghi al mese
+
+@@ 2c9e392dc2
+I video restano su YouTube. Non c'è tempo per tagliarli né per seguire Instagram e LinkedIn.
+
+@@ 994a767f1e
+Cosa automatizziamo
+
+@@ 53826575d9
+Clip brevi sottotitolate, testi adattati a ogni piattaforma, pubblicazione programmata, una newsletter mensile.
+
+@@ 31834ecbee
+Un video lungo diventa diversi Reels e Shorts pronti da pubblicare. Il coach approva; niente più montaggio.
+
+@@ 7a32706405
+Piano consigliato: Growth, 500 € / mese
+
+@@ a3f1b38374
+Cosa facciamo per lei
+
+@@ e420936c5e
+Se segue regole ripetibili su uno schermo, l'IA può occuparsene.
+
+@@ 1740dfeb14
+Servizio clienti, 24/7
+
+@@ 26d5a18c3b
+Smistamento delle email con l'IA, risposte scritte dal nostro team con l'aiuto dell'IA e controllate prima dell'invio, assistenza e reclami.
+
+@@ 2f2f0f38a2
+Comunicazioni automatizzate
+
+@@ b8a7b32716
+Modelli di risposta con il tono del suo marchio, smistamento alle persone giuste, sequenze di follow-up.
+
+@@ 2d05a28530
+Back office automatizzato
+
+@@ b445a6079f
+Tracciamento degli ordini, sincronizzazione con WooCommerce, Shopify e Prestashop, spedizioni senza inserimento manuale, avvisi sulle anomalie.
+
+@@ 8b3ab18e01
+Fatturazione e fornitori
+
+@@ 0c86427cfe
+Creazione e invio delle fatture, solleciti di pagamento, follow-up dei fornitori, appuntamenti fissati senza scambi infiniti.
+
+@@ a65edbc08d
+Gestione dei social e reputazione online
+
+@@ 529d73074c
+Contenuti e pubblicazioni su Instagram, LinkedIn, Facebook, TikTok, X e Reddit, monitoraggio delle menzioni, risposte a messaggi e commenti controllate prima dell'invio, report mensile.
+
+@@ 768171fb17
+Clipping e video
+
+@@ e709fa96c5
+I suoi video lunghi tagliati in Reels, Shorts e TikTok, sottotitolati e consegnati pronti da pubblicare.
+
+@@ 842da2226a
+Chat dal vivo
+
+@@ 5a7a148352
+Messaggi dal sito, da WhatsApp e da Messenger smistati dall'IA, risposte scritte dal nostro team con il suo aiuto e controllate prima dell'invio.
+
+@@ 197d584365
+Visibilità nei motori di ricerca IA (GEO)
+
+@@ 40ec6235b1
+Posizionamento per ChatGPT, Perplexity, Gemini e gli altri: contenuti chiari, affidabili e ben strutturati, perché l'IA citi la sua azienda quando qualcuno chiede del suo settore.
+
+@@ 325342dd43
+Marketing e contenuti
+
+@@ eb94cf3a4a
+Articoli SEO, newsletter, sequenze email, brief creativi e sintesi settimanali sulla concorrenza.
+
+@@ 0235b411d8
+Soddisfazione dei clienti e recensioni
+
+@@ f06300c8f9
+Raccolta di recensioni su Trustpilot, risposte scritte dall'IA e controllate da una persona, monitoraggio di NPS e CSAT, report automatici sul sentiment.
+
+@@ 5f28862c81
+E inoltre: CRM e pipeline di vendita, traduzione e contenuti multilingue, ricerche e monitoraggio, agenda e prenotazioni.
+
+@@ 6121314e5d
+Quattro passi. Tranquillità dalla prima settimana.
+
+@@ bc402cf0df
+Dall'audit al lancio in meno di una settimana. Senza riunioni infinite.
+
+@@ 050fb2913b
+Analizziamo i suoi processi
+
+@@ b89b1224fd
+Ci descrive la sua attività tramite modulo o email. Individuiamo cosa si può automatizzare e quanto le farà risparmiare, in tempo e denaro.
+
+@@ a05f962fdc
+Scegliamo gli strumenti giusti
+
+@@ f9ac40d2cb
+Nessuna soluzione standard: scegliamo ciò che si adatta esattamente alla sua situazione.
+
+@@ 93e7164034
+Configuriamo, colleghiamo e testiamo
+
+@@ a2e363c0a3
+Lei non deve muovere un dito. Ci colleghiamo ai suoi strumenti e testiamo finché tutto funziona come previsto.
+
+@@ c455070919
+Vigiliamo
+
+@@ 44f6a53596
+Monitoriamo le prestazioni, perfezioniamo e introduciamo nuovi strumenti di IA ogni mese.
+
+@@ 68ec1b96cc
+Il passo 1 è gratuito e non la impegna a nulla dopo.
+
+@@ 31a8c2a804
+Assumere, esternalizzare o affidarsi a MADADESK?
+
+@@ b7117b0345
+Tre modi per far fare il lavoro. Ecco come si confrontano, limiti compresi.
+
+@@ e6a89a27d5
+<span class="visually-hidden">Criterio</span>
+
+@@ 0f6cdad8fe
+Assunzione interna
+
+@@ 983d872ceb
+Freelance
+
+@@ 7ad08cdd8a
+Agenzia tradizionale
+
+@@ 6dcf6d1cb1
+Costo reale
+
+@@ b21c0a57d3
+Stipendio, contributi, attrezzatura, formazione
+
+@@ 509fc1c522
+Tariffa oraria o giornaliera, variabile
+
+@@ 02e61eba1f
+Preventivo a progetto, spesso alto
+
+@@ 0350b2b5b3
+Prezzo mensile fisso, da 300 €
+
+@@ dcc59de03e
+Tempi di avvio
+
+@@ f9c6e2d045
+Settimane di selezione
+
+@@ eed84ce66c
+Rapido, se è disponibile
+
+@@ 83c3c39f2f
+Brief, preventivo, pianificazione: diverse settimane
+
+@@ 7f5ddaebc0
+Meno di una settimana dopo l'audit
+
+@@ e3577c1de7
+Impegno
+
+@@ d9e2d8936d
+Contratto di lavoro
+
+@@ f3c62c7b94
+A progetto
+
+@@ acafb506fd
+Contratto a progetto o annuale
+
+@@ de39e1e4a8
+Nessun vincolo minimo
+
+@@ 17bcf7ec8e
+Notti, fine settimana, ferie
+
+@@ ea73f71885
+Non coperti; ferie e malattie da gestire
+
+@@ 029ab669b6
+Dipende da una sola persona
+
+@@ 2dc14bfdda
+Orario d'ufficio
+
+@@ 18159e559a
+24/7, team su più fusi orari
+
+@@ ce5b2f728b
+Modifiche
+
+@@ 947287debf
+Tocca a lei organizzarle
+
+@@ d69bfb6ea4
+Spesso fatturate a parte
+
+@@ 6a88b956cd
+Incluse, con monitoraggio e messa a punto continui
+
+@@ 642e7d8638
+Riservatezza
+
+@@ 19de69cb60
+Variabile
+
+@@ 5a0ba3bb83
+Contratto
+
+@@ b593254a60
+Accordo di riservatezza firmato
+
+@@ 919378ab19
+Dove non arriva
+
+@@ 789cced3e6
+Costoso per le attività ripetitive
+
+@@ bb21b74c26
+Difficile da scalare
+
+@@ ac2541f285
+Non pensata per le attività quotidiane
+
+@@ 194832a6c5
+Le decisioni caso per caso che richiedono giudizio umano: le passiamo a lei
+
+@@ fda70b8fc3
+<a class="btn btn-primary js-cta" href="#rdv" data-cta="compare">Richiedi l'audit gratuito</a>
+
+@@ be9fd85969
+MADADESK in cifre
+
+@@ 7cfbb4fa15
+Anno di fondazione
+
+@@ 4d0fe8860d
+Strumenti di IA e automazione che conosciamo a fondo
+
+@@ 3aeb8e5661
+Clienti attivi in 3 continenti
+
+@@ d088fa5687
+Lingue di lavoro: IT, EN, FR, ES, RU
+
+@@ b7534386ee
+Tre piani. Sceglie lei.
+
+@@ db56228f11
+Paghi solo ciò che le serve. Nessun vincolo minimo, nessun costo nascosto.
+
+@@ 438226dccf
+=
+
+@@ 23c3778f2f
+300 € <small>/ mese</small>
+
+@@ 723e12ada9
+Per freelance e piccoli team che vogliono iniziare senza complicazioni.
+
+@@ 34adecb6df
+Da 2 a 3 flussi di IA attivati
+
+@@ 666ec1e157
+Monitoraggio e manutenzione
+
+@@ ac8dc6bcab
+Report mensile e supporto
+
+@@ 5adbdd07e7
+Il più scelto
+
+@@ f3b21e049f
+=
+
+@@ e24ed5f24b
+500 € <small>/ mese</small>
+
+@@ 5f88a4eab0
+Per le aziende pronte ad accelerare.
+
+@@ 55a2eac6b3
+CRM, contenuti, servizio clienti, social
+
+@@ afd1c213ed
+Tutto funziona secondo le sue regole, ai suoi tempi
+
+@@ b46cbc287c
+Da 4 a 7 flussi di IA attivati
+
+@@ b4afff317f
+=
+
+@@ 1a9346f964
+Preventivo su misura
+
+@@ e7fe6f6d56
+Per le organizzazioni con esigenze specifiche.
+
+@@ 1337f5cb31
+Agenti IA dedicati
+
+@@ 3a9f02be36
+Integrazioni su misura, report avanzati
+
+@@ 16aae1b761
+SLA e account manager
+
+@@ bb2426cd2e
+Incluso in tutti i piani
+
+@@ 56507d4d6f
+L'audit iniziale
+
+@@ 725cbaf67b
+Scelta, configurazione e integrazione degli strumenti
+
+@@ 2a1fe93490
+Monitoraggio da parte del nostro team
+
+@@ ce1030f0ec
+Un resoconto scritto settimanale nei primi due mesi
+
+@@ f569767665
+Aggiornamenti quando esce uno strumento migliore
+
+@@ 0480f99723
+Supporto via email e chat, 24/7
+
+@@ dfdb8581dc
+L'accordo di riservatezza
+
+@@ b2ce7d0c7f
+Opzionale, man mano che cresce
+
+@@ 9fe5eb86a0
+Agenti IA dedicati alla sua azienda
+
+@@ 21926cc09d
+Account manager dedicato
+
+@@ e91c03ca14
+Accordo sul livello di servizio (SLA)
+
+@@ 7859a698d4
+Progetto una tantum invece dell'abbonamento
+
+@@ 4c60272359
+<b>Metodi di pagamento:</b> bonifico bancario (SEPA e internazionale), Bitcoin, altcoin (ETH, USDT, BNB, SOL e altre), Western Union, MoneyGram. Per i pagamenti in criptovaluta, le commissioni di rete sono a carico di chi invia.
+
+@@ af90cef809
+Domande frequenti
+
+@@ 424de207f9
+Come funziona l'avvio?<span class="icon" aria-hidden="true"></span>
+
+@@ c0c5ac80a7
+Partiamo dall'audit, gratuito e senza impegno: compili il modulo o ci scriva, e le rispondiamo via email. Nessuna chiamata da fissare. Poi configuriamo i flussi di lavoro, testiamo e perfezioniamo. Nei primi due mesi riceve un resoconto scritto ogni settimana per essere sicuri che tutto funzioni. Dopo, va avanti da solo.
+
+@@ eb4905ddca
+Quanto tempo serve per partire?<span class="icon" aria-hidden="true"></span>
+
+@@ f7db4a074c
+Meno di una settimana dall'audit al lancio. Il nostro team ha già tutto il necessario per iniziare: nessun ritardo di configurazione, nessuna settimana persa a sistemare gli accessi.
+
+@@ eacae91573
+Come ricevo i risultati?<span class="icon" aria-hidden="true"></span>
+
+@@ 898797751b
+Negli strumenti che usa già: email, Slack, Notion, il suo CRM. I risultati arrivano dove se li aspetta, nel formato che preferisce. Nessuna nuova piattaforma, nessun accesso in più.
+
+@@ 4819441285
+Chi fa il lavoro: l'IA o una persona?<span class="icon" aria-hidden="true"></span>
+
+@@ 04596417ce
+Entrambi. Gli strumenti di IA svolgono le attività. Il nostro team li sceglie, li configura, controlla i risultati e interviene appena qualcosa esce dall'ordinario. Ciò che richiede il suo giudizio viene passato a lei.
+
+@@ 277c95bfd4
+I miei dati sono al sicuro?<span class="icon" aria-hidden="true"></span>
+
+@@ f530fb7092
+Ogni collaborazione è coperta da un accordo di riservatezza firmato. Nessun dato interno né accesso sensibile esce dal perimetro concordato. Non vendiamo nulla e non condividiamo nulla.
+
+@@ 422261fa7b
+Posso smettere quando voglio?<span class="icon" aria-hidden="true"></span>
+
+@@ 6b87932c43
+In quali lingue lavorate?<span class="icon" aria-hidden="true"></span>
+
+@@ 2a82a48bdf
+Italiano, inglese, francese, spagnolo e russo. I suoi clienti vengono seguiti nella loro lingua, con il tono giusto.
+
+@@ 22f2a15495
+Quali metodi di pagamento accettate?<span class="icon" aria-hidden="true"></span>
+
+@@ fc0e130d3c
+Bonifico bancario (SEPA e internazionale), Bitcoin, altcoin (ETH, USDT, BNB, SOL…), Western Union e MoneyGram. Per i pagamenti in criptovaluta, le commissioni di rete sono a carico di chi invia.
+
+@@ 17b4d1bcba
+Nessun rischio per lei
+
+@@ 8134dc64a2
+Costruiamo sistemi che durano. Non automazioni che stupiscono la prima settimana e si rompono la seconda.
+
+@@ aa7e21f201
+<a class="btn btn-primary js-cta" href="#rdv" data-cta="guarantee">Richiedi l'audit gratuito</a>
+
+@@ ed7a5854b9
+<b>Audit gratuito.</b> Riceve un elenco di ciò che si può automatizzare, anche se non va oltre.
+
+@@ 1c738b635b
+<b>Nessun vincolo minimo.</b> Resta perché funziona, non perché un contratto la trattiene.
+
+@@ fcbf0a29ce
+<b>Nessun costo nascosto.</b> Paga il piano che sceglie, niente di più.
+
+@@ 6ec82e8e75
+<b>Modifiche incluse.</b> Continuiamo a perfezionare finché funziona come previsto.
+
+@@ 1d50dab8ef
+<b>Accordo di riservatezza firmato</b> dal primo giorno.
+
+@@ 301def941d
+Ci dica cosa vuole delegare
+
+@@ c65b135a79
+Niente assunzioni. Niente formazione. Nessun aggiornamento da gestire. Risultati dalla prima settimana.
+
+@@ 99e00d6f59
+Niente chiamate né videochiamate: tutto avviene per iscritto
+
+@@ de95cde4d0
+Gratuito e senza impegno
+
+@@ 4f58d87371
+Le rispondiamo via email entro 24 ore
+
+@@ a164d91f36
+Scopre cosa si può automatizzare nella sua azienda e quanto le farà risparmiare
+
+@@ 5d164a1c82
+Preferisce scriverci direttamente?<br><a class="js-cta" data-cta="mailto" href="mailto:contact@madadesk.agency?subject=Free%20audit%20request">contact@madadesk.agency</a>
+
+@@ 709a23220f
+Nome
+
+@@ 43205764a6
+Email di lavoro
+
+@@ fbf3657f1c
+Cosa le porta via più tempo
+
+@@ ba5639a0c9
+Lasciare vuoto
+
+@@ 4d1104f1eb
+Invia la richiesta di audit
+
+@@ e837a3235b
+Usiamo i suoi dati solo per risponderle.
+
+@@ 7ceacdcaab
+Informativa sulla privacy
+
+@@ a950f05fee
+Informazioni legali
+
+@@ 50f3fb3d43
+<a href="/en/legal-notice/">Note legali</a> <a href="/en/terms/">Condizioni</a> <a href="/en/privacy/">Privacy</a> <a href="mailto:contact@madadesk.agency">Contatti</a>
