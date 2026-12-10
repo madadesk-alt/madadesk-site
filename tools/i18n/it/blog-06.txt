@@ -1,0 +1,113 @@
+@@ fee7ca8683
+Assistente virtuale freelance o assistente MADADESK: le differenze | MADADESK
+
+@@ 3f1a214e37
+Un'assistente virtuale freelance costa meno?
+
+@@ bfbfab5e28
+Per poche ore al mese, spesso sì. Per un bisogno regolare, un abbonamento fisso evita brutte sorprese e il conteggio delle ore.
+
+@@ b0952a9a1e
+In MADADESK parlo con un robot?
+
+@@ a346954a67
+No. Ha una persona dedicata, sempre la stessa. Usa strumenti di IA per lavorare più in fretta e rilegge tutto prima dell'invio.
+
+@@ 778d404046
+Posso passare da una freelance a MADADESK senza perdere tutto?
+
+@@ 74db6065a0
+Sì. Durante l'avvio riprendiamo le sue regole, i modelli e gli accessi per ripartire da dove si era fermata l'organizzazione precedente.
+
+@@ bb41982eb6
+Pubblicato il 28 novembre 2026 dal team MADADESK · <a href="§FR§" lang="fr" hreflang="fr">Lire en français</a>
+
+@@ 988136b40a
+Ha deciso di delegare. Ora deve scegliere a chi. Tra l'assistente virtuale indipendente trovata su LinkedIn, le piattaforme di freelance e le agenzie come la nostra, è facile perdersi. Saremo onesti, anche sui casi in cui una freelance fa più al caso suo di noi.
+
+@@ 2ab8ae2f9c
+Come lavora un'assistente virtuale «classica»
+
+@@ 331d3e0089
+Nella maggior parte dei casi è una professionista indipendente che lavora per più clienti contemporaneamente. Lei paga a ore o a pacchetto di ore. Ha i suoi metodi, i suoi strumenti, i suoi orari.
+
+@@ c6516014ec
+Quando funziona, ha una persona di fiducia che conosce la sua attività e finisce per anticipare ciò di cui ha bisogno. Molti imprenditori tengono la stessa assistente per anni.
+
+@@ a513e57242
+Alcuni limiti si scoprono dopo:
+
+@@ 23ee97882f
+<strong>Le ore continuano a scorrere.</strong> Con una tariffa oraria, ogni piccola richiesta conta. Si finisce per esitare prima di mandare un compito «perché ci vorrà un'ora».
+
+@@ 5874835c4e
+<strong>Ferie e malattie.</strong> Quando lei è assente, nessuno la sostituisce: lavora da sola, e le sue email continuano ad arrivare.
+
+@@ ceb62c82ef
+<strong>Un tetto di tempo.</strong> Ha altri clienti. Se il suo volume raddoppia all'improvviso, potrebbe non riuscire a seguire.
+
+@@ bc21ab12ef
+<strong>Tutto poggia su una persona.</strong> Se smette di lavorare, si riparte da zero, e tutto ciò che sapeva delle sue pratiche se ne va con lei.
+
+@@ 70db8fd278
+Cosa facciamo in modo diverso
+
+@@ 30757b2d81
+In MADADESK ha anche lei una persona dedicata, sempre la stessa. Questo l'abbiamo tenuto dal modello classico, e abbiamo cambiato ciò che c'è intorno.
+
+@@ aaded7895b
+<strong>Un abbonamento in base al perimetro di lavoro.</strong> Paga un canone mensile in base alle sue attività e ai volumi, da 300 € al mese. Non deve contare ogni richiesta, e il budget resta uguale da un mese all'altro.
+
+@@ 52535f11c2
+<strong>L'IA per andare più veloci, una persona per controllare.</strong> La sua assistente usa strumenti di IA per smistare, preparare bozze e fare ricerche. Una persona rilegge ogni messaggio prima che parta.
+
+@@ 2f98e5aecf
+<strong>Un quadro scritto dal primo giorno.</strong> Prima di iniziare, elenchiamo con lei le attività, le regole da seguire e gli accessi necessari. Così non deve rispiegare tutto ogni volta.
+
+@@ 7da19a8d98
+<strong>Resoconti scritti regolari</strong> su ciò che è stato fatto. Sa a che punto sono le cose senza doverlo chiedere.
+
+@@ f1935f8c97
+<strong>Nessun vincolo minimo.</strong> Se non fa per lei, smette.
+
+@@ 60e8f3ba2a
+Cosa potrebbe non piacerle di noi
+
+@@ 3076b1c52e
+Con noi tutto avviene per iscritto: email, WhatsApp, Slack, Notion. Niente chiamate, niente videochiamate. A molti imprenditori piace. Se le piace fare un rapido punto al telefono ogni mattina, un'assistente indipendente probabilmente le si addice di più.
+
+@@ 1d10c29f0e
+Lo stesso se il suo bisogno è molto occasionale, poche ore al mese ogni tanto: un pacchetto di ore con una freelance può costare meno di un abbonamento.
+
+@@ 7b0a223418
+In sintesi
+
+@@ 39bbf41daf
+<strong>Freelance a ore</strong>: ideale per un bisogno leggero e irregolare, o se il contatto telefonico per lei è importante. Attenzione alle assenze e alle ore che si accumulano.
+
+@@ a18584108b
+<strong>Piattaforme di freelance</strong>: un modo rapido per trovare qualcuno. Test, formazione e controlli sono a carico suo, e la qualità varia da una persona all'altra.
+
+@@ 81991cc38d
+<strong>MADADESK</strong>: per un bisogno regolare, con un budget fisso, una persona dedicata che lavora con l'IA e una revisione prima di ogni invio.
+
+@@ e88614c98d
+Qualche domanda da fare, a noi e a tutti gli altri
+
+@@ ec1c223870
+Chi fa il lavoro se la mia assistente è assente?
+
+@@ 4d06a2d337
+Come si calcola il prezzo, e cosa succede se il mio volume cresce?
+
+@@ 171604be3d
+C'è un vincolo minimo?
+
+@@ dd4b105eb4
+Come sono protetti i miei accessi e i miei dati? C'è un accordo di riservatezza?
+
+@@ 39def596fe
+Usate l'IA, e chi rilegge prima dell'invio?
+
+@@ ef09b2925c
+Se un fornitore risponde in modo vago, ne prenda nota.

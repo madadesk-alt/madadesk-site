@@ -1,0 +1,143 @@
+@@ e3edc875a4
+Servizio clienti e-commerce: gestire resi, pacchi persi e reclami | MADADESK
+
+@@ 5d2a7e0a1f
+«Dov'è il mio ordine?», resi, prodotti danneggiati: come organizzare il servizio clienti del negozio online per rispondere in fretta, tenere i clienti e riprendersi le serate.
+
+@@ 3eae85a927
+Come riduco i messaggi «dov'è il mio ordine?»?
+
+@@ 23c684cb80
+Inviando il link di tracciamento in automatico appena l'ordine parte, indicando tempi di consegna realistici sul sito e nell'email di conferma, e avvisando i clienti in anticipo quando c'è un ritardo noto.
+
+@@ 09db100cbb
+Quanto tempo ha un cliente per restituire un acquisto online?
+
+@@ e95dedc487
+Nell'Unione europea, i clienti hanno in genere 14 giorni per recedere da un acquisto online. I venditori possono offrire un termine più lungo nelle condizioni di vendita.
+
+@@ d29cc92be9
+Chi deve occuparsi di un pacco perso: il cliente o il venditore?
+
+@@ c4d72bb5e8
+Finché il cliente non ha ricevuto il pacco, è il venditore a risolvere il problema con il corriere. Il cliente deve ottenere una soluzione (nuova spedizione, rimborso o buono) senza doversi occupare delle pratiche.
+
+@@ 4105e60fcd
+Posso esternalizzare il servizio clienti del mio negozio online?
+
+@@ 0ee2a89cb7
+Sì. Cominci dalle richieste ripetitive (tracciamento degli ordini, resi semplici) con regole scritte e all'inizio tenga in casa i reclami delicati. MADADESK gestisce questo tipo di servizio clienti per iscritto, con una revisione umana di ogni risposta.
+
+@@ f4ed2dd3d0
+Pubblicato il 1° dicembre 2026 dal team MADADESK · <a href="§FR§" lang="fr" hreflang="fr">Lire en français</a>
+
+@@ e4e790b374
+Ha aperto un negozio online per vendere, e passa le serate a scrivere «il suo pacco è in viaggio». Più vende, più il servizio clienti cresce. Un po' di organizzazione le restituisce quel tempo.
+
+@@ a695616d66
+Prima, classifichi ciò che chiedono i clienti
+
+@@ 4b8536d548
+Prima di cercare una soluzione, prenda gli ultimi trenta messaggi dei clienti e li classifichi. Nella maggior parte dei negozi troverà queste famiglie:
+
+@@ b89c867f3d
+<strong>«Dov'è il mio ordine?»</strong> Spesso la quota più grande.
+
+@@ 3e784f9f49
+<strong>Resi e cambi</strong>: taglia sbagliata, un prodotto che non piace.
+
+@@ 78d5f67902
+<strong>Problemi</strong>: pacco danneggiato, prodotto difettoso, errore di preparazione.
+
+@@ bf246d5007
+<strong>Domande prima dell'acquisto</strong>: taglie, tempi di consegna, compatibilità.
+
+@@ e9559ddc8d
+<strong>Tutto il resto</strong>: fatture, cambi di indirizzo, un codice sconto che non funziona.
+
+@@ 55033b8ad0
+Vedrà due o tre domande tornare continuamente. Per quelle bastano buone risposte predefinite e un po' di organizzazione.
+
+@@ c36ab27136
+«Dov'è il mio ordine?»: tagliare la domanda alla radice
+
+@@ 8a41db2d0f
+L'ideale è che il cliente non debba mai chiedere:
+
+@@ cb91b81276
+<strong>Invii il link di tracciamento in automatico</strong> appena l'ordine parte, insieme al numero di tracciamento.
+
+@@ d8a6e18257
+<strong>Indichi tempi di consegna realistici</strong> nella scheda prodotto e nell'email di conferma. Un cliente che si aspetta «da 3 a 5 giorni» non si preoccupa il quarto giorno.
+
+@@ 4450487cd7
+<strong>Avvisi i clienti prima che le scrivano</strong> quando c'è un ritardo noto (sciopero, rottura di stock, picco di ordini). Una sua email risparmia decine di messaggi.
+
+@@ bfc6072428
+Per i clienti che scrivono comunque, di solito basta una risposta predefinita con il link di tracciamento e una frase rassicurante.
+
+@@ b410b1656a
+Resi e cambi: una regola chiara per tutti
+
+@@ 0e36424527
+Nell'Unione europea, chi compra online ha in genere 14 giorni per cambiare idea. Oltre questo minimo di legge, le regole le decide lei: chi paga il reso, in quanto tempo rimborsa, se offre un cambio o un buono.
+
+@@ 4809aed3dc
+Scriva queste regole, le renda visibili e le applichi <strong>allo stesso modo per tutti</strong>. Se negozia ogni reso, non ne uscirà mai. Con una procedura chiara, chi gestisce i suoi messaggi tratta da solo la maggior parte dei resi, senza disturbarla.
+
+@@ 9a6fac700f
+Pacchi persi o danneggiati: prima il cliente
+
+@@ 370cf718ee
+Finché il cliente non ha ricevuto il pacco, è lei, il venditore, a risolvere il problema con il corriere. Tenga il cliente fuori da questa discussione.
+
+@@ ecec4462e8
+<strong>Risponda in fretta</strong>, anche se non ha ancora la soluzione: «Ce ne stiamo occupando, le rispondiamo entro domani.»
+
+@@ ca2166e54d
+<strong>Chieda una foto</strong> del pacco danneggiato; le servirà per il reclamo al corriere.
+
+@@ b35d927027
+<strong>Proponga una soluzione concreta</strong>: nuova spedizione, rimborso, buono. Poi gestisca il reclamo al corriere per conto suo, senza far aspettare il cliente.
+
+@@ dac9501808
+Se gestisce bene un problema di consegna, può tenere un cliente scontento, e a volte fidelizzarlo. Se lo gestisce male, si aspetti una recensione negativa.
+
+@@ 837baa4038
+I reclami hanno bisogno di una persona
+
+@@ 62f118d2e6
+Un prodotto difettoso, un cliente arrabbiato, una richiesta di gesto commerciale: questi messaggi richiedono giudizio. Una risposta preconfezionata, o generata dall'IA senza revisione, può far arrabbiare ancora di più il cliente.
+
+@@ 2869c09678
+Decida in anticipo <strong>cosa può concedere da sola la persona che gestisce il suo servizio clienti</strong> (una nuova spedizione, un piccolo buono, la spedizione gratuita) e <strong>cosa deve tornare a lei</strong> (un rimborso importante, una contestazione, un cliente che minaccia vie legali).
+
+@@ 7e87b0f500
+Quando delegare il servizio clienti?
+
+@@ b3a4129412
+Alcuni segnali:
+
+@@ 63f7724850
+Risponde ai clienti la sera o nel fine settimana, ed è diventata un'abitudine.
+
+@@ 40f824921e
+Ci sono messaggi che restano senza risposta per più di un giorno.
+
+@@ 22bc5df7cf
+Rimanda di continuo il lavoro che fa crescere il negozio (prodotti, marketing) per rispondere alle stesse domande.
+
+@@ 9abe254800
+Vede arrivare i saldi o il Natale con una certa apprensione.
+
+@@ 94ba580232
+Se le suona familiare, cominci in piccolo: deleghi prima le domande «dov'è il mio ordine?» e i resi semplici, con le sue regole scritte. Tenga per sé i reclami delicati mentre valuta il risultato, poi allarghi.
+
+@@ fa7602c339
+Come riduco i messaggi «dov'è il mio ordine?»?
+
+@@ c53bfda068
+Inviando il link di tracciamento in automatico appena l'ordine parte, indicando tempi di consegna realistici sul sito e nell'email di conferma, e avvisando i clienti in anticipo quando c'è un ritardo noto.
+
+@@ acb7671a66
+Posso esternalizzare il servizio clienti del mio negozio online?
