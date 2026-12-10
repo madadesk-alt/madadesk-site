@@ -55,6 +55,8 @@ LANGS = {
             ('"Your message couldn\'t be sent. Email us directly at contact@madadesk.agency."', '"Не удалось отправить сообщение. Напишите нам напрямую: contact@madadesk.agency."')]),
 }
 ORDER = ['fr', 'en', 'es', 'it', 'ru']
+# Objet du lien email de l'accueil, encodé pour une URL
+SUBJECT = {'es': 'Solicitud%20de%20auditor%C3%ADa%20gratuita', 'it': 'Richiesta%20di%20audit%20gratuito', 'ru': '%D0%97%D0%B0%D1%8F%D0%B2%D0%BA%D0%B0%20%D0%BD%D0%B0%20%D0%B1%D0%B5%D1%81%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D1%8B%D0%B9%20%D0%B0%D1%83%D0%B4%D0%B8%D1%82'}
 
 
 def sid(k):
@@ -169,6 +171,7 @@ def build():
         s = s.replace('lang: "fr" }', f'lang: "{lang}" }}')
         for a, b in cfg['js']:
             s = s.replace(a, b)
+        s = s.replace('subject=Free%20audit%20request', 'subject=' + SUBJECT[lang])
         s = CONSENT_RE.sub(lambda _: consent_js(), s)
         # hreflang
         alts = {}
