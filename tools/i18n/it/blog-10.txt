@@ -1,0 +1,104 @@
+@@ bef87d14e9
+Esternalizzare: i primi 30 giorni, settimana per settimana | MADADESK
+
+@@ cdc42f5c7c
+Quanto tempo mi richiede l'avvio?
+
+@@ 17c1f097d3
+La prima settimana è la più impegnativa: preparare accessi, procedure ed esempi, poi rispondere alle domande. Dopo, il suo tempo diminuisce man mano che le regole vengono scritte.
+
+@@ 3529d4f3e8
+Servono procedure scritte prima di iniziare?
+
+@@ fefb8d71e4
+No. Per partire bastano appunti o esempi. Il team completa le procedure con le sue risposte alle domande.
+
+@@ 69b5b60c67
+Quali attività affidare per prime?
+
+@@ 3b81ffbff4
+Quelle facili da controllare, come lo smistamento delle email o l'inserimento dati. Le risposte ai clienti vengono dopo, una volta fissati tono e regole.
+
+@@ af409ba55b
+Posso smettere dopo il primo mese?
+
+@@ 86e9336792
+In MADADESK sì: i nostri piani non hanno vincolo minimo.
+
+@@ ed05a1dccc
+Nel primo mese passa un po' di tempo a spiegare, il team fa domande, e poi lei controlla sempre meno. Ecco come distribuire queste quattro settimane perché lo sforzo iniziale continui a ripagare.
+
+@@ 2e0c9347e4
+Prima di iniziare: l'audit
+
+@@ 0121511ee4
+Ci descrive ciò che le porta via tempo, tramite modulo o email. In MADADESK le rispondiamo per iscritto entro 24 ore con ciò che possiamo prendere in carico. Sa quali attività si toglie di dosso prima di impegnarsi in qualsiasi cosa.
+
+@@ f46b105eea
+Settimana 1: l'avvio
+
+@@ 73b7800eaf
+Insieme elenchiamo le attività, le regole da seguire e gli accessi necessari. È la settimana che le richiede più tempo. Prepari:
+
+@@ f19722dc9e
+gli accessi, sotto forma di account per i membri del team;
+
+@@ 6cbd4326d7
+le sue risposte predefinite e le procedure, anche incomplete;
+
+@@ 1f4230ba49
+qualche esempio di ciò che considera un buon lavoro;
+
+@@ 3ff504b1f9
+i casi in cui il team deve chiederle prima di agire: un rimborso, un cliente scontento, un acquisto;
+
+@@ bc37dedaed
+come raggiungerla in caso di emergenza.
+
+@@ 81567b6fb5
+Va bene anche se i documenti sono incompleti: il team completa le procedure man mano che fa domande. Con noi, dall'audit al lancio passa meno di una settimana.
+
+@@ e5ccf1ead7
+Settimana 2: le prime attività
+
+@@ 3a4790c0a7
+Il team parte e fa domande. È normale, ed è un buon segno: chi all'inizio non chiede nulla sta tirando a indovinare.
+
+@@ 31fbe3682a
+Risponda per iscritto, in un'unica conversazione o in un unico documento. Ogni risposta diventa una regola su cui il team non dovrà più chiedere. Cominci dalle attività facili da controllare, come lo smistamento delle email o l'inserimento dati, prima di quelle che mettono il suo nome davanti ai clienti.
+
+@@ a4cb88bec5
+Controlli ciò che parte, almeno a campione.
+
+@@ 34587d034c
+Settimana 3: controllare meno, correggere meglio
+
+@@ cbc9895485
+Le domande diminuiscono. Può controllare meno, tenendo d'occhio i casi delicati.
+
+@@ fefabf04e6
+Quando qualcosa non va, corregga la regola invece del messaggio. «A questo cliente rispondi piuttosto così» corregge un caso. «Quando un cliente chiede un gesto commerciale, proponi prima un buono» corregge tutti quelli che seguono.
+
+@@ c3ed1f37c2
+Settimana 4: il primo bilancio
+
+@@ 491d7dd97b
+Guardi tre cose: cosa funziona, cosa ha ancora bisogno di lei e cosa potrebbe aggiungere. Nei primi due mesi le mandiamo un resoconto scritto ogni settimana, così il bilancio è rapido.
+
+@@ d696044434
+È anche il momento di decidere il seguito. I nostri piani non hanno vincolo minimo: aggiunge attività, ne toglie qualcuna o smette.
+
+@@ b09781ec13
+I segnali che tutto parte bene
+
+@@ 3e2918e141
+Le domande del team riguardano casi nuovi, non di nuovo gli stessi temi.
+
+@@ 9b3c36d514
+Controlla a campione, non messaggio per messaggio.
+
+@@ f604d7418d
+Le sue procedure sono più complete del primo giorno.
+
+@@ e093da179c
+Se dopo un mese controlla ancora tutto e risponde alle stesse domande, ne parli con il fornitore e cercate insieme le regole ancora poco chiare.

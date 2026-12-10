@@ -1,0 +1,134 @@
+@@ cb4782aa41
+Esternalizzare in sicurezza: accessi, password e GDPR | MADADESK
+
+@@ fa6ca44578
+Devo dare la mia password a un assistente esterno?
+
+@@ 9c9ee60733
+No. Crei un account da membro del team con permessi limitati. Se lo strumento non lo consente, condivida l'accesso tramite un gestore di password e non via email.
+
+@@ ceabfddc6d
+Il GDPR vieta di lavorare con un team fuori dall'UE?
+
+@@ 5cc39c0224
+No, ma il trasferimento deve essere coperto, di solito dalle clausole contrattuali tipo della Commissione europea, e un contratto di trattamento deve stabilire cosa fa il fornitore con i suoi dati.
+
+@@ 4471d46d33
+Basta un accordo di riservatezza?
+
+@@ 55eb1d0cf5
+Protegge le informazioni della sua azienda. Per i dati personali dei suoi clienti serve anche il contratto di trattamento richiesto dall'articolo 28 del GDPR.
+
+@@ a6420d776a
+Cosa fare quando la collaborazione finisce?
+
+@@ a3174101f6
+Disattivi gli account, tolga le condivisioni, cambi le password condivise, recuperi i documenti di lavoro e chieda una conferma scritta della cancellazione dei dati.
+
+@@ 600b71b48e
+Pubblicato il 7 dicembre 2026 dal team MADADESK · <a href="§FR§" lang="fr" hreflang="fr">Lire en français</a>
+
+@@ acdc146326
+Affidare la casella email o il back office a qualcuno di esterno significa aprire account che contengono le schede clienti e le fatture. Molti imprenditori chiedono della sicurezza prima che del prezzo, e fanno bene. Ecco cosa sistemare prima del primo giorno, chiunque sia il suo fornitore.
+
+@@ ff29938291
+Cominci da un elenco degli accessi
+
+@@ 9f856da2a7
+Ripassi le attività che vuole affidare e annoti, per ciascuna, lo strumento che richiede. Rispondere ai clienti richiede la casella del supporto. Non richiede la sua casella personale né la banca.
+
+@@ 5c14b3ce32
+Quell'elenco fissa il perimetro. Ciò che non c'è resta chiuso. Se in seguito arriva una nuova attività, aggiunge allora l'accesso che serve.
+
+@@ 0b18cf9b0b
+Un account per persona, mai il suo
+
+@@ 9d96c61648
+La maggior parte degli strumenti permette di creare un account da membro del team con permessi limitati: Google Workspace, Microsoft 365, Shopify, software di fatturazione e di prenotazione. Ne crei uno a nome della persona che lavora per lei, con i soli permessi necessari.
+
+@@ 3794805561
+Se condivide il suo accesso, perde traccia di chi ha fatto cosa, e togliere l'accesso significa cambiare la password ovunque la usi. Con un account dedicato, la cronologia mostra chi ha compiuto ogni azione, e chiude quell'account senza toccare il suo.
+
+@@ f36f4957fb
+Le password non viaggiano via email
+
+@@ 0e0286410b
+Una password inviata via email o WhatsApp resta nella cronologia da entrambe le parti. Se uno strumento non prevede account per il team, condivida l'accesso tramite un gestore di password che consenta la condivisione, come Bitwarden o 1Password. La persona può accedere senza leggere la password, e lei rimuove la condivisione con un clic.
+
+@@ 99608bfbfb
+Tenga attiva l'autenticazione a due fattori. Su un account da membro del team, funziona sul telefono di quella persona. Su un accesso condiviso, concordi con il fornitore chi riceve il codice e come.
+
+@@ 020a1bca95
+Cosa le chiede il GDPR
+
+@@ 23ac356ec2
+Se il suo fornitore tratta dati personali per suo conto (nomi, email, indirizzi dei suoi clienti), il GDPR lo considera suo responsabile del trattamento. L'articolo 28 richiede allora un contratto scritto che stabilisca cosa può fare con quei dati, per quanto tempo e cosa ne succede alla fine del lavoro.
+
+@@ 3746b4dfe9
+Se il team lavora fuori dall'Unione europea, c'è anche un trasferimento di dati. Il Madagascar non è nell'elenco della Commissione europea dei paesi con un livello di protezione adeguato, quindi il trasferimento è di solito coperto dalle clausole contrattuali tipo della Commissione.
+
+@@ 202410842c
+Se ha dubbi sul suo caso, il sito dell'autorità per la protezione dei dati del suo paese spiega questi obblighi, e un avvocato può verificare il suo contratto.
+
+@@ 6e68db88d6
+Il GDPR copre i dati personali. I suoi prezzi, margini, fornitori e progetti non sono dati personali. Per quelli c'è un accordo di riservatezza, firmato prima di dare qualsiasi accesso. Verifichi cosa dice sulla fine della collaborazione e sulla durata: la riservatezza deve continuare dopo che smettete di lavorare insieme.
+
+@@ d04d640ae2
+Il giorno in cui si smette
+
+@@ 9bcad6518a
+Prepari l'uscita fin dall'inizio, perché è in quel momento che gli accessi dimenticati restano aperti. L'ultimo giorno:
+
+@@ abc0b105a6
+disattivi gli account dei membri del team;
+
+@@ d953a534ef
+tolga le condivisioni del gestore di password;
+
+@@ a6eb62a05a
+cambi le password che non ha potuto condividere in altro modo;
+
+@@ 99cf999ad6
+recuperi i documenti di lavoro: risposte predefinite, procedure, file di monitoraggio;
+
+@@ 4d098395af
+chieda una conferma scritta della cancellazione delle copie dei suoi dati.
+
+@@ 50cdc89c8f
+Se ha tenuto aggiornato l'elenco degli accessi fin dall'inizio, sa esattamente cosa chiudere.
+
+@@ 33252e5c2f
+Le domande da fare a un fornitore
+
+@@ 1c3a7acefb
+Di quali accessi ha bisogno, strumento per strumento?
+
+@@ 68e3f951ef
+Chi vedrà i miei dati dalla vostra parte?
+
+@@ cb1524913f
+Firmate un accordo di riservatezza prima di iniziare?
+
+@@ 8cc2d3f3a7
+Come coprite il trasferimento dei dati se lavorate fuori dall'UE?
+
+@@ 20906ebe5c
+Cosa fate con i miei dati quando il lavoro finisce?
+
+@@ 6d5ab681c9
+Chieda le risposte per iscritto.
+
+@@ 2a38537dab
+In MADADESK
+
+@@ 019c582859
+Lavoriamo con accessi limitati a ciò che serve per le attività, e lei può ritirarne qualunque in qualsiasi momento. Ogni collaborazione inizia con un accordo di riservatezza firmato. Prepariamo l'elenco degli accessi durante l'avvio, prima del primo giorno di lavoro.
+
+@@ 3104d78ee5
+No. Crei un account da membro del team con permessi limitati. Se lo strumento non lo consente, condivida l'accesso tramite un gestore di password e non via email.
+
+@@ cc520ad277
+No, ma il trasferimento deve essere coperto, di solito dalle clausole contrattuali tipo della Commissione europea, e un contratto di trattamento deve stabilire cosa fa il fornitore con i suoi dati.
+
+@@ f3f89db00e
+Protegge le informazioni della sua azienda. Per i dati personali dei suoi clienti serve anche il contratto di trattamento richiesto dall'articolo 28 del GDPR.

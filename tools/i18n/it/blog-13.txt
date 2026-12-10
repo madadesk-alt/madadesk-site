@@ -1,0 +1,101 @@
+@@ d2a868b3a3
+Agenzia di viaggi: rispondere ai viaggiatori 24/7 senza assumere | MADADESK
+
+@@ 1692fbd137
+I miei clienti sapranno che non parlano direttamente con l'agenzia?
+
+@@ 41867caba9
+Non necessariamente. Le risposte partono dalla sua casella email, dal suo WhatsApp o dalla sua chat, a suo nome e con il suo tono.
+
+@@ 13d779911d
+Chi gestisce le emergenze durante il viaggio?
+
+@@ 3a7a6d3344
+La procedura la decide lei: cosa il team può risolvere da solo, quali fornitori chiamare e da che punto lei viene informata.
+
+@@ 0c4bf47491
+Devo cambiare strumenti?
+
+@@ 358bdb9b58
+No. Lavoriamo in ciò che usa già: email, WhatsApp, Messenger, software di prenotazione.
+
+@@ 1a0b6d346e
+Martedì, 22:40. Una coppia indecisa tra Creta e la Puglia le manda una richiesta di preventivo. La mattina dopo alle 9, quando apre la posta, hanno già prenotato altrove. Probabilmente le è già successo.
+
+@@ 7b165bde1e
+I suoi clienti non viaggiano in orario d'ufficio
+
+@@ ca48e0e45d
+Preparano le vacanze la sera, sul divano, o la domenica pomeriggio, e mandano le richieste in quel momento.
+
+@@ d36b96a147
+Poi ci sono quelli che sono già partiti. Un volo cancellato a Bangkok, un autista che non è all'aeroporto di Marrakech, un hotel che «non trova la prenotazione». Questi viaggiatori hanno bisogno di una risposta prima del lunedì mattina. Ne lasci uno senza risposta per tre ore e si aspetti una recensione da una stella al suo rientro.
+
+@@ 6f78d8233c
+Prima, classifichi ciò che riceve
+
+@@ ee2ba97bd7
+Prima di cercare una soluzione, dedichi un'ora a rileggere i messaggi del mese scorso. La maggior parte rientra in tre caselle:
+
+@@ e29473f76e
+<strong>Domande pratiche.</strong> Passaporto o carta d'identità, cosa è incluso, franchigia bagaglio… Conosce le risposte a memoria.
+
+@@ cc01ad6d89
+<strong>Richieste commerciali.</strong> Un preventivo, una disponibilità, un cambio di date. Può finire il preventivo il giorno dopo, purché il cliente sappia che qualcuno se ne sta occupando.
+
+@@ 99e48eedb0
+<strong>Emergenze durante il viaggio.</strong> Qui serve qualcuno raggiungibile e una procedura chiara.
+
+@@ 0936c8f609
+La prima casella di solito è la più grande, e qualcun altro può gestirla al posto suo.
+
+@@ eb3ce81604
+Le soluzioni che vediamo più spesso
+
+@@ 41fedc4eed
+<strong>La risposta automatica di assenza.</strong> Non costa nulla e rassicura un po'. Il cliente però aspetta comunque il giorno dopo.
+
+@@ 34316216c1
+<strong>Il chatbot.</strong> Comodo per orari e formalità di viaggio. Meno per un preventivo su misura, e rischioso per un viaggiatore bloccato: lì una risposta fuori luogo fa più danni del silenzio.
+
+@@ 911771f6da
+<strong>Un turno di reperibilità interno.</strong> Funziona finché il team non si stanca del telefono di lavoro sul comodino. In una piccola agenzia, spesso finisce per farsene carico il titolare.
+
+@@ f3dfca0192
+<strong>Il supporto esternalizzato.</strong> Un team risponde nei suoi strumenti, a suo nome, secondo le sue regole, e le passa ciò che richiede una vera decisione. È il nostro mestiere, quindi non siamo neutrali. Per noi è l'unica opzione che copre le tre caselle senza sfinirla.
+
+@@ 52a10046a3
+Cosa preparare (qualunque sia la soluzione)
+
+@@ 88c0d02488
+Questa parte è la meno divertente, ed è quella che decide il risultato:
+
+@@ 76c126f80e
+una scheda per ogni tour o prodotto: cosa è incluso, condizioni di cancellazione, formalità, punto d'incontro;
+
+@@ deb16198a7
+risposte predefinite per le sue quindici domande più frequenti, come base da adattare a ogni cliente;
+
+@@ 88f5c99aec
+una procedura scritta per le emergenze: chi chiamare sul posto, cosa si può decidere senza di lei e da che punto la si può svegliare;
+
+@@ e8480c6bc9
+le sue regole commerciali: cosa si può promettere in un primo messaggio («avrà il preventivo dettagliato domani entro mezzogiorno», per esempio) e cosa resta a lei, come gli sconti.
+
+@@ 2952c50d99
+Serate e fine settimana con MADADESK
+
+@@ 2e32f06ebe
+In MADADESK il team è in Madagascar. La differenza di fuso orario con la Francia e l'Italia è di una o due ore a seconda della stagione, e il team lavora in francese, inglese, spagnolo, italiano e russo. Organizziamo turni serali e nel fine settimana sull'orario europeo perché i messaggi non restino in attesa. Rispondiamo subito alle richieste di preventivo, le emergenze seguono la sua procedura e al mattino trova un breve riepilogo di cosa è successo.
+
+@@ 7da72f812f
+Partire senza stravolgere tutto
+
+@@ 66201ccafd
+Cominci classificando un mese di messaggi, annoti le ore in cui restano più a lungo senza risposta e scriva le schede dei suoi due o tre tour più venduti. Poi provi per un mese la copertura serale e confronti prenotazioni e tempi di risposta. Anche se i numeri non si muovono, avrà imparato qualcosa sui suoi clienti.
+
+@@ d696e3a664
+I miei clienti sapranno che non parlano direttamente con l'agenzia?
+
+@@ 98e2d8087d
+La procedura la decide lei: cosa il team può risolvere da solo, quali fornitori chiamare e da che punto lei viene informata.
