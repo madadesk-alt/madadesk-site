@@ -1,0 +1,269 @@
+@@ 031f8b56bc
+Aviso legal | MADADESK
+
+@@ 83a2fc8ca9
+<a class="logo" href="/en/">mada<span>desk</span></a><a class="back" href="/en/">Volver al inicio</a>
+
+@@ c0f11bb385
+Aviso legal
+
+@@ 3fb0fcad05
+Última actualización: 4 de diciembre de 2026
+
+@@ 61d70d6e8f
+Editor
+
+@@ 963c6a5211
+El sitio web madadesk.agency lo edita:
+
+@@ 5d87cc7066
+Nombre comercial
+
+@@ afe4a53306
+Forma jurídica
+
+@@ dcdc75fbe6
+Microempresa (empresario individual)
+
+@@ 0eacd1acf0
+Domicilio social
+
+@@ ea81de907c
+<span class="ph">[dirección completa]</span>, Madagascar
+
+@@ d137d4b271
+Número de identificación fiscal (NIF)
+
+@@ ea83ad3b29
+Número estadístico (STAT)
+
+@@ 84add5b295
+Email
+
+@@ 1dd65b07db
+=
+
+@@ cf6155c559
+Director de la publicación
+
+@@ 4d0b0353b4
+<span class="ph">[Nombre y apellidos]</span>, <span class="ph">[gerente / cargo]</span>.
+
+@@ 8766cde612
+Alojamiento
+
+@@ 317e314425
+El sitio web está alojado por Hostinger. <span class="ph">[Compruebe la entidad exacta en su factura de Hostinger. Para la mayoría de los países: Hostinger International Ltd, 61 Lordou Vironos Street, 6023 Larnaca, Chipre]</span>. Sitio web: <a href="https://www.hostinger.com">hostinger.com</a>.
+
+@@ 3e694b7e8d
+Propiedad intelectual
+
+@@ 88673057aa
+Los textos, el diseño y los gráficos de este sitio web pertenecen a MADADESK salvo que se indique lo contrario. Queda prohibida su reproducción sin autorización por escrito.
+
+@@ 51b791fdee
+Los logotipos de clientes que aparecen en este sitio siguen siendo propiedad de sus titulares. Solo se muestran para presentar trabajos realizados juntos. Cualquier logotipo se retirará a petición de su titular.
+
+@@ b8ac03697d
+Datos personales
+
+@@ 714c42d43a
+Cómo tratamos la información enviada mediante el formulario se explica en nuestra <a href="/en/privacy/">política de privacidad</a>.
+
+@@ b37456c453
+Contacto
+
+@@ ade75f3fa8
+Para cualquier pregunta sobre este sitio web: <a href="mailto:contact@madadesk.agency">contact@madadesk.agency</a>.
+
+@@ ecc3ee9f56
+=
+
+@@ cc459120c8
+<a href="/en/legal-notice/" aria-current="page">Aviso legal</a><a href="/en/terms/">Condiciones</a><a href="/en/privacy/">Privacidad</a><a href="mailto:contact@madadesk.agency">Contacto</a>
+
+@@ 73ce87cda5
+Política de privacidad | MADADESK
+
+@@ 9a18a5fc6d
+Esta página explica qué información recoge MADADESK a través de este sitio web, por qué y cuáles son sus derechos. MADADESK es una microempresa con sede en Madagascar. Cumplimos la Ley malgache n.º 2014-038 sobre la protección de datos personales y, para las personas de la Unión Europea, el Reglamento General de Protección de Datos (RGPD).
+
+@@ 3d0c382360
+Responsable del tratamiento
+
+@@ c48bbcfed6
+Qué recogemos
+
+@@ c123ad7251
+Cuando rellena el formulario de solicitud de auditoría, recibimos:
+
+@@ 4d7a4e5fc9
+su nombre;
+
+@@ a8a6674e04
+su dirección de email;
+
+@@ 691c9451b5
+el mensaje que escribe, incluidas las tareas que marcó en la página.
+
+@@ b40b6a86b4
+Si nos escribe directamente por email, recibimos su dirección y el contenido de su mensaje.
+
+@@ a5d4433537
+Si lo acepta en el banner que aparece en su primera visita, también medimos el tráfico del sitio con Google Analytics (ver «Cookies» más abajo). No recogemos ninguna otra información personal a través de este sitio web.
+
+@@ b9bc152557
+Para qué la usamos
+
+@@ 5c7f009642
+Para responder a su solicitud y realizar la auditoría gratuita.
+
+@@ 5f9fc7c6ac
+Si se convierte en cliente: para llevar a cabo la colaboración y gestionar la facturación.
+
+@@ c252f78dbf
+No vendemos ni alquilamos sus datos, ni los usamos con fines publicitarios. Para las personas de la UE, la base jurídica es su solicitud (medidas precontractuales) y, después, la ejecución del contrato.
+
+@@ 5a01609c8a
+Cuánto tiempo los conservamos
+
+@@ 47accc865b
+Solicitud sin continuidad: <span class="ph">[3 años]</span> después de nuestro último intercambio; después se eliminan.
+
+@@ f2b0142acb
+Clientes: durante toda la colaboración y, después, durante el tiempo que exijan las normas contables y fiscales.
+
+@@ bd2361bc10
+Quién puede acceder a ellos
+
+@@ 908db1a4e7
+Solo el equipo de MADADESK. Sus datos pasan por nuestros proveedores técnicos o se almacenan en ellos: nuestro alojamiento (Hostinger) y nuestro proveedor de email <span class="ph">[Hostinger Mail, Google Workspace… por confirmar]</span>. Estos proveedores pueden estar situados fuera de Madagascar y fuera de la Unión Europea.
+
+@@ e71102d544
+Sus derechos
+
+@@ a4159ea01d
+Puede pedir en cualquier momento ver, corregir o eliminar sus datos, u oponerse a su uso. Escriba a <a href="mailto:contact@madadesk.agency">contact@madadesk.agency</a>. Respondemos en un plazo máximo de un mes.
+
+@@ 29c8bef39b
+Si se encuentra en la Unión Europea, también puede presentar una reclamación ante la autoridad de protección de datos de su país.
+
+@@ 524cf50b5d
+Cookies
+
+@@ e3758f16a1
+Este sitio web no usa cookies publicitarias. Guarda una cookie para recordar el idioma elegido (FR, EN, ES, IT o RU) durante 6 meses, y su elección en el banner de consentimiento se conserva en su navegador. Si acepta la medición de audiencia, Google Analytics (Google Ireland Ltd) instala cookies para contar estadísticamente las visitas y las páginas vistas. Si la rechaza, no se instala ninguna cookie de Google Analytics. Para cambiar de opinión, borre los datos de este sitio en su navegador y el banner volverá a aparecer. La tipografía se carga desde Google Fonts <span class="ph">[eliminar cuando la tipografía esté alojada en el sitio]</span>.
+
+@@ f25ce1b8a3
+Seguridad
+
+@@ 28a34abdfe
+El sitio web se sirve por HTTPS. El trabajo realizado para los clientes está cubierto por un acuerdo de confidencialidad firmado.
+
+@@ 3433c9adfd
+<a href="/en/legal-notice/">Aviso legal</a><a href="/en/terms/">Condiciones</a><a href="/en/privacy/" aria-current="page">Privacidad</a><a href="mailto:contact@madadesk.agency">Contacto</a>
+
+@@ 20d1a9c857
+Condiciones generales de venta | MADADESK
+
+@@ ede217e6f5
+Condiciones generales de venta
+
+@@ 66756f91ab
+Estas condiciones generales de venta se aplican a todos los servicios prestados por MADADESK. Hacer un pedido implica aceptarlas.
+
+@@ 7ceee3f361
+Proveedor
+
+@@ 5cbd584046
+Servicios
+
+@@ f7e4e585e6
+MADADESK selecciona, configura y supervisa herramientas de inteligencia artificial y de automatización para sus clientes: atención al cliente, chat en directo, comunicaciones, back office, facturación, gestión de redes sociales y reputación online, visibilidad en los buscadores de IA (GEO), vídeo, marketing, satisfacción del cliente, CRM, traducción, investigación y reservas. El alcance exacto de cada colaboración se acuerda por escrito después de la auditoría.
+
+@@ c527bdfde0
+Las respuestas enviadas a los propios clientes del cliente (emails, mensajes, reseñas) las redacta el equipo de MADADESK con ayuda de la IA y se revisan antes de enviarlas.
+
+@@ 1f0687410f
+Auditoría gratuita
+
+@@ 96efedb287
+La auditoría es gratuita y sin compromiso. Se hace por escrito, a partir de la información enviada mediante el formulario o por email.
+
+@@ a92b3da745
+Planes y precios
+
+@@ ae2f98a099
+Plan
+
+@@ 9af1d43846
+Qué incluye
+
+@@ 3e8248e32e
+Precio
+
+@@ f0e2e9e66a
+De 2 a 3 flujos de IA implantados, supervisados y mantenidos, informe mensual y soporte
+
+@@ cc2fcb81f9
+300 € / mes
+
+@@ 2e42948f30
+De 4 a 7 flujos de IA: CRM, contenido, atención al cliente, redes sociales
+
+@@ 55723123ef
+500 € / mes
+
+@@ 4caecc9051
+Agentes de IA dedicados, integraciones a medida, SLA, gestor de cuenta
+
+@@ e797401354
+Los precios se expresan en euros, <span class="ph">[sin impuestos / con impuestos: por confirmar]</span>. Los proyectos puntuales pueden presupuestarse aparte.
+
+@@ b41a92bed0
+Pago
+
+@@ 0ff48d7a51
+Los planes se pagan <span class="ph">[mensualmente, por adelantado, el día X de cada mes]</span>. Formas de pago aceptadas: transferencia bancaria (SEPA e internacional), Bitcoin, altcoins (ETH, USDT, BNB, SOL y más), Western Union, MoneyGram.
+
+@@ 9abd22aa50
+En los pagos con criptomonedas, las comisiones de red corren a cargo del remitente. <span class="ph">[Tipo de conversión aplicado a los pagos con criptomonedas: por confirmar]</span>
+
+@@ 2bccd5668a
+En caso de retraso en el pago, MADADESK puede suspender el servicio tras un recordatorio que quede sin respuesta durante <span class="ph">[X]</span> días.
+
+@@ a1c6abc8f3
+Duración y cancelación
+
+@@ c125ca9af6
+Los planes no tienen permanencia mínima. El cliente puede dejarlo en cualquier momento escribiendo a <a href="mailto:contact@madadesk.agency">contact@madadesk.agency</a>. <span class="ph">[Regla por confirmar: el mes en curso sigue siendo debido / termina en la siguiente fecha de pago]</span>
+
+@@ ed126b091f
+Obligaciones de MADADESK
+
+@@ 54ca595457
+MADADESK pondrá los medios necesarios para prestar correctamente los servicios, supervisar las herramientas implantadas y ajustarlas cuando sea necesario. Se trata de una obligación de medios, no de resultado.
+
+@@ 3a212f504a
+Obligaciones del cliente
+
+@@ 789e3b90ed
+El cliente facilita los accesos y la información necesarios y confirma que tiene derecho a compartir con MADADESK los datos que envía, incluidos los datos de sus propios clientes.
+
+@@ 2143b72c27
+Cada colaboración está cubierta por un acuerdo de confidencialidad firmado. Ningún dato del cliente sale del perímetro acordado. MADADESK no vende ni comparte ningún dato.
+
+@@ ba841fa07d
+Responsabilidad
+
+@@ 0545d0da50
+La responsabilidad de MADADESK se limita a los daños directos y no puede superar el importe pagado por el cliente durante los últimos <span class="ph">[3]</span> meses. MADADESK no es responsable de las interrupciones de herramientas de terceros (proveedores de IA, plataformas, redes sociales).
+
+@@ 94dcbfbdab
+Ley aplicable y litigios
+
+@@ 79fbc49c90
+Estas condiciones se rigen por <span class="ph">[la ley malgache]</span>. En caso de litigio, las partes buscarán primero una solución amistosa. A falta de ella, el litigio se someterá a <span class="ph">[los tribunales competentes de Antananarivo]</span>.
+
+@@ 057e468a9b
+<a href="/en/legal-notice/">Aviso legal</a><a href="/en/terms/" aria-current="page">Condiciones</a><a href="/en/privacy/">Privacidad</a><a href="mailto:contact@madadesk.agency">Contacto</a>

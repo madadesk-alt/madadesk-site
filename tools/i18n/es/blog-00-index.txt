@@ -1,0 +1,131 @@
+@@ 929402bda0
+Blog: atención al cliente, asistentes virtuales y delegación | MADADESK
+
+@@ 07322ff532
+Consejos prácticos para externalizar la atención al cliente, trabajar con un asistente virtual y ganar tiempo, por el equipo de MADADESK.
+
+@@ 670420719c
+El blog de MADADESK
+
+@@ b17e110cdd
+Externalizar sin exponer sus datos: accesos, contraseñas, RGPD
+
+@@ d523fd76c9
+Los primeros 30 días con un equipo externo
+
+@@ 2d565bac52
+Respuestas tipo: escribir plantillas de atención al cliente que no suenen a copiar y pegar
+
+@@ 9cbafecb9f
+Facturas impagadas: delegar los recordatorios de pago sin molestar a sus clientes
+
+@@ 3ceb20bd06
+Atención al cliente en e-commerce: gestionar devoluciones, paquetes perdidos y reclamaciones sin perder sus tardes
+
+@@ 4eb5b59b43
+Externalizar a Madagascar: lo que conviene saber antes de empezar
+
+@@ 8f0c89ea0a
+¿IA o personas para su atención al cliente? Lo que la IA hace bien y en qué se equivoca
+
+@@ d20a050f67
+Gestores de Airbnb: responder a los huéspedes de noche y los fines de semana sin agotarse
+
+@@ 592b63e11a
+Asistente virtual freelance o asistente de MADADESK: qué cambia
+
+@@ 838d61242e
+Responder a las reseñas negativas en Google y TripAdvisor: un método para profesionales del turismo
+
+@@ ac2f4b24f6
+Externalizar su atención al cliente: ventajas, riesgos y cómo hacerlo bien
+
+@@ a79a5887ac
+Agencias de viajes: responder a sus viajeros 24/7 sin contratar
+
+@@ 2ace42e39a
+¿Cuánto cuesta un asistente virtual? Los modelos de precio explicados
+
+@@ 66f432d4b1
+Auditoría gratuita y sin compromiso, con un simple formulario. Respuesta en menos de 24 horas. <a href="/en/#formules">Ver los planes</a> <span aria-hidden="true">·</span> <a href="§FR§" lang="fr" hreflang="fr">Français</a>
+
+@@ 931f806503
+MADADESK, inicio
+
+@@ cf03cf2e9c
+Navegación
+
+@@ 1be8861cb2
+<a href="/en/#comment">Cómo funciona</a> <a href="/en/#formules">Planes</a> <a href="/en/blog/" aria-current="page">Blog</a> <a href="/en/#faq">Preguntas</a>
+
+@@ 3b934b56ef
+<a href="/en/">Inicio</a> / Blog
+
+@@ d2f0c2c956
+Consejos prácticos para delegar su atención al cliente y sus tareas diarias sin perder el control.
+
+@@ 152b82395e
+7 de diciembre de 2026
+
+@@ ab67edc7c9
+Lo que hay que preparar antes de confiar su bandeja de entrada o su back office a un equipo externo: accesos limitados, contraseñas, RGPD, un acuerdo de confidencialidad firmado y qué hacer el día que lo deja.
+
+@@ 0e735653a2
+Qué pasa el primer mes cuando confía tareas a un equipo externo: qué preparar, cuánto tiempo le exige y las señales de que todo empieza bien.
+
+@@ ad79181c56
+3 de diciembre de 2026
+
+@@ e1b621618d
+Respuestas tipo: escribir plantillas de atención al cliente que no suenen a copiar y pegar
+
+@@ 5a1abaef84
+Cómo detectar las preguntas que se repiten, crear respuestas tipo con partes personalizables y mantener el tono de su marca, con un ejemplo de antes y después.
+
+@@ 2a192d08ff
+Cuándo enviar recordatorios, con qué tono, con qué frecuencia y qué puede gestionar solo un asistente: un método sencillo para cobrar sin dañar la relación con el cliente.
+
+@@ 9e445583e7
+1 de diciembre de 2026
+
+@@ 2fd5a271ad
+«¿Dónde está mi pedido?», devoluciones, productos dañados: cómo organizar la atención al cliente de su tienda online para responder rápido, conservar a sus clientes y recuperar sus tardes.
+
+@@ 2db6067c86
+Diferencia horaria, nivel de francés y de inglés, costes, conexión a internet: lo que conviene saber antes de externalizar su atención al cliente o sus tareas administrativas a Madagascar.
+
+@@ 91951da0bf
+29 de noviembre de 2026
+
+@@ 8fc2123b98
+Chatbots, IA generativa, agentes humanos: lo que la IA puede hacer en la atención al cliente, dónde se equivoca y cómo combinar ambos con seguridad.
+
+@@ d38e4e7d25
+Llegadas tardías, una caja de llaves bloqueada, wifi caído: cómo un gestor de alquileres de corta duración puede responder a los huéspedes a cualquier hora sin renunciar a sus noches.
+
+@@ e653b47dad
+28 de noviembre de 2026
+
+@@ eabfe34f4c
+Asistente virtual independiente, plataforma de freelancers o asistente apoyado por IA y supervisado: en qué se diferencian en la forma de trabajar, en el precio y en la fiabilidad, y cómo elegir.
+
+@@ d21af4ea71
+27 de noviembre de 2026
+
+@@ 452ba26e77
+Cómo responder a una reseña negativa siendo agencia de viajes, turoperador o alojamiento: las reglas, una estructura de respuesta sencilla y los errores que hay que evitar.
+
+@@ c89750b5e9
+¿Debe externalizar su atención al cliente? Lo que gana, los riesgos reales y un método paso a paso para mantener la calidad.
+
+@@ 1d23d863f7
+Solicitudes de presupuesto por la tarde, viajeros bloqueados al otro lado del mundo, preguntas un domingo: cómo una agencia de viajes puede responder a cualquier hora sin contratar.
+
+@@ 8740fdea3f
+Por hora, bono de horas o suscripción: cómo se calcula el precio de un asistente virtual, qué lo hace variar y cómo comparar ofertas.
+
+@@ 5b6825d3c6
+Sitio
+
+@@ 9e8cd7dbf8
+<a href="/en/">Inicio</a><a href="/en/#formules">Planes</a><a href="/en/blog/">Blog</a>
