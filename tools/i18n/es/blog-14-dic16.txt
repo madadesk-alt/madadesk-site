@@ -1,0 +1,425 @@
+@@ 32bc8c8001
+Aparecer citado por ChatGPT y otras IA: lo que funciona de verdad
+
+@@ df2ae0af10
+Convertir un vídeo largo en Reels, Shorts y TikToks
+
+@@ 9d990ba601
+Delegar sus redes sociales: qué se puede confiar y qué conviene conservar
+
+@@ b88e7fcbf3
+WhatsApp Business: responder a sus clientes sin pasarse el día en ello
+
+@@ a68ec27581
+16 de diciembre de 2026
+
+@@ 42b50d1b39
+Lo que Google dice oficialmente sobre la visibilidad en sus respuestas de IA, los trucos «GEO» que no sirven y el trabajo concreto que ayuda a una pequeña empresa a aparecer citada por ChatGPT, Gemini o Perplexity.
+
+@@ 42ced2e076
+Cómo sacar varios clips cortos de un webinar, un pódcast grabado en vídeo o un vídeo de YouTube: elegir los fragmentos, reencuadrar en vertical, subtitular, adaptar a cada red y organizar la publicación.
+
+@@ f6f5e512de
+Publicaciones, comentarios, mensajes privados, seguimiento de menciones: lo que puede confiar a otra persona en sus redes sociales, lo que necesita de usted para hacerlo bien y lo que conviene conservar.
+
+@@ 21701c7843
+Respuestas rápidas, mensaje de ausencia, etiquetas, varios dispositivos: cómo organizar WhatsApp Business para responder rápido a sus clientes, y cuándo pasar a la plataforma API.
+
+@@ f013a45fbd
+Delegar la gestión de sus redes sociales: publicaciones, comentarios, mensajes | MADADESK
+
+@@ 93b7632a75
+Publicaciones, comentarios, mensajes privados, seguimiento de menciones: lo que puede confiar a otra persona en sus redes sociales, lo que necesita de usted para hacerlo bien y lo que conviene conservar.
+
+@@ 6a21d4b052
+¿Hay que delegarlo todo de una vez?
+
+@@ 6ec6998e59
+No. Muchas empresas empiezan por los mensajes privados y los comentarios, y añaden las publicaciones cuando el tono ya está definido.
+
+@@ c2a3a98594
+¿Tengo que dar mis contraseñas?
+
+@@ a215a458e5
+No. Añada a la persona a sus páginas de empresa con un rol limitado, que puede retirar en cualquier momento.
+
+@@ 104857d03a
+¿Quién responde cuando una crítica pública empieza a extenderse?
+
+@@ e84a1bf40b
+La respuesta la decide usted. La persona que gestiona sus cuentas detecta el problema, le avisa con el contexto y publica lo que usted ha aprobado.
+
+@@ 34b0c19c10
+¿Las publicaciones las escribe una IA?
+
+@@ 3bc014dfb3
+La IA puede ayudar a redactarlas. En MADADESK, una persona revisa cada publicación y cada respuesta antes de publicarla.
+
+@@ 0b23b204d5
+Publicado el 16 de diciembre de 2026 por el equipo de MADADESK · <a href="§FR§" lang="fr" hreflang="fr">Lire en français</a>
+
+@@ 3db4bc6ec4
+Llevar sus redes sociales no lleva mucho tiempo en un día concreto, pero lleva tiempo todos los días. Las publicaciones se espacian, los comentarios quedan sin respuesta y un mensaje privado espera una semana. Casi todo este trabajo se puede delegar, siempre que se prepare bien.
+
+@@ dd7dabc7f7
+Distinga cuatro tareas diferentes
+
+@@ becbb14e00
+«Gestionar las redes sociales» abarca en realidad cuatro tareas, que no necesitan lo mismo:
+
+@@ fc11eb15ad
+<strong>Publicar</strong>: redactar los textos, preparar los visuales, programarlos.
+
+@@ cea6016adb
+<strong>Responder a los comentarios</strong> bajo sus publicaciones.
+
+@@ 308d3ecd32
+<strong>Responder a los mensajes privados</strong>, que a menudo son verdaderas consultas de clientes.
+
+@@ b1b8a30da4
+<strong>Vigilar lo que se dice de usted</strong> en otros sitios: menciones, reseñas, hilos en Reddit o X.
+
+@@ 6dc46a77a6
+Puede delegar una sola, o las cuatro. Los mensajes privados y los comentarios suelen ser lo más urgente, porque detrás hay un cliente esperando.
+
+@@ a30391dff3
+Lo que debe dar a la persona que se encarga
+
+@@ 3bd26a0753
+Sin referencias, alguien de fuera publicará mensajes correctos pero sin personalidad. Prepare una página, no más:
+
+@@ c36900fd17
+el tono: tuteo o usted, serio o distendido, con emojis o sin ellos;
+
+@@ da216e8d9d
+algunas publicaciones anteriores que le gustan, y una o dos que usted no habría hecho;
+
+@@ 11b006eabb
+los temas que hay que evitar;
+
+@@ cd05635965
+las respuestas a las preguntas que se repiten: precios, plazos, zona de entrega;
+
+@@ ebe55afc5d
+la lista de lo que se le pasa a usted sin responder.
+
+@@ 64ecc24700
+Lo que conviene conservar
+
+@@ 5b6717adfb
+Algunas decisiones siguen siendo suyas:
+
+@@ 323174c8be
+la respuesta a una crítica pública que va ganando fuerza;
+
+@@ 0d49c3a30f
+todo lo relacionado con un reembolso, un gesto comercial o un litigio;
+
+@@ 118ad2d551
+las tomas de posición sobre la actualidad;
+
+@@ 332145e112
+las colaboraciones y las solicitudes de prensa.
+
+@@ e528288159
+La persona que gestiona sus cuentas detecta estos casos y se los pasa rápido, con el contexto. Usted decide, ella publica.
+
+@@ a8c6fb6d9f
+Los accesos, bien hechos
+
+@@ ed017ff622
+No dé su contraseña personal. Meta, LinkedIn y la mayoría de herramientas de programación permiten añadir a una persona a una página de empresa con un rol limitado. El día que termine la colaboración, retira ese rol con un clic.
+
+@@ 72cc306ccf
+IA, sí, pero revisada
+
+@@ f7e81afe33
+Las herramientas de IA ayudan a buscar ideas de publicaciones, a adaptar un texto a cada red y a clasificar los comentarios. También pueden inventarse un dato o no entender un mensaje irónico. En MADADESK, la IA prepara y una persona revisa cada publicación y cada respuesta antes de que salga.
+
+@@ c3d3729800
+Siga lo que importa
+
+@@ 9e75628613
+Basta con un informe mensual breve: lo que se ha publicado, las preguntas que se repiten en los mensajes, las críticas detectadas y cómo se han tratado. Las preguntas recurrentes suelen indicarle qué conviene aclarar en su web o en sus fichas de producto.
+
+@@ 837367e4e5
+La respuesta la decide usted. La persona que gestiona sus cuentas detecta el problema, le avisa con el contexto y publica lo que usted ha aprobado.
+
+@@ 168831abaa
+La IA puede ayudar a redactarlas. En MADADESK, una persona revisa cada publicación y cada respuesta antes de publicarla.
+
+@@ cd16a0f865
+Visibilidad en las IA (GEO): aparecer citado por ChatGPT, Gemini y Perplexity | MADADESK
+
+@@ 2276a7ca5f
+Lo que Google dice oficialmente sobre la visibilidad en sus respuestas de IA, los trucos «GEO» que no sirven y el trabajo concreto que ayuda a una pequeña empresa a aparecer citada por ChatGPT, Gemini o Perplexity.
+
+@@ c4fca1319e
+¿Hace falta un archivo llms.txt para aparecer citado?
+
+@@ 194aedd1e2
+No para Google: su guía indica que la Búsqueda de Google no lo usa. No hace daño, pero no sustituye a un contenido claro y útil.
+
+@@ 809826ba83
+¿El GEO sustituye al SEO clásico?
+
+@@ eb5df9e575
+No. Google considera que optimizar para sus respuestas de IA sigue siendo SEO. Lo básico no cambia: contenido útil, información exacta, una web técnicamente sólida.
+
+@@ 1ce02fc2cf
+¿Cómo sé si una IA cita mi empresa?
+
+@@ b190fc01ee
+Hágale las preguntas que le hacen sus clientes y anote los resultados cada mes. Para Google, Search Console incluye las apariciones en sus funciones de IA.
+
+@@ c102481b13
+¿Cuánto tiempo hasta ver resultados?
+
+@@ 423bebff9e
+No hay un plazo garantizado. Los buscadores primero tienen que rastrear e indexar sus páginas, y los asistentes no siempre citan las mismas fuentes de una respuesta a otra.
+
+@@ 9f97d5d4de
+Cada vez más clientes hacen sus preguntas a ChatGPT, Gemini o Perplexity en lugar de a un buscador clásico. Ha aparecido un término nuevo para hablar de la visibilidad en esas respuestas: el GEO, por Generative Engine Optimization. Detrás de la palabra hay muchas promesas. Esto es lo que se sostiene.
+
+@@ 3ba9cacb68
+Lo que Google dice oficialmente
+
+@@ 762ca22b1d
+Google ha publicado una guía sobre la visibilidad en sus funciones de IA generativa, como AI Overviews y el modo IA. El mensaje es claro: optimizar para esas respuestas sigue siendo SEO. Para que una página pueda citarse, tiene que estar indexada y poder mostrarse con normalidad en los resultados de búsqueda. No hay requisitos técnicos adicionales.
+
+@@ 83bfdc1207
+La misma guía enumera lo que Google no necesita: un archivo llms.txt, un marcado especial, trocear los textos en fragmentos pequeños o reescribir las páginas «para la IA». También recomienda juzgar los consejos GEO como cualquier consejo de SEO: con prudencia.
+
+@@ 370c085be3
+Lo que ayuda de verdad
+
+@@ 6c1d14fd91
+Según Google, lo que más pesa a largo plazo es un contenido que no se encuentra en otra parte: su experiencia, su punto de vista, detalles que solo conoce alguien del oficio. En la práctica, para una pequeña empresa:
+
+@@ e2bdb02ccc
+<strong>Responda a las preguntas reales de sus clientes</strong>, las que le llegan por teléfono o por email, con respuestas precisas.
+
+@@ 4f5e16675e
+<strong>Mantenga su información exacta y al día</strong>: precios, horarios, zona de servicio, condiciones. Una IA que repite una información caducada le perjudica.
+
+@@ 9f6b20fe4e
+<strong>Organice sus páginas con claridad</strong>, con títulos y párrafos que permitan encontrar una respuesta rápido.
+
+@@ c05f77a2da
+<strong>Cuide su Perfil de Empresa de Google</strong> si tiene clientela local.
+
+@@ 6cf6c4a400
+<strong>Asegure lo básico a nivel técnico</strong>: una web que se vea bien en el móvil, que los buscadores puedan rastrear, sin páginas duplicadas.
+
+@@ 6aaa8ea619
+Los demás asistentes de IA
+
+@@ de40c2daf5
+ChatGPT, Perplexity y los demás asistentes que buscan en la web también se basan en páginas públicas. Se aplican los mismos principios: información clara y exacta en su web, coherente con lo que se encuentra en otros sitios (directorios, reseñas, redes sociales). Un archivo llms.txt no hace daño, pero Google indica que no lo usa, y no sustituye al contenido.
+
+@@ 8be4d7087d
+Cuidado con los atajos
+
+@@ 3e6fc5edba
+Producir decenas de páginas casi idénticas para cubrir cada pregunta, o comprar «menciones» artificiales, puede costarle una penalización. Google incluye la producción masiva de páginas para manipular los resultados entre las prácticas prohibidas.
+
+@@ 7ed87be0e0
+Cómo medir
+
+@@ 9e8cdc0b16
+Search Console cuenta las apariciones en las funciones de IA de Google junto con el resto del tráfico de búsqueda. Para los demás asistentes, lo más sencillo es hacer con regularidad las preguntas de sus clientes a ChatGPT, Gemini y Perplexity, y anotar si su empresa aparece citada y si la información es correcta.
+
+@@ bc69056b87
+En MADADESK, ese es el trabajo que hacemos: identificar las preguntas de sus clientes, escribir o corregir las páginas que las responden, mantener su información al día en todas partes y comprobar cada mes lo que dicen los asistentes de IA.
+
+@@ dbb5586fd2
+No para Google: su guía indica que la Búsqueda de Google no lo usa. No hace daño, pero no sustituye a un contenido claro y útil.
+
+@@ 7154bc64d9
+No hay un plazo garantizado. Los buscadores primero tienen que rastrear e indexar sus páginas, y los asistentes no siempre citan las mismas fuentes de una respuesta a otra.
+
+@@ fddcb14842
+Cortar un vídeo largo en Reels, Shorts y TikToks: el método | MADADESK
+
+@@ 9a821ba0f8
+¿Cuántos clips se pueden sacar de un vídeo?
+
+@@ b6b0be3dae
+Depende de lo denso que sea el vídeo, no solo de su duración. Una conversación llena de consejos prácticos da más que una presentación general.
+
+@@ 1d73e3c642
+¿Hay que grabar en vertical desde el principio?
+
+@@ 879f1ff118
+No. Un vídeo horizontal se puede reencuadrar, siempre que la persona que habla quede bien dentro del encuadre.
+
+@@ d24c6050fd
+¿Qué duración debe tener un clip?
+
+@@ 359605e567
+Lo más corto posible sin perder la idea. YouTube acepta Shorts de hasta tres minutos, pero un clip que va al grano retiene mejor la atención.
+
+@@ 1a220c93d3
+¿Quién aprueba los clips antes de publicarlos?
+
+@@ bc8b63e998
+Usted. En MADADESK, le enviamos los clips y sus textos para que los apruebe antes de publicarlos.
+
+@@ 75c0ca91f5
+Ha grabado un webinar de una hora, un pódcast en vídeo o un vídeo de YouTube. Le ha costado trabajo y se ve una sola vez. Bien cortado, el mismo vídeo puede alimentar varias semanas de publicaciones cortas en Instagram, YouTube y TikTok.
+
+@@ f6b173bef5
+Elija los fragmentos adecuados
+
+@@ d8e29bb394
+Un buen clip se entiende solo: alguien que no le conoce ni ha visto el resto del vídeo debe poder seguirlo. Busque:
+
+@@ 0bd8562b6f
+una respuesta clara a una pregunta que se hacen sus clientes;
+
+@@ 00b99ac50c
+un consejo práctico que se pueda aplicar enseguida;
+
+@@ 660568784e
+una historia corta con principio y final;
+
+@@ 9940186ac4
+una opinión clara que usted asume.
+
+@@ 9a2e505d05
+Evite los fragmentos que remiten a lo dicho antes («como decía hace un momento»). La transcripción del vídeo ayuda mucho: estos fragmentos se localizan más rápido leyendo que mirando.
+
+@@ 22ce3b372b
+Los primeros segundos deciden
+
+@@ 69c824e009
+En estas redes, la gente se desliza. Quite la introducción y empiece directamente con la frase que hace quedarse: la pregunta, el dato real, la conclusión. El contexto puede venir después.
+
+@@ ee3ad85cda
+Reencuadre en vertical y subtitule
+
+@@ fb87a195b2
+Los Reels, los Shorts y los TikToks se ven en el móvil, en formato vertical. Un vídeo grabado en horizontal hay que reencuadrarlo para seguir a la persona que habla. Añada subtítulos incrustados: mucha gente mira sin sonido, y unos subtítulos legibles mantienen su atención.
+
+@@ b4755f9d88
+Adapte a cada red
+
+@@ b55184d168
+Las duraciones máximas cambian con frecuencia. Hoy, YouTube clasifica como Shorts los vídeos verticales o cuadrados de hasta tres minutos. En Instagram, los Reels de más de tres minutos no se recomiendan a quienes todavía no le siguen. En cualquier caso, un clip corto que va al grano funciona mejor que un fragmento largo cortado al azar.
+
+@@ 62e31814af
+El texto que acompaña al clip también cambia de una red a otra: más corto en TikTok, más explicativo en LinkedIn, con las palabras clave adecuadas en YouTube. El mismo clip puede ir a todas partes, con un texto adaptado cada vez.
+
+@@ 0f6cf23d31
+Organice la publicación
+
+@@ cd435c2bd7
+En lugar de publicarlo todo la misma semana, reparta los clips en varias semanas. Prográmelos con antelación con las herramientas de cada red o con una herramienta de planificación. Anote cuáles funcionaron mejor: le indican de qué hablar en su próximo vídeo largo.
+
+@@ 1c4d0d5184
+Lo que puede delegar
+
+@@ 5e04a2e11d
+La parte que más tiempo lleva (leer la transcripción, elegir los fragmentos, reencuadrar, subtitular, escribir los textos) se delega bien. En MADADESK, la IA ayuda a localizar los fragmentos y a generar los subtítulos, y una persona elige los clips, corrige los subtítulos y se los envía para que los apruebe antes de publicarlos. Usted tiene la última palabra.
+
+@@ ae13c650ae
+Usted. En MADADESK, le enviamos los clips y sus textos para que los apruebe antes de publicarlos.
+
+@@ 76238adf37
+WhatsApp Business para pymes: responder a los clientes sin perder el día | MADADESK
+
+@@ 9b3dc7bfdd
+¿WhatsApp Business es gratuito?
+
+@@ 1131800644
+La aplicación es gratuita de descargar y usar, con algunas opciones de pago. En la plataforma API, Meta cobra una parte de los mensajes.
+
+@@ d94acab6a6
+¿Puedo conservar mi WhatsApp personal?
+
+@@ 904fbe24ea
+Sí, siempre que use dos números distintos. Las dos aplicaciones pueden funcionar en el mismo teléfono.
+
+@@ fa8ead0661
+¿Pueden responder varias personas desde la misma cuenta?
+
+@@ 77f0db6064
+Sí, vinculando otros dispositivos a la cuenta, por ejemplo un ordenador con WhatsApp Web. Los equipos más grandes suelen pasar a la plataforma API y a una herramienta de atención al cliente.
+
+@@ 26b7e177a0
+¿Sabrán mis clientes que no soy yo quien responde?
+
+@@ 970f802758
+No necesariamente. Las respuestas salen de su cuenta, en su nombre y con el tono que usted ha definido.
+
+@@ 26c7ea06f7
+Sus clientes le escriben por WhatsApp porque es más sencillo que un email. El problema es que los mensajes llegan a su teléfono todo el día, mezclados con los de la familia. Unos pocos ajustes y una regla clara sobre quién responde qué suelen bastar para recuperar el control.
+
+@@ 660aae2ce7
+Separe lo profesional de lo personal
+
+@@ 376a3c388b
+La aplicación WhatsApp Business es gratuita y funciona junto a WhatsApp normal, siempre que use otro número. Los clientes escriben al número de la empresa y su familia sigue escribiendo al suyo. Si los dos todavía se mezclan, empiece por aquí.
+
+@@ 0f6d92df8c
+Complete también el perfil de empresa: horario, dirección, web, descripción. Algunas preguntas («¿abren los sábados?») quedan respondidas antes de que nadie las haga.
+
+@@ 8e3c9dc7a4
+Use las herramientas que ya vienen incluidas
+
+@@ d561c2a267
+La aplicación tiene varias funciones que muchas empresas nunca activan:
+
+@@ 9ba8cf36b8
+<strong>El mensaje de bienvenida</strong> sale automáticamente cuando un cliente nuevo le escribe. Indique cuándo responde y qué puede tener preparado (número de pedido, fechas deseadas).
+
+@@ 4f0940466d
+<strong>El mensaje de ausencia</strong> responde fuera de su horario e indica cuándo volverá.
+
+@@ 5214c02a01
+<strong>Las respuestas rápidas</strong> guardan sus mensajes más frecuentes. En el ordenador, basta con escribir «/» para encontrarlas.
+
+@@ 02062ec50a
+<strong>Las etiquetas</strong> clasifican las conversaciones: cliente nuevo, pedido en curso, pendiente de seguimiento, resuelto.
+
+@@ 742890f541
+Escriba las respuestas rápidas como buenas plantillas: una base fija, más una frase que adapta a cada cliente para no sonar como un robot.
+
+@@ 5d4cdaea40
+No lo tenga todo en un solo teléfono
+
+@@ da35fa7c59
+Una cuenta de WhatsApp Business se puede vincular a varios dispositivos, entre ellos un ordenador con WhatsApp Web. Una persona puede responder desde su puesto mientras usted conserva el teléfono. Si su volumen supera lo que una o dos personas pueden seguir, o si quiere conectar WhatsApp a su CRM, existe la plataforma WhatsApp Business (la API), que usan las herramientas de atención al cliente.
+
+@@ 8f9ad70449
+Lo que hay que saber sobre la plataforma API
+
+@@ 859c368d01
+Con la API, cuando un cliente le escribe se abre una ventana de 24 horas en la que puede responderle libremente. Fuera de esa ventana, solo puede volver a contactarle con plantillas de mensajes aprobadas por Meta. Meta cobra una parte de los mensajes, y sus tarifas han cambiado varias veces en los últimos años: consulte la página de precios de Meta o de su proveedor antes de empezar.
+
+@@ e2375aba6c
+Decida quién responde a qué
+
+@@ 4dc3dbe65b
+Las herramientas no sirven de nada si nadie sabe a quién le toca responder. Escriba tres reglas sencillas:
+
+@@ 0ee42b5e78
+en qué plazo se responde, entre semana y el fin de semana;
+
+@@ bdff4f3013
+lo que la persona que responde puede resolver sola (información práctica, seguimiento de pedidos);
+
+@@ 06903b8c5d
+lo que le pasa a usted (un reembolso, una reclamación, un cliente enfadado).
+
+@@ f10de130e6
+En MADADESK, respondemos en WhatsApp en su nombre, siguiendo esas reglas: la IA ayuda a clasificar y redactar, y una persona revisa cada mensaje antes de enviarlo.
+
+@@ 8d21b3fab5
+Esta semana, pase a WhatsApp Business si aún no lo ha hecho, complete el perfil, active los mensajes de bienvenida y de ausencia, y guarde sus cinco respuestas más frecuentes. Verá enseguida qué le queda por delegar.
+
+@@ fda6ec058d
+¿Sabrán mis clientes que no soy yo quien responde?
+
+@@ e6a4966582
+No necesariamente. Las respuestas salen de su cuenta, en su nombre y con el tono que usted ha definido.
