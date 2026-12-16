@@ -15,6 +15,8 @@ for a, b in FR_FIX: s = s.replace(a, b)
 s = re.sub(r'    <div class="pay">\n.*?\n    </div>\n', '', s, count=1, flags=re.S)
 s = re.sub(r'    \{"@type": "Question", "name": "Quels modes de paiement[^\n]*\n', '', s, count=1)
 s = re.sub(r'      <div class="faq-item"><h3><button[^\n]*Quels modes de paiement[^\n]*\n[^\n]*\n', '', s, count=1)
+# Page d'accueil : plus de mur de logos clients (« Ils nous ont fait confiance ») (16/12/2026)
+s = re.sub(r'<!-- =+ S3 \S+ Mur de logos =+ -->\n<div class="logos".*?(?=<!-- =+ S4)', '', s, count=1, flags=re.S)
 if s != _s0: open(os.path.join(BASE, "index.html"), "w", encoding="utf-8").write(s)
 
 # ---------- Structure, <head>, liens ----------
@@ -43,7 +45,6 @@ STRUCT = [
     ('aria-label="MADADESK, retour en haut"', 'aria-label="MADADESK, back to top"'),
     ('aria-label="Navigation de la page"', 'aria-label="Page navigation"'),
     ('aria-label="En bref"', 'aria-label="At a glance"'),
-    ('aria-label="Clients"', 'aria-label="Clients"'),
     ('aria-label="Informations légales"', 'aria-label="Legal information"'),
     ('<span class="visually-hidden">Critère</span>', '<span class="visually-hidden">Criterion</span>'),
 ]
@@ -90,8 +91,6 @@ TEXT = [
     ("Tenir le CRM à jour", "Keeping the CRM up to date"),
     ("Caler les rendez-vous", "Booking appointments"),
     ("Chacune de ces tâches peut tourner sans vous.", "Every one of these can run without you."),
-    # S3
-    ("Ils nous ont fait confiance", "Brands that have worked with us"),
     # S4
     ("Du sérieux, pas des promesses", "Real work, not promises"),
     ("Chaque workflow est configuré pour coller à vos standards. Pas de copier-coller générique : on comprend vos exigences avant de toucher quoi que ce soit.",
