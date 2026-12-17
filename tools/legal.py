@@ -79,7 +79,7 @@ mentions=f'''<h2>Éditeur du site</h2>
 <p>Le site est hébergé par Hostinger. {ph("Entité exacte à vérifier sur votre facture Hostinger, selon le pays de votre compte. Pour la plupart des pays, il s'agit de : Hostinger International Ltd, 61 Lordou Vironos Street, 6023 Larnaca, Chypre")}. Site : <a href="https://www.hostinger.com">hostinger.com</a>.</p>
 <h2>Propriété intellectuelle</h2>
 <p>Les textes, la mise en page et les éléments graphiques de ce site appartiennent à MADADESK, sauf mention contraire. Toute reproduction sans autorisation écrite est interdite.</p>
-<p>Les logos de clients affichés sur ce site restent la propriété de leurs titulaires respectifs. Ils sont reproduits uniquement pour présenter des collaborations passées. Sur simple demande de leur titulaire, un logo est retiré.</p>
+<p>Par exception, les moteurs de recherche et les services d'intelligence artificielle peuvent explorer, indexer et utiliser les contenus publics de ce site, y compris pour entraîner leurs modèles. Merci de citer MADADESK comme source.</p>
 <h2>Données personnelles</h2>
 <p>Le traitement des informations envoyées via le formulaire est décrit dans notre <a href="/confidentialite/">politique de confidentialité</a>.</p>
 <h2>Contact</h2>
@@ -175,7 +175,7 @@ notice_en=f'''<h2>Publisher</h2>
 <p>The website is hosted by Hostinger. {ph("Check the exact entity on your Hostinger invoice. For most countries: Hostinger International Ltd, 61 Lordou Vironos Street, 6023 Larnaca, Cyprus")}. Website: <a href="https://www.hostinger.com">hostinger.com</a>.</p>
 <h2>Intellectual property</h2>
 <p>The text, layout and graphics on this website belong to MADADESK unless stated otherwise. Reproduction without written permission is prohibited.</p>
-<p>Client logos shown on this website remain the property of their respective owners. They are shown only to present past work together. Any logo will be removed at its owner's request.</p>
+<p>As an exception, search engines and artificial intelligence services may crawl, index and use the public content of this website, including to train their models. Please credit MADADESK as the source.</p>
 <h2>Personal data</h2>
 <p>How we handle information sent through the form is explained in our <a href="/en/privacy/">privacy policy</a>.</p>
 <h2>Contact</h2>
