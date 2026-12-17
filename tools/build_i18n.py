@@ -172,6 +172,7 @@ def build():
         for a, b in cfg['js']:
             s = s.replace(a, b)
         s = s.replace('subject=Free%20audit%20request', 'subject=' + SUBJECT[lang])
+        s = re.sub(r'"inLanguage": *"en"', f'"inLanguage": "{lang}"', s)
         s = CONSENT_RE.sub(lambda _: consent_js(), s)
         # hreflang
         alts = {}
