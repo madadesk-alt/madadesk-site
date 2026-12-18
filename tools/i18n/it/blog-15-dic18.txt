@@ -1,0 +1,161 @@
+@@ 689ad9123b
+Il vostro profilo Google: la checklist per farsi trovare e scegliere
+
+@@ 211f57aef9
+18 dicembre 2026
+
+@@ 14290ba7c3
+Nome, categoria, orari delle feste, foto, recensioni, post: tutto ciò che conviene controllare sul vostro profilo Google, cosa dice ufficialmente Google sul posizionamento locale e cosa è cambiato di recente.
+
+@@ df362ea607
+Profilo dell'attività su Google: la checklist completa per le PMI | MADADESK
+
+@@ 38af522edf
+Si può pagare Google per salire su Maps?
+
+@@ c05edc2363
+No. Google afferma che non si può richiedere né pagare un posizionamento locale migliore. Gli annunci a pagamento esistono, ma sono segnalati come tali e non cambiano la classifica organica.
+
+@@ 996a8d2d19
+Bisogna rispondere alle recensioni positive?
+
+@@ b650ac3923
+Sì. Basta una risposta breve e personale. Mostra ai futuri clienti che leggete le recensioni, non solo quelle negative.
+
+@@ 69611cf8ff
+Si può offrire uno sconto in cambio di una recensione?
+
+@@ 240b4e8a38
+No. Le regole di Google vietano di offrire denaro, uno sconto o un regalo in cambio di una recensione, e di chiedere recensioni solo ai clienti soddisfatti.
+
+@@ e30cb772a6
+Perché Google mostra «gli orari potrebbero variare» sul mio profilo?
+
+@@ cd60dc03f0
+Questo messaggio compare spesso intorno ai giorni festivi quando non avete confermato gli orari speciali. Inseriteli, anche se sono uguali a quelli abituali.
+
+@@ fe27c44978
+Pubblicato il 18 dicembre 2026 dal team MADADESK · <a href="§FR§" lang="fr" hreflang="fr">Lire en français</a>
+
+@@ 311e8eebf0
+Per molti clienti il vostro profilo Google è la prima cosa che vedono di voi, prima del sito. È lì che controllano orari, indirizzo, foto e recensioni, e poi vi chiamano o passano a un concorrente. Ecco cosa controllare, punto per punto.
+
+@@ 004f85c439
+Cosa dice Google sul posizionamento locale
+
+@@ b8f306cacc
+Google spiega che tre fattori decidono l'ordine dei risultati locali: la pertinenza (il profilo corrisponde alla ricerca?), la distanza (siete vicini a chi cerca?) e la prominenza (siete conosciuti, con recensioni e link al vostro sito?). Afferma anche che non si può richiedere né pagare un posizionamento migliore. Diffidate di chi ve lo promette.
+
+@@ f4b509186f
+Sulla distanza non potete fare nulla. Il resto dipende soprattutto da un profilo completo, esatto e attivo.
+
+@@ 1271369575
+1. Le basi: nome, categoria, indirizzo
+
+@@ 0e9ddb94ff
+<strong>Il nome</strong> deve essere quello della vostra attività, come compare sull'insegna e sui documenti. Non aggiungete parole chiave («Idraulico economico centro»): è contro le regole di Google.
+
+@@ 152da3d8fa
+<strong>La categoria principale</strong> è una delle impostazioni più importanti. Scegliete la più precisa disponibile. Google consiglia di usare il minor numero di categorie necessario per descrivere l'attività principale.
+
+@@ 1ef27ba0de
+<strong>L'indirizzo o l'area servita</strong> deve essere esatto. Se andate dai clienti senza riceverli, indicate un'area servita.
+
+@@ 0645072e6c
+<strong>Il telefono e il sito</strong> devono funzionare. Ogni tanto chiamate il vostro numero dal profilo.
+
+@@ 5eb839325b
+Se il profilo non è ancora verificato, fatelo: Google consiglia di verificare l'attività per dimostrare che siete autorizzati a rappresentarla.
+
+@@ 57fc4ab361
+2. Gli orari, soprattutto durante le feste
+
+@@ 75f16b178f
+Orari sbagliati costano clienti e recensioni negative. Tre impostazioni da conoscere:
+
+@@ 487f8f6dcc
+<strong>Una pausa durante la giornata</strong> (chiusura a pranzo, per esempio): create due fasce orarie per lo stesso giorno.
+
+@@ 5ca88d043f
+<strong>Gli orari speciali</strong> servono per i festivi, le feste e le chiusure brevi, senza toccare gli orari abituali. Google consiglia di confermare gli orari dei giorni festivi anche quando non cambiano: così i clienti sanno che l'informazione è aggiornata.
+
+@@ 0a8838fcd1
+<strong>Gli orari aggiuntivi</strong> servono per un servizio con orari propri: consegna, ritiro, assistenza telefonica.
+
+@@ ff385e8d50
+Con Natale e Capodanno in arrivo, è il momento di controllare i vostri.
+
+@@ a1f6bfdc3e
+3. Descrizione, attributi, servizi
+
+@@ d842a480c4
+Descrivete in poche frasi cosa fate, per chi e dove, come lo direste a un cliente al telefono. Poi compilate gli attributi proposti per la vostra categoria (accesso in sedia a rotelle, parcheggio, Wi-Fi, pagamento con carta…) e l'elenco dei servizi o prodotti, con i prezzi quando possibile. Ogni informazione che date evita una domanda.
+
+@@ 976c59501f
+4. Le foto
+
+@@ 9c225ecc7f
+Google consiglia di aggiungere foto e video per mostrare cosa offrite. Partite dall'essenziale: la facciata (perché vi riconoscano per strada), l'interno, il team al lavoro e i vostri prodotti o lavori realizzati. Foto reali e recenti valgono più delle immagini di repertorio.
+
+@@ 8bc68c1772
+5. Le recensioni: chiederle e rispondere
+
+@@ ac5ad3ef06
+Le recensioni contano per la prominenza, e spesso sono ciò che convince un cliente. Bastano due abitudini:
+
+@@ f3616e4c03
+<strong>Chiedete una recensione a ogni cliente</strong>, con il link fornito dal profilo, via email, SMS o sullo scontrino. Chiedetela a tutti, non solo ai clienti contenti.
+
+@@ 5053ee990e
+<strong>Rispondete a tutte le recensioni</strong>, positive e negative. Google indica che le vostre risposte mostrano che tenete conto dei feedback. Le leggono anche i futuri clienti: scrivete per loro quanto per l'autore della recensione.
+
+@@ 585b385efd
+Cosa vietano le regole di Google: offrire denaro, uno sconto o un regalo in cambio di una recensione, chiederle solo ai clienti soddisfatti, scoraggiare le recensioni negative o farle scrivere a dipendenti o persone vicine. Quelle recensioni possono essere rimosse e il profilo sanzionato.
+
+@@ 733ad085e1
+6. I post
+
+@@ 100ee8fd84
+Il profilo può mostrare dei post: un aggiornamento, un'offerta o un evento. Un post al mese basta a mostrare che l'attività è viva: un nuovo prodotto, gli orari delle feste, un evento, un lavoro recente. Alcuni settori hanno dei limiti; gli hotel, per esempio, non possono pubblicare offerte promozionali.
+
+@@ 911c31620e
+7. Cosa è cambiato di recente
+
+@@ ea8d4439b3
+Due funzioni sono sparite o stanno sparendo. La messaggistica dei profili (il pulsante «Chat») è stata chiusa a luglio 2024. Le «Domande e risposte» vengono sostituite, su Google Maps, da un pulsante che permette di fare una domanda all'IA di Google. La diffusione varia da paese a paese.
+
+@@ c9dc784fd8
+In pratica, le risposte dell'IA si basano su ciò che trova, in particolare il vostro profilo, le recensioni e il sito. Un profilo completo e una pagina di domande frequenti sul sito diventano quindi ancora più utili. È lo stesso lavoro che serve per essere citati da ChatGPT e dagli altri assistenti.
+
+@@ 4401083d11
+La routine: un quarto d'ora al mese
+
+@@ cd61283ec3
+Controllare nome, indirizzo, telefono, sito e orari.
+
+@@ d7a60518fa
+Inserire gli orari speciali del mese successivo.
+
+@@ c9a967dfb2
+Rispondere alle recensioni in attesa.
+
+@@ 636a3db78c
+Aggiungere qualche foto recente.
+
+@@ 33680c0625
+Pubblicare un aggiornamento.
+
+@@ 48dad27c11
+In MADADESK possiamo occuparci di questa routine: risposte alle recensioni scritte con l'aiuto dell'IA e riviste da una persona prima della pubblicazione, richieste di recensioni ai vostri clienti, orari e post sempre aggiornati. Le risposte delicate vi vengono sottoposte prima dell'invio.
+
+@@ b302ca9572
+No. Google afferma che non si può richiedere né pagare un posizionamento locale migliore. Gli annunci a pagamento esistono, ma sono segnalati come tali e non cambiano la classifica organica.
+
+@@ 5178f0bc6b
+No. Le regole di Google vietano di offrire denaro, uno sconto o un regalo in cambio di una recensione, e di chiedere recensioni solo ai clienti soddisfatti.
+
+@@ dc6616c743
+Perché Google mostra «gli orari potrebbero variare» sul mio profilo?
+
+@@ bff449f575
+Questo messaggio compare spesso intorno ai giorni festivi quando non avete confermato gli orari speciali. Inseriteli, anche se sono uguali a quelli abituali.
