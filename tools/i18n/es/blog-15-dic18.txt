@@ -1,0 +1,161 @@
+@@ 689ad9123b
+Su perfil de Google: la lista de comprobación para que le encuentren y le elijan
+
+@@ 211f57aef9
+18 de diciembre de 2026
+
+@@ 14290ba7c3
+Nombre, categoría, horarios de fiestas, fotos, reseñas, publicaciones: todo lo que conviene revisar en su perfil de Google, lo que Google dice oficialmente sobre el posicionamiento local y lo que ha cambiado recientemente.
+
+@@ df362ea607
+Perfil de Empresa en Google: la lista de comprobación completa para pymes | MADADESK
+
+@@ 38af522edf
+¿Se puede pagar a Google para salir más arriba en Maps?
+
+@@ c05edc2363
+No. Google indica que no se puede solicitar ni pagar una mejor posición local. Existen anuncios de pago, pero se señalan como tales y no cambian la clasificación orgánica.
+
+@@ 996a8d2d19
+¿Hay que responder a las reseñas positivas?
+
+@@ b650ac3923
+Sí. Basta una respuesta breve y personal. Muestra a los futuros clientes que usted lee las reseñas, no solo las malas.
+
+@@ 69611cf8ff
+¿Se puede ofrecer un descuento a cambio de una reseña?
+
+@@ 240b4e8a38
+No. Las normas de Google prohíben ofrecer dinero, un descuento o un regalo a cambio de una reseña, y pedir reseñas solo a los clientes satisfechos.
+
+@@ e30cb772a6
+¿Por qué Google muestra «el horario puede variar» en mi perfil?
+
+@@ cd60dc03f0
+Este mensaje suele aparecer en torno a los días festivos cuando no ha confirmado su horario especial. Indíquelo, aunque sea igual a su horario habitual.
+
+@@ fe27c44978
+Publicado el 18 de diciembre de 2026 por el equipo de MADADESK · <a href="§FR§" lang="fr" hreflang="fr">Lire en français</a>
+
+@@ 311e8eebf0
+Para muchos clientes, su perfil de Google es lo primero que ven de usted, antes que su web. Ahí consultan su horario, su dirección, sus fotos y sus reseñas, y luego le llaman o pasan a la competencia. Esto es lo que conviene revisar, punto por punto.
+
+@@ 004f85c439
+Lo que dice Google sobre el posicionamiento local
+
+@@ b8f306cacc
+Google explica que tres factores deciden el orden de los resultados locales: la relevancia (¿su perfil corresponde a la búsqueda?), la distancia (¿está cerca de la persona que busca?) y la prominencia (¿es conocido, con reseñas y enlaces a su web?). También indica que no se puede solicitar ni pagar una mejor posición. Desconfíe de quien se la prometa.
+
+@@ f4b509186f
+No puede hacer nada con la distancia. El resto depende sobre todo de un perfil completo, exacto y activo.
+
+@@ 1271369575
+1. Lo básico: nombre, categoría, dirección
+
+@@ 0e9ddb94ff
+<strong>El nombre</strong> debe ser el de su negocio, tal como aparece en su rótulo y sus documentos. No añada palabras clave («Fontanero barato centro»): va en contra de las normas de Google.
+
+@@ 152da3d8fa
+<strong>La categoría principal</strong> es uno de los ajustes más importantes. Elija la más precisa posible. Google recomienda usar el menor número de categorías necesario para describir su actividad principal.
+
+@@ 1ef27ba0de
+<strong>La dirección o la zona de servicio</strong> debe ser exacta. Si se desplaza a casa de sus clientes sin recibirlos, indique una zona de servicio.
+
+@@ 0645072e6c
+<strong>El teléfono y la web</strong> deben funcionar. Llame de vez en cuando a su propio número desde el perfil.
+
+@@ 5eb839325b
+Si su perfil aún no está verificado, hágalo: Google aconseja verificar el negocio para demostrar que usted está autorizado a representarlo.
+
+@@ 57fc4ab361
+2. El horario, sobre todo en fiestas
+
+@@ 75f16b178f
+Un horario erróneo cuesta clientes y reseñas negativas. Tres ajustes que conviene conocer:
+
+@@ 487f8f6dcc
+<strong>Una pausa durante el día</strong> (cierre a mediodía, por ejemplo): cree dos franjas horarias para el mismo día.
+
+@@ 5ca88d043f
+<strong>El horario especial</strong> sirve para los festivos, las fiestas y los cierres cortos, sin tocar su horario habitual. Google aconseja confirmar el horario de los festivos aunque no cambie: así los clientes saben que la información está al día.
+
+@@ 0a8838fcd1
+<strong>Los horarios adicionales</strong> sirven para un servicio con su propio horario: entrega a domicilio, recogida, atención telefónica.
+
+@@ ff385e8d50
+Con la Navidad y el Año Nuevo a la vuelta de la esquina, es el momento de revisar el suyo.
+
+@@ a1f6bfdc3e
+3. Descripción, atributos, servicios
+
+@@ d842a480c4
+Describa en pocas frases lo que hace, para quién y dónde, como se lo diría a un cliente por teléfono. Después complete los atributos que se proponen para su categoría (acceso para sillas de ruedas, aparcamiento, wifi, pago con tarjeta…) y la lista de sus servicios o productos, con precios cuando sea posible. Cada dato que aporta le ahorra una pregunta.
+
+@@ 976c59501f
+4. Las fotos
+
+@@ 9c225ecc7f
+Google aconseja añadir fotos y vídeos para mostrar lo que ofrece. Empiece por lo esencial: la fachada (para que le reconozcan en la calle), el interior, el equipo trabajando y sus productos o trabajos realizados. Las fotos reales y recientes valen más que las imágenes de banco.
+
+@@ 8bc68c1772
+5. Las reseñas: pedirlas y responderlas
+
+@@ ac5ad3ef06
+Las reseñas cuentan para la prominencia, y a menudo son lo que decide a un cliente. Bastan dos costumbres:
+
+@@ f3616e4c03
+<strong>Pida una reseña a cada cliente</strong>, con el enlace que le da su perfil, por email, por SMS o en su ticket. Pídala a todos, no solo a los clientes contentos.
+
+@@ 5053ee990e
+<strong>Responda a todas las reseñas</strong>, positivas y negativas. Google indica que sus respuestas muestran que tiene en cuenta las opiniones. Los futuros clientes también las leen: escriba para ellos tanto como para el autor de la reseña.
+
+@@ 585b385efd
+Lo que prohíben las normas de Google: ofrecer dinero, un descuento o un regalo a cambio de una reseña, pedirlas solo a los clientes satisfechos, desalentar las reseñas negativas o hacer que sus empleados o allegados escriban reseñas. Esas reseñas pueden eliminarse y el perfil puede ser sancionado.
+
+@@ 733ad085e1
+6. Las publicaciones
+
+@@ 100ee8fd84
+Su perfil puede mostrar publicaciones: una novedad, una oferta o un evento. Una publicación al mes basta para mostrar que el negocio está activo: un producto nuevo, el horario de fiestas, un evento, un trabajo reciente. Algunos sectores tienen límites; los hoteles, por ejemplo, no pueden publicar ofertas promocionales.
+
+@@ 911c31620e
+7. Lo que ha cambiado recientemente
+
+@@ ea8d4439b3
+Dos funciones han desaparecido o están desapareciendo. La mensajería de los perfiles (el botón «Chat») se cerró en julio de 2024. Las «Preguntas y respuestas» se están sustituyendo, en Google Maps, por un botón que permite hacer una pregunta a la IA de Google. El despliegue varía según el país.
+
+@@ c9dc784fd8
+En la práctica, las respuestas de la IA se basan en lo que encuentra, en particular su perfil, sus reseñas y su web. Un perfil completo y una página de preguntas frecuentes en su web son ahora aún más útiles. Es el mismo trabajo que para aparecer citado por ChatGPT y los demás asistentes.
+
+@@ 4401083d11
+La rutina: un cuarto de hora al mes
+
+@@ cd61283ec3
+Comprobar nombre, dirección, teléfono, web y horario.
+
+@@ d7a60518fa
+Introducir el horario especial del mes siguiente.
+
+@@ c9a967dfb2
+Responder a las reseñas pendientes.
+
+@@ 636a3db78c
+Añadir algunas fotos recientes.
+
+@@ 33680c0625
+Publicar una novedad.
+
+@@ 48dad27c11
+En MADADESK podemos encargarnos de esta rutina: respuestas a las reseñas redactadas con ayuda de la IA y revisadas por una persona antes de publicarse, peticiones de reseñas a sus clientes, y horario y publicaciones al día. Las respuestas delicadas se le envían antes de publicarse.
+
+@@ b302ca9572
+No. Google indica que no se puede solicitar ni pagar una mejor posición local. Existen anuncios de pago, pero se señalan como tales y no cambian la clasificación orgánica.
+
+@@ 5178f0bc6b
+No. Las normas de Google prohíben ofrecer dinero, un descuento o un regalo a cambio de una reseña, y pedir reseñas solo a los clientes satisfechos.
+
+@@ dc6616c743
+¿Por qué Google muestra «el horario puede variar» en mi perfil?
+
+@@ bff449f575
+Este mensaje suele aparecer en torno a los días festivos cuando no ha confirmado su horario especial. Indíquelo, aunque sea igual a su horario habitual.
