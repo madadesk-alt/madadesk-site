@@ -1,5 +1,7 @@
 import os
 import pathlib; BASE=str(pathlib.Path(__file__).resolve().parent.parent)
+# Finitions graphiques communes (tools/design.py) : lancé ici car legal.py est la première étape du build
+import runpy; runpy.run_path(str(pathlib.Path(__file__).resolve().parent / 'design.py'))
 def ph(t): return f'<span class="ph">[{t}]</span>'
 TPL='''<!DOCTYPE html>
 <html lang="fr">
