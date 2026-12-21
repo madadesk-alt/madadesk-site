@@ -1,6 +1,7 @@
 """Génère /blog/ et /blog/<slug>/ à partir de tools/blog.py, puis met à jour sitemap.xml."""
 import re, json, html, pathlib, sys
 root = pathlib.Path(__file__).resolve().parent.parent
+import runpy; runpy.run_path(str(root / 'tools' / 'en_extra.py'))  # traductions anglaises récentes (accueil)
 sys.path.insert(0, str(root / 'tools'))
 from blog import POSTS
 import icons; icons.write(root)  # favicon et icônes
