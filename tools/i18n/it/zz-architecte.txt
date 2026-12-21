@@ -1,0 +1,5 @@
+@@ 336ea17031
+Architetto IA
+
+@@ 712285cafa
+Progettiamo l'intero sistema di IA: quali strumenti e quali agenti usare, come si collegano ai vostri software e ai vostri dati, chi approva cosa. Ricevete un piano chiaro e, se lo desiderate, lo mettiamo in pratica.
