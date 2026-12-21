@@ -1,0 +1,98 @@
+@@ b9a55fbf5f
+Arquitecto de IA: diseñe su sistema de IA antes de comprar herramientas
+
+@@ 831a6b7ca7
+21 de diciembre de 2026
+
+@@ 21b06e6011
+Qué hace un arquitecto de IA, por qué la solución más sencilla suele ser la buena, la diferencia entre un flujo de trabajo y un agente, y cómo mantener el control de un sistema de IA en una pequeña empresa.
+
+@@ ae2b3168ca
+Arquitecto de IA para pymes: diseñar su sistema de IA antes de comprar herramientas | MADADESK
+
+@@ f0fdc9e85a
+¿Una pequeña empresa necesita un arquitecto de IA?
+
+@@ 35345c126f
+No siempre. Para una sola tarea sencilla, basta con una herramienta bien configurada. En cuanto varias herramientas tienen que trabajar juntas o tocar los datos de sus clientes, un plan evita duplicidades y suscripciones innecesarias.
+
+@@ d4cbf753ca
+¿Qué diferencia hay entre un flujo de trabajo y un agente de IA?
+
+@@ cd505bc43a
+En un flujo de trabajo, los pasos se fijan de antemano y la IA interviene en puntos concretos. En un agente, el modelo elige por sí mismo sus pasos y sus herramientas. El agente es más flexible, pero más lento, más caro y más difícil de controlar.
+
+@@ 70220ff6fc
+¿Puede un agente de IA trabajar sin supervisión?
+
+@@ 087ffa6073
+Técnicamente sí, pero las recomendaciones serias prevén puntos de control humanos y pruebas a fondo antes de darle autonomía. En MADADESK, nada sale hacia un cliente sin revisión.
+
+@@ 5e63115cf3
+Publicado el 21 de diciembre de 2026 por el equipo de MADADESK · <a href="§FR§" lang="fr" hreflang="fr">Lire en français</a>
+
+@@ 2f2d5d43c8
+Muchas empresas empiezan con la IA comprando una suscripción: un asistente por aquí, una herramienta de automatización por allá, un chatbot en la web. Al cabo de unos meses, cuesta saber qué está funcionando, con qué datos y quién revisa el resultado. Un arquitecto de IA hace lo contrario: parte de lo que usted quiere conseguir y después elige las herramientas.
+
+@@ 63f0fe71b2
+Qué hace un arquitecto de IA
+
+@@ ac844a74e0
+Antes de instalar nada, decide cómo va a funcionar su sistema de IA: qué tareas confiar a la IA, con qué herramientas, cómo se conectan esas herramientas a su correo, su CRM o su tienda online, y en qué momento valida una persona. Usted recibe un plan por escrito que puede leer y comentar antes de gastar nada en suscripciones.
+
+@@ e00306f381
+Lo más sencillo primero
+
+@@ 7c374c0f9d
+Anthropic, la empresa que desarrolla Claude, ha publicado una guía sobre cómo construir sistemas basados en agentes. Su consejo de partida: buscar la solución más sencilla posible y añadir complejidad solo cuando mejore claramente el resultado. La guía señala también que, para muchos usos, basta con una sola llamada a un modelo, bien preparada y con la información adecuada.
+
+@@ a9bfb6ab29
+Así que una necesidad presentada como un «agente de IA» a menudo puede resolverse con una secuencia fija: llega un email, la IA lo clasifica y prepara una respuesta, una persona la revisa y la envía. Es menos llamativo de contar, pero es más previsible y más barato.
+
+@@ 387cf4fd44
+Flujo de trabajo o agente: la diferencia que importa
+
+@@ ac4a4bca0b
+La misma guía distingue dos familias. En un flujo de trabajo, los pasos están escritos de antemano y la IA interviene en puntos concretos. En un agente, el modelo decide por sí mismo qué pasos seguir y qué herramientas usar.
+
+@@ f10de0befd
+Un agente es más flexible, pero tarda más, cuesta más y sus errores pueden encadenarse. La guía recomienda probarlo a fondo en un entorno aislado, con salvaguardas, antes de confiarle trabajo real.
+
+@@ 10c76d958b
+Para una pequeña empresa, la pregunta útil es sencilla: ¿la tarea sigue siempre el mismo camino? Si es así, basta con un flujo de trabajo. Si cada caso exige buscar, comparar y decidir, un agente puede merecer la pena, siempre que esté bien supervisado.
+
+@@ e5caf0bae9
+Preguntas que conviene responder antes de elegir una herramienta
+
+@@ d211f51900
+¿Qué tareas le quitan tiempo cada semana, y cuáles siguen reglas estables?
+
+@@ d016c3cb6b
+¿Dónde están los datos que necesitan: correo, CRM, hoja de cálculo, tienda online?
+
+@@ 3965254aa3
+¿Qué no debe salir nunca sin la validación de una persona?
+
+@@ c6f7c6b2ab
+Cuando la IA se equivoca, ¿quién se da cuenta y quién lo corrige?
+
+@@ 7e4132401c
+¿Qué presupuesto mensual está dispuesto a dedicar, suscripciones incluidas?
+
+@@ a65022b19f
+Mantener el control
+
+@@ 6e6033ca57
+La guía de Anthropic prevé puntos de control en los que el agente espera la respuesta de una persona, y límites como un número máximo de pasos. En MADADESK aplicamos el mismo principio: la IA prepara y una persona revisa antes de que nada salga hacia un cliente.
+
+@@ 3709fdc8e8
+La guía advierte también contra los frameworks que apilan capas. Aceleran el arranque, pero ocultan lo que de verdad ocurre y complican la búsqueda de errores. Un buen plan dice claramente qué herramientas se usan y por qué, para que sepa qué está pagando y qué funciona en su nombre.
+
+@@ fca9f0b72d
+Cómo trabajamos en MADADESK
+
+@@ 569cd7cb3f
+Empezamos por sus tareas. Después de la auditoría gratuita, le entregamos un plan por escrito: las tareas elegidas, las herramientas seleccionadas, las conexiones con su software y los pasos que valida una persona. Si el plan le convence, lo ponemos en marcha, lo probamos con sus casos reales y después lo supervisamos y lo ajustamos.
+
+@@ e061c8e835
+¿Qué diferencia hay entre un flujo de trabajo y un agente de IA?
