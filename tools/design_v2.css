@@ -355,3 +355,11 @@ section#faq h2{ margin-left:auto; margin-right:auto; }
   }
 }
 section > .wrap > .cta-row{ justify-content:center; text-align:center; }
+
+/* Sélecteur de langue : drapeaux ronds, anneau turquoise au survol */
+.lang-switch{ gap:.45rem; }
+.lang-switch a, .lang-switch a[aria-current]{ width:22px; height:22px; padding:0; border-radius:50%; overflow:hidden; display:grid; place-items:center; outline:0; box-shadow:0 0 0 1px rgba(255,255,255,.3); transition:box-shadow .2s ease, transform .2s ease; }
+.lang-switch a{ position:relative; }
+.lang-switch .flag{ position:absolute; left:50%; top:50%; transform:translate(-50%,-50%); width:33px; height:22px; max-width:none; border-radius:0; box-shadow:none; }
+.lang-switch a[aria-current]{ box-shadow:0 0 0 2px #fff; }
+.lang-switch a:hover, .lang-switch a:focus-visible{ box-shadow:0 0 0 2px var(--navy-deep), 0 0 0 4px var(--teal); transform:scale(1.08); outline:0; }
