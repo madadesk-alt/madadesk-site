@@ -1,0 +1,269 @@
+@@ 354342f023
+Starter, Growth o Enterprise: quanti workflow le servono?
+
+@@ 242531a0ec
+Assistenza clienti multilingue: rispondere in francese, spagnolo, italiano o russo senza assumere
+
+@@ f01e38c395
+Audit gratuito: cosa inviarci per ricevere una risposta utile
+
+@@ 8ee60d24af
+24 dicembre 2026
+
+@@ b4320ed3e0
+Che cos'è un workflow con l'IA, come contare quelli di cui ha bisogno e quale piano MADADESK fa al caso suo: Starter, Growth o Enterprise.
+
+@@ 4451d93dd6
+Come rispondere ai clienti nella loro lingua senza assumere: cosa fa bene la traduzione automatica, dove sbaglia e cosa preparare per ogni lingua.
+
+@@ ff0692165f
+Come funziona l'audit gratuito di MADADESK, le informazioni che rendono precisa la risposta e cosa è meglio non inviare in questa fase.
+
+@@ d24f006c98
+Come funziona l'audit gratuito di MADADESK, le informazioni che rendono precisa la risposta e cosa è meglio non inviare in questa fase.
+
+@@ 0e37f7cb1b
+Quale piano scegliere? Conti i suoi workflow con l'IA prima di abbonarsi | MADADESK
+
+@@ 9e58521f3a
+Che cos'è un workflow con l'IA?
+
+@@ 54dd61cbdc
+Un'attività ripetitiva suddivisa in passaggi fissi, eseguita da strumenti di IA sotto la supervisione del nostro team. Per esempio: smistare l'email di un cliente, preparare la risposta, farla rileggere, inviarla.
+
+@@ cef71185e2
+Un'attività ripetitiva suddivisa in passaggi fissi, eseguita da strumenti di IA sotto la supervisione del nostro team. Per esempio: smistare l'email di un cliente, preparare la risposta, farla rileggere, inviarla.
+
+@@ da8c0af8c9
+Come faccio a sapere quanti workflow mi servono?
+
+@@ abc7359ed6
+Faccia un elenco delle attività ripetitive di una settimana normale. Quelle che iniziano sempre allo stesso modo e seguono regole stabili sono candidate. L'audit gratuito le darà poi la suddivisione esatta.
+
+@@ d74f60c192
+Ci sono costi oltre al piano?
+
+@@ 2044f92335
+No. Il piano scelto è ciò che paga. Audit, configurazione, supervisione e aggiustamenti sono inclusi.
+
+@@ 271dd3e6a3
+Pubblicato il 24 dicembre 2026 dal team MADADESK · <a href="§FR§" lang="fr" hreflang="fr">Lire en français</a>
+
+@@ 1b19ff7985
+La domanda che ci fanno più spesso prima di un audit è «Quale piano mi serve?». I nostri piani si distinguono soprattutto per il numero di workflow che mettiamo in funzione per lei. Per scegliere, bisogna sapere che cos'è un workflow e quanti ne ha.
+
+@@ a6f916f651
+Un workflow è un'attività che si ripete
+
+@@ b4fab07cd7
+Un workflow ha un punto di partenza, alcuni passaggi e un risultato. Inizia sempre allo stesso modo. Alcuni di quelli che attiviamo più spesso:
+
+@@ 9fd7f15402
+Arriva l'email di un cliente: l'IA la smista per argomento e urgenza, il nostro team scrive la risposta con il suo aiuto, la rilegge e la invia.
+
+@@ 81995769bc
+Una fattura scade senza essere pagata: parte un sollecito, poi un secondo se non succede nulla.
+
+@@ f880cef154
+Viene pubblicato un video lungo: viene tagliato in clip brevi sottotitolate, pronte da programmare.
+
+@@ c16fe0292e
+Un cliente lascia una recensione: si prepara una risposta, la si rilegge, poi la si pubblica.
+
+@@ 72e5f3738c
+Ciò che richiede il suo giudizio caso per caso, come una contestazione o uno sconto eccezionale, non diventa un workflow. Lo passiamo a lei.
+
+@@ 87878e2467
+Conti i suoi in dieci minuti
+
+@@ 4996cfe2f2
+Prenda una settimana normale e annoti le attività ripetitive che le portano via tempo. Per ciascuna, si faccia due domande: inizia sempre allo stesso modo? Potrebbe spiegarne le regole a un nuovo collega in una pagina? Se entrambe le risposte sono sì, è candidata.
+
+@@ 8da9023a5c
+Non cerchi la precisione. La suddivisione esatta si fa durante l'audit: a volte due attività simili stanno in un solo workflow, a volte un'attività ne richiede due. Il suo elenco serve soprattutto a capire in quale piano si colloca.
+
+@@ 19a62dc755
+Cosa include ogni piano
+
+@@ 642a793395
+<b>Starter, 300 € al mese.</b> Da due a tre workflow, supervisione e manutenzione, un report mensile e assistenza. È adatto a liberi professionisti e piccole realtà che vogliono delegare una o due attività noiose, per esempio le email dei clienti e i solleciti delle fatture.
+
+@@ f792e8d0a3
+<b>Growth, 500 € al mese.</b> Da quattro a sette workflow su più fronti: CRM, contenuti, assistenza clienti, social. È il nostro piano più scelto, per le aziende in cui più reparti perdono tempo in attività ripetitive.
+
+@@ 3d9eda3328
+<b>Enterprise, su preventivo.</b> Agenti IA dedicati alla sua attività, integrazioni su misura, report più dettagliati, un accordo sul livello di servizio (SLA) e un account manager. È per le realtà le cui esigenze non rientrano in un numero standard di workflow.
+
+@@ 83c15e046a
+Cosa includono tutti i piani
+
+@@ 38f3b133e5
+L'audit iniziale.
+
+@@ 393dabede3
+La scelta, la configurazione e l'integrazione degli strumenti.
+
+@@ e0ddf84019
+La supervisione del nostro team.
+
+@@ fb2df60977
+Un resoconto scritto ogni settimana per i primi due mesi.
+
+@@ 2db641a5e1
+Gli aggiornamenti quando esce uno strumento migliore.
+
+@@ a7fd0bd048
+Assistenza via email e chat, 24 ore su 24, 7 giorni su 7.
+
+@@ 84b8e3bfba
+L'accordo di riservatezza.
+
+@@ ea98021643
+Nel dubbio, inizi in piccolo
+
+@@ 19fb069276
+Non c'è un impegno minimo. Se il suo elenco sta tra due piani, inizi con le attività che le costano più tempo, veda come va nelle prime settimane e poi ci parli delle successive. Se ha un'unica esigenza puntuale, è possibile anche un intervento una tantum al posto dell'abbonamento.
+
+@@ cd7371d10e
+Assistenza clienti multilingue: tradurre bene e mantenere il tono giusto | MADADESK
+
+@@ 11b68e3713
+Basta uno strumento di traduzione automatica?
+
+@@ 8eb2c6455c
+Per capire i messaggi in arrivo, spesso sì. Per le risposte inviate è più sicura una rilettura umana: gli errori di registro, di formato o di nome del prodotto il cliente li nota subito.
+
+@@ 564e84f89e
+Bisogna tradurre tutto il sito prima di offrire assistenza multilingue?
+
+@@ d932a4b878
+No. Può rispondere ai clienti nella loro lingua prima di avere il sito tradotto. Inizi dalle lingue in cui riceve già messaggi.
+
+@@ ab450a08a4
+In quali lingue lavora MADADESK?
+
+@@ 4149c3017a
+Francese, inglese, spagnolo, italiano e russo. Il nostro team rilegge ogni risposta prima dell'invio.
+
+@@ 7edbb7199b
+Un cliente che scrive in spagnolo o in italiano si aspetta una risposta nella sua lingua. La traduzione automatica lo rende possibile senza assumere una persona per lingua, a patto di sapere dove sbaglia e di far rileggere ciò che parte.
+
+@@ 72f3949135
+Cosa fa bene la traduzione automatica
+
+@@ ce23d9462b
+Prima di tutto, capire un messaggio in arrivo. Un'email in russo o in italiano diventa leggibile in pochi secondi, così si può smistarla e sapere cosa rispondere. Per frasi semplici e fattuali, come un tempo di consegna o un numero di tracciamento, il risultato in genere è corretto.
+
+@@ 1525c71263
+<b>Il registro.</b> Molte lingue hanno un «tu» formale e uno informale: francese (tu, vous), spagnolo (tú, usted), italiano (tu, Lei) e russo (ты, вы). Uno strumento può passare dall'uno all'altro a metà risposta, oppure dare del tu a un cliente che le ha dato del Lei. Si nota subito.
+
+@@ c20aa447cd
+<b>I nomi dei suoi prodotti.</b> Il nome di una linea o di un piano può essere tradotto quando non dovrebbe.
+
+@@ 44d0a29a0b
+<b>I formati.</b> Date, prezzi e indirizzi non si scrivono ovunque allo stesso modo: €1,234.50 in inglese, 1 234,50 € in francese. Un errore di formato su un importo crea vera confusione.
+
+@@ 3c258812a5
+<b>Il tono.</b> Una formula cortese in una lingua può suonare secca o troppo cerimoniosa una volta tradotta parola per parola.
+
+@@ 36618c0cc2
+Cosa preparare per ogni lingua
+
+@@ 1399e7b175
+Un glossario: i nomi dei prodotti e i termini che non si traducono, nella loro forma ufficiale.
+
+@@ c08bef9e41
+Il registro da usare di default in ogni lingua.
+
+@@ 5ad022c614
+Le sue risposte tipo, tradotte e poi rilette una volta da qualcuno che conosce bene la lingua. Diventano poi la base per le risposte successive.
+
+@@ 90476d5f0c
+Una regola semplice: rispondere nella lingua del cliente, anche se il suo sito non esiste in quella lingua.
+
+@@ bf60392551
+I casi da passare a lei qualunque sia la lingua: contestazioni, richieste legali, rimborsi importanti.
+
+@@ 4f7243d8f3
+Rileggere prima di inviare
+
+@@ 579800bc1c
+La traduzione automatica fa risparmiare tempo sulla prima bozza. L'ultima parola deve spettare a qualcuno che legge la lingua, soprattutto con un cliente scontento: un controsenso nella risposta a un reclamo costa più del tempo risparmiato.
+
+@@ f60955b136
+Come lavoriamo in MADADESK
+
+@@ 2490533b34
+Lavoriamo in francese, inglese, spagnolo, italiano e russo. L'IA smista i messaggi in arrivo e prepara una prima bozza nella lingua del cliente. Il nostro team scrive la risposta con il suo aiuto, la rilegge e la invia. Le sue risposte tipo e il glossario vengono impostati durante la configurazione, e il nostro team, distribuito su più fusi orari, copre le notti e i fine settimana.
+
+@@ 38e5c2b777
+Audit di automazione gratuito: le informazioni da preparare | MADADESK
+
+@@ 7c13b014c7
+L'audit è davvero gratuito?
+
+@@ c27fd33b97
+Sì, e non la impegna a nulla. Riceve l'elenco di ciò che si può automatizzare nella sua attività, che continui o meno con noi.
+
+@@ 231576a872
+Sì, e non la impegna a nulla. Riceve l'elenco di ciò che si può automatizzare nella sua attività, che continui o meno con noi.
+
+@@ 22f5d5e71c
+Bisogna prenotare una chiamata o una videochiamata?
+
+@@ 14db013a1d
+No. Tutto si fa per iscritto, tramite modulo o email. Le rispondiamo via email entro 24 ore.
+
+@@ 1fe43c3729
+Devo darvi degli accessi per l'audit?
+
+@@ c12f734c84
+No. Basta una descrizione delle sue attività, dei volumi e degli strumenti. Gli accessi si impostano solo se decide di proseguire, dopo la firma dell'accordo di riservatezza.
+
+@@ 32b13fed87
+Il nostro audit si fa interamente per iscritto: compila il modulo o ci scrive, e le rispondiamo via email entro 24 ore, senza chiamate da fissare. Più il suo messaggio è preciso, più lo sarà la nostra risposta. Ecco cosa ci aiuta, e cosa può tenere per sé.
+
+@@ 3901d06f5e
+Un elenco di ciò che si può automatizzare nella sua attività e di quanto potrebbe farle risparmiare. Lo tiene anche se non va oltre: l'audit non la impegna a nulla.
+
+@@ 0243019dc5
+Le informazioni che fanno la differenza
+
+@@ ab24ff9d36
+<b>Le attività che si ripetono.</b> Le descriva come le spiegherebbe a un collega: «rispondo alle domande sui tempi di consegna», «sollecito le fatture in ritardo il lunedì». Basta una frase per attività.
+
+@@ 5bde174d09
+<b>I volumi.</b> Basta un ordine di grandezza: quante email di clienti al mese, ordini, fatture, video. Il volume spesso cambia il modo di affrontare un'attività.
+
+@@ 84c0c8432f
+<b>I suoi strumenti.</b> La sua posta, il suo CRM, il suo negozio online (Shopify, WooCommerce, Prestashop), Google Workspace, Slack, Notion. Lavoriamo dentro ciò che usa già, quindi dobbiamo sapere di cosa si tratta.
+
+@@ 17fb22e524
+<b>Le lingue dei suoi clienti.</b> Lavoriamo in francese, inglese, spagnolo, italiano e russo.
+
+@@ 6a3efa64e7
+<b>Gli orari da coprire.</b> Se i suoi clienti scrivono di notte o nel fine settimana, ce lo dica: orienta l'impostazione.
+
+@@ c61b5adaa6
+<b>Ciò che non deve mai partire senza di lei.</b> Un rimborso oltre una certa cifra, un gesto commerciale, una risposta a un giornalista. Questi limiti fanno parte del piano fin dall'inizio.
+
+@@ 9ffa6fec8d
+Uno o due esempi reali, ripuliti
+
+@@ 1b6d7e3602
+Due o tre messaggi tipici dei clienti ci aiutano a valutare il tono e la complessità del lavoro. Prima tolga nomi, indirizzi, numeri d'ordine e qualsiasi dato personale: in questa fase non ci servono, e il GDPR le chiede di condividere solo il necessario.
+
+@@ 4dad3ee2a8
+Cosa non inviare
+
+@@ 1abb9105c7
+Nessuna password, nessun codice di accesso, nessuna esportazione completa del suo elenco clienti. L'audit si basa sulla descrizione della sua attività. Gli accessi si impostano più avanti, solo se decide di proseguire, nell'ambito di un accordo di riservatezza firmato.
+
+@@ 4ef9217b54
+E dopo?
+
+@@ fd8b8176d6
+Se la risposta la convince, l'avvio richiede meno di una settimana: scegliamo gli strumenti, li colleghiamo, li testiamo sui suoi casi reali e poi li monitoriamo. Per i primi due mesi riceve un resoconto scritto ogni settimana. Se non la convince, tiene l'elenco e finisce lì.
+
+@@ 0ea51e3a00
+<a href="/en/#rdv">Richiedere il mio audit gratuito</a>
