@@ -1,0 +1,269 @@
+@@ 354342f023
+Starter, Growth o Enterprise: ¿cuántos flujos de trabajo necesita?
+
+@@ 242531a0ec
+Atención al cliente multilingüe: responder en francés, español, italiano o ruso sin contratar
+
+@@ f01e38c395
+Auditoría gratuita: qué enviarnos para obtener una respuesta útil
+
+@@ 8ee60d24af
+24 de diciembre de 2026
+
+@@ b4320ed3e0
+Qué es un flujo de trabajo con IA, cómo contar los que necesita y qué plan de MADADESK se ajusta a su caso: Starter, Growth o Enterprise.
+
+@@ 4451d93dd6
+Cómo responder a sus clientes en su idioma sin contratar: lo que la traducción automática hace bien, dónde se equivoca y qué preparar para cada idioma.
+
+@@ ff0692165f
+Cómo funciona la auditoría gratuita de MADADESK, la información que hace precisa la respuesta y lo que es mejor no enviar en esta fase.
+
+@@ d24f006c98
+Cómo funciona la auditoría gratuita de MADADESK, la información que hace precisa la respuesta y lo que es mejor no enviar en esta fase.
+
+@@ 0e37f7cb1b
+¿Qué plan elegir? Cuente sus flujos de trabajo con IA antes de suscribirse | MADADESK
+
+@@ 9e58521f3a
+¿Qué es un flujo de trabajo con IA?
+
+@@ 54dd61cbdc
+Una tarea repetitiva dividida en pasos fijos, que ejecutan herramientas de IA bajo la supervisión de nuestro equipo. Por ejemplo: clasificar un email de un cliente, preparar la respuesta, hacerla revisar y enviarla.
+
+@@ cef71185e2
+Una tarea repetitiva dividida en pasos fijos, que ejecutan herramientas de IA bajo la supervisión de nuestro equipo. Por ejemplo: clasificar un email de un cliente, preparar la respuesta, hacerla revisar y enviarla.
+
+@@ da8c0af8c9
+¿Cómo sé cuántos flujos de trabajo necesito?
+
+@@ abc7359ed6
+Haga una lista de las tareas repetitivas de una semana normal. Las que siempre empiezan igual y siguen reglas estables son candidatas. Después, la auditoría gratuita le da el desglose exacto.
+
+@@ d74f60c192
+¿Hay costes además del plan?
+
+@@ 2044f92335
+No. El plan que elige es lo que paga. La auditoría, la configuración, la supervisión y los ajustes están incluidos.
+
+@@ 271dd3e6a3
+Publicado el 24 de diciembre de 2026 por el equipo de MADADESK · <a href="§FR§" lang="fr" hreflang="fr">Lire en français</a>
+
+@@ 1b19ff7985
+La pregunta que más nos hacen antes de una auditoría es «¿Qué plan necesito?». Nuestros planes se diferencian sobre todo por el número de flujos de trabajo que ponemos en marcha para usted. Para elegir, hay que saber qué es un flujo de trabajo y cuántos tiene.
+
+@@ a6f916f651
+Un flujo de trabajo es una tarea que se repite
+
+@@ b4fab07cd7
+Un flujo de trabajo tiene un punto de partida, unos pocos pasos y un resultado. Siempre empieza de la misma manera. Algunos de los que más ponemos en marcha:
+
+@@ 9fd7f15402
+Llega un email de un cliente: la IA lo clasifica por tema y urgencia, nuestro equipo redacta la respuesta con su ayuda, la revisa y la envía.
+
+@@ 81995769bc
+Una factura vence sin pagar: sale un recordatorio y, si no pasa nada, un segundo.
+
+@@ f880cef154
+Se publica un vídeo largo: se corta en clips cortos subtitulados, listos para programar.
+
+@@ c16fe0292e
+Un cliente deja una reseña: se prepara una respuesta, se revisa y se publica.
+
+@@ 72e5f3738c
+Lo que requiere su criterio caso por caso, como un litigio o un descuento excepcional, no se convierte en un flujo de trabajo. Se lo pasamos a usted.
+
+@@ 87878e2467
+Cuente los suyos en diez minutos
+
+@@ 4996cfe2f2
+Tome una semana normal y anote las tareas repetitivas que le quitan tiempo. Para cada una, hágase dos preguntas: ¿empieza siempre de la misma manera? ¿Podría explicar sus reglas a un nuevo compañero en una página? Si las dos respuestas son sí, es candidata.
+
+@@ 8da9023a5c
+No busque la precisión. El desglose exacto se hace durante la auditoría: a veces dos tareas parecidas caben en un solo flujo de trabajo, a veces una tarea necesita dos. Su lista sirve sobre todo para saber en qué plan se sitúa.
+
+@@ 19a62dc755
+Qué incluye cada plan
+
+@@ 642a793395
+<b>Starter, 300 € al mes.</b> De dos a tres flujos de trabajo, supervisión y mantenimiento, un informe mensual y soporte. Conviene a autónomos y pequeñas empresas que quieren delegar una o dos tareas pesadas, por ejemplo los emails de clientes y los recordatorios de facturas.
+
+@@ f792e8d0a3
+<b>Growth, 500 € al mes.</b> De cuatro a siete flujos de trabajo en varios frentes: CRM, contenido, atención al cliente, redes sociales. Es nuestro plan más elegido, para empresas en las que varios equipos pierden tiempo en trabajo repetitivo.
+
+@@ 3d9eda3328
+<b>Enterprise, presupuesto a medida.</b> Agentes de IA dedicados a su actividad, integraciones a medida, informes más detallados, un acuerdo de nivel de servicio (SLA) y un account manager. Es para organizaciones cuyas necesidades no caben en un número estándar de flujos de trabajo.
+
+@@ 83c15e046a
+Lo que incluyen todos los planes
+
+@@ 38f3b133e5
+La auditoría inicial.
+
+@@ 393dabede3
+La elección, la configuración y la integración de las herramientas.
+
+@@ e0ddf84019
+La supervisión de nuestro equipo.
+
+@@ fb2df60977
+Un informe escrito cada semana durante los dos primeros meses.
+
+@@ 2db641a5e1
+Las actualizaciones cuando sale una herramienta mejor.
+
+@@ a7fd0bd048
+Soporte por email y chat, 24/7.
+
+@@ 84b8e3bfba
+El acuerdo de confidencialidad.
+
+@@ ea98021643
+Si duda, empiece por poco
+
+@@ 19fb069276
+No hay compromiso mínimo. Si su lista está entre dos planes, empiece por las tareas que más tiempo le cuestan, vea cómo funciona todo durante las primeras semanas y luego háblenos de las siguientes. Si tiene una sola necesidad puntual, también es posible un proyecto único en lugar de una suscripción.
+
+@@ cd7371d10e
+Atención al cliente multilingüe: traducir bien y mantener el tono adecuado | MADADESK
+
+@@ 11b68e3713
+¿Basta con una herramienta de traducción automática?
+
+@@ 8eb2c6455c
+Para entender los mensajes entrantes, a menudo sí. Para las respuestas que envía, es más seguro que una persona las revise: los errores de tratamiento, de formato o de nombre de producto saltan a la vista del cliente.
+
+@@ 564e84f89e
+¿Hay que traducir toda la web antes de ofrecer atención multilingüe?
+
+@@ d932a4b878
+No. Puede responder a los clientes en su idioma antes de tener la web traducida. Empiece por los idiomas en los que ya recibe mensajes.
+
+@@ ab450a08a4
+¿En qué idiomas trabaja MADADESK?
+
+@@ 4149c3017a
+Francés, inglés, español, italiano y ruso. Nuestro equipo revisa cada respuesta antes de enviarla.
+
+@@ 7edbb7199b
+Un cliente que escribe en español o en italiano espera una respuesta en su idioma. La traducción automática lo hace posible sin contratar a una persona por idioma, siempre que sepa dónde se equivoca y que alguien revise lo que sale.
+
+@@ 72f3949135
+Lo que la traducción automática hace bien
+
+@@ ce23d9462b
+Ante todo, entender un mensaje entrante. Un email en ruso o en italiano se vuelve legible en segundos, lo que permite clasificarlo y saber qué responder. Para frases sencillas y factuales, como un plazo de entrega o un número de seguimiento, el resultado suele ser correcto.
+
+@@ 1525c71263
+<b>El tratamiento.</b> Muchos idiomas tienen un «tú» formal y uno informal: francés (tu, vous), español (tú, usted), italiano (tu, Lei) y ruso (ты, вы). Una herramienta puede pasar de uno a otro a mitad de respuesta, o tutear a un cliente que le ha tratado de usted. Se nota enseguida.
+
+@@ c20aa447cd
+<b>Los nombres de sus productos.</b> El nombre de una gama o de un plan puede acabar traducido cuando no debería.
+
+@@ 44d0a29a0b
+<b>Los formatos.</b> Fechas, precios y direcciones no se escriben igual en todas partes: €1,234.50 en inglés, 1 234,50 € en francés. Un error de formato en un importe crea una confusión real.
+
+@@ 3c258812a5
+<b>El tono.</b> Una fórmula educada en un idioma puede sonar seca o demasiado ceremoniosa una vez traducida palabra por palabra.
+
+@@ 36618c0cc2
+Qué preparar para cada idioma
+
+@@ 1399e7b175
+Un glosario: los nombres de productos y los términos que no se traducen, en su forma oficial.
+
+@@ c08bef9e41
+El tratamiento que se usa por defecto en cada idioma.
+
+@@ 5ad022c614
+Sus respuestas tipo, traducidas y revisadas una vez por alguien que domine el idioma. Después sirven de base para las siguientes respuestas.
+
+@@ 90476d5f0c
+Una regla sencilla: responder en el idioma del cliente, aunque su web no exista en ese idioma.
+
+@@ bf60392551
+Los casos que se le pasan a usted sea cual sea el idioma: litigios, solicitudes jurídicas, reembolsos importantes.
+
+@@ 4f7243d8f3
+Revisar antes de enviar
+
+@@ 579800bc1c
+La traducción automática ahorra tiempo en el primer borrador. La última palabra debe tenerla alguien que lea el idioma, sobre todo con un cliente descontento: un contrasentido en la respuesta a una reclamación cuesta más que el tiempo ahorrado.
+
+@@ f60955b136
+Cómo lo hacemos en MADADESK
+
+@@ 2490533b34
+Trabajamos en francés, inglés, español, italiano y ruso. La IA clasifica los mensajes entrantes y prepara un primer borrador en el idioma del cliente. Nuestro equipo redacta la respuesta con su ayuda, la revisa y la envía. Sus respuestas tipo y su glosario se preparan durante la configuración, y nuestro equipo, repartido en varias zonas horarias, cubre las noches y los fines de semana.
+
+@@ 38e5c2b777
+Auditoría de automatización gratuita: la información que conviene preparar | MADADESK
+
+@@ 7c13b014c7
+¿La auditoría es realmente gratuita?
+
+@@ c27fd33b97
+Sí, y no le compromete a nada. Recibe la lista de lo que se puede automatizar en su empresa, siga o no con nosotros.
+
+@@ 231576a872
+Sí, y no le compromete a nada. Recibe la lista de lo que se puede automatizar en su empresa, siga o no con nosotros.
+
+@@ 22f5d5e71c
+¿Hay que reservar una llamada o una videollamada?
+
+@@ 14db013a1d
+No. Todo se hace por escrito, por formulario o email. Le respondemos por email en menos de 24 horas.
+
+@@ 1fe43c3729
+¿Tengo que darles accesos para la auditoría?
+
+@@ c12f734c84
+No. Basta con una descripción de sus tareas, volúmenes y herramientas. Los accesos solo se configuran si decide seguir adelante, después de firmar el acuerdo de confidencialidad.
+
+@@ 32b13fed87
+Nuestra auditoría se hace íntegramente por escrito: rellena el formulario o nos escribe, y le respondemos por email en menos de 24 horas, sin llamadas que cuadrar. Cuanto más preciso sea su mensaje, más precisa será nuestra respuesta. Esto es lo que nos ayuda, y lo que puede guardarse para usted.
+
+@@ 3901d06f5e
+Una lista de lo que se puede automatizar en su empresa y de lo que eso podría ahorrarle. Se la queda aunque no vaya más allá: la auditoría no le compromete a nada.
+
+@@ 0243019dc5
+La información que marca la diferencia
+
+@@ ab24ff9d36
+<b>Las tareas que se repiten.</b> Descríbalas como se las explicaría a un compañero: «respondo a las preguntas sobre plazos de entrega», «reclamo las facturas atrasadas los lunes». Basta una frase por tarea.
+
+@@ 5bde174d09
+<b>Los volúmenes.</b> Basta con un orden de magnitud: cuántos emails de clientes al mes, pedidos, facturas, vídeos. El volumen a menudo cambia la manera de abordar una tarea.
+
+@@ 84c0c8432f
+<b>Sus herramientas.</b> Su correo, su CRM, su tienda (Shopify, WooCommerce, Prestashop), Google Workspace, Slack, Notion. Trabajamos dentro de lo que ya usa, así que necesitamos saber qué es.
+
+@@ 17fb22e524
+<b>Los idiomas de sus clientes.</b> Trabajamos en francés, inglés, español, italiano y ruso.
+
+@@ 6a3efa64e7
+<b>El horario que hay que cubrir.</b> Si sus clientes escriben de noche o el fin de semana, díganoslo: orienta la puesta en marcha.
+
+@@ c61b5adaa6
+<b>Lo que nunca debe salir sin usted.</b> Un reembolso por encima de cierto importe, un gesto comercial, una respuesta a un periodista. Estos límites forman parte del plan desde el principio.
+
+@@ 9ffa6fec8d
+Uno o dos ejemplos reales, limpios
+
+@@ 1b6d7e3602
+Dos o tres mensajes típicos de clientes nos ayudan a juzgar el tono y la complejidad del trabajo. Quite antes los nombres, direcciones, números de pedido y cualquier dato personal: en esta fase no los necesitamos, y el RGPD le pide compartir solo lo necesario.
+
+@@ 4dad3ee2a8
+Lo que no hay que enviar
+
+@@ 1abb9105c7
+Ninguna contraseña, ningún código de acceso, ninguna exportación completa de su lista de clientes. La auditoría se hace a partir de una descripción de su actividad. Los accesos se configuran más tarde, solo si decide seguir, en el marco de un acuerdo de confidencialidad firmado.
+
+@@ 4ef9217b54
+¿Y después?
+
+@@ fd8b8176d6
+Si la respuesta le convence, la puesta en marcha lleva menos de una semana: elegimos las herramientas, las conectamos, las probamos con sus casos reales y luego las supervisamos. Durante los dos primeros meses, recibe un informe escrito cada semana. Si no le convence, se queda con la lista y ahí termina todo.
+
+@@ 0ea51e3a00
+<a href="/en/#rdv">Solicitar mi auditoría gratuita</a>
