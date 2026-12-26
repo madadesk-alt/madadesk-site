@@ -70,8 +70,8 @@ Email
 @@ 8766cde612
 Hosting
 
-@@ 317e314425
-Il sito è ospitato da Hostinger. <span class="ph">[Verificare l'entità esatta sulla fattura Hostinger. Per la maggior parte dei paesi: Hostinger International Ltd, 61 Lordou Vironos Street, 6023 Larnaca, Cipro]</span>. Sito: <a href="https://www.hostinger.com">hostinger.com</a>.
+@@ 54369d1621
+Il sito è ospitato da Hostinger International Ltd, 61 Lordou Vironos Street, 6023 Larnaca, Cipro. Sito web: <a href="https://www.hostinger.com">hostinger.com</a>.
 
 @@ 3e694b7e8d
 Proprietà intellettuale
