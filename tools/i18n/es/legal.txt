@@ -28,9 +28,6 @@ Microempresa (empresario individual)
 @@ 0eacd1acf0
 Domicilio social
 
-@@ ea81de907c
-<span class="ph">[dirección completa]</span>, Madagascar
-
 @@ d137d4b271
 Número de identificación fiscal (NIF)
 
@@ -42,12 +39,6 @@ Email
 
 @@ 1dd65b07db
 =
-
-@@ cf6155c559
-Director de la publicación
-
-@@ 4d0b0353b4
-<span class="ph">[Nombre y apellidos]</span>, <span class="ph">[gerente / cargo]</span>.
 
 @@ 8766cde612
 Alojamiento
@@ -267,3 +258,6 @@ Estas condiciones se rigen por <span class="ph">[la ley malgache]</span>. En cas
 
 @@ 057e468a9b
 <a href="/en/legal-notice/">Aviso legal</a><a href="/en/terms/" aria-current="page">Condiciones</a><a href="/en/privacy/">Privacidad</a><a href="mailto:contact@madadesk.agency">Contacto</a>
+
+@@ db5f17a687
+VT21 Haute Ville, Antananarivo, Madagascar
