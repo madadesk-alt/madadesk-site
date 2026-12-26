@@ -66,7 +66,7 @@ TPL='''<!DOCTYPE html>
 SOC=f'''<dl>
 <dt>Nom commercial</dt><dd>MADADESK</dd>
 <dt>Forme juridique</dt><dd>Micro-entreprise (entreprise individuelle)</dd>
-<dt>Siège social</dt><dd>{ph("adresse complète")}, Madagascar</dd>
+<dt>Siège social</dt><dd>VT21 Haute Ville, Antananarivo, Madagascar</dd>
 <dt>NIF</dt><dd>3003962200</dd>
 <dt>STAT</dt><dd>70209-11-2024-0-03427</dd>
 <dt>Email</dt><dd><a href="mailto:contact@madadesk.agency">contact@madadesk.agency</a></dd>
@@ -75,8 +75,6 @@ SOC=f'''<dl>
 mentions=f'''<h2>Éditeur du site</h2>
 <p>Le site madadesk.agency est édité par :</p>
 {SOC}
-<h2>Directeur de la publication</h2>
-<p>{ph("Prénom Nom")}, {ph("gérant / fonction")}.</p>
 <h2>Hébergement</h2>
 <p>Le site est hébergé par Hostinger. {ph("Entité exacte à vérifier sur votre facture Hostinger, selon le pays de votre compte. Pour la plupart des pays, il s'agit de : Hostinger International Ltd, 61 Lordou Vironos Street, 6023 Larnaca, Chypre")}. Site : <a href="https://www.hostinger.com">hostinger.com</a>.</p>
 <h2>Propriété intellectuelle</h2>
@@ -163,7 +161,7 @@ TPL_EN = (TPL.replace('<html lang="fr">','<html lang="en">')
 SOC_EN=f'''<dl>
 <dt>Trade name</dt><dd>MADADESK</dd>
 <dt>Legal form</dt><dd>Micro-enterprise (sole proprietorship)</dd>
-<dt>Registered office</dt><dd>{ph("full address")}, Madagascar</dd>
+<dt>Registered office</dt><dd>VT21 Haute Ville, Antananarivo, Madagascar</dd>
 <dt>Tax ID (NIF)</dt><dd>3003962200</dd>
 <dt>Statistical no. (STAT)</dt><dd>70209-11-2024-0-03427</dd>
 <dt>Email</dt><dd><a href="mailto:contact@madadesk.agency">contact@madadesk.agency</a></dd>
@@ -171,8 +169,6 @@ SOC_EN=f'''<dl>
 notice_en=f'''<h2>Publisher</h2>
 <p>The website madadesk.agency is published by:</p>
 {SOC_EN}
-<h2>Publication director</h2>
-<p>{ph("First and last name")}, {ph("manager / role")}.</p>
 <h2>Hosting</h2>
 <p>The website is hosted by Hostinger. {ph("Check the exact entity on your Hostinger invoice. For most countries: Hostinger International Ltd, 61 Lordou Vironos Street, 6023 Larnaca, Cyprus")}. Website: <a href="https://www.hostinger.com">hostinger.com</a>.</p>
 <h2>Intellectual property</h2>
