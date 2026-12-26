@@ -70,8 +70,8 @@ Email
 @@ 8766cde612
 Хостинг
 
-@@ 317e314425
-Сайт размещён на хостинге Hostinger. <span class="ph">[Уточните точное юрлицо в счёте Hostinger. Для большинства стран: Hostinger International Ltd, 61 Lordou Vironos Street, 6023 Larnaca, Кипр]</span>. Сайт: <a href="https://www.hostinger.com">hostinger.com</a>.
+@@ 54369d1621
+Сайт размещён на хостинге Hostinger International Ltd, 61 Lordou Vironos Street, 6023 Larnaca, Кипр. Сайт: <a href="https://www.hostinger.com">hostinger.com</a>.
 
 @@ 3e694b7e8d
 Интеллектуальная собственность
