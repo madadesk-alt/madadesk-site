@@ -55,9 +55,6 @@
 @@ 0eacd1acf0
 Юридический адрес
 
-@@ ea81de907c
-<span class="ph">[полный адрес]</span>, Мадагаскар
-
 @@ d137d4b271
 Налоговый номер (NIF)
 
@@ -69,12 +66,6 @@ Email
 
 @@ 1dd65b07db
 =
-
-@@ cf6155c559
-Ответственный за публикацию
-
-@@ 4d0b0353b4
-<span class="ph">[Имя и фамилия]</span>, <span class="ph">[руководитель / должность]</span>.
 
 @@ 8766cde612
 Хостинг
@@ -294,3 +285,6 @@ MADADESK использует необходимые средства, чтоб�
 
 @@ 057e468a9b
 <a href="/en/legal-notice/">Правовая информация</a><a href="/en/terms/" aria-current="page">Условия</a><a href="/en/privacy/">Конфиденциальность</a><a href="mailto:contact@madadesk.agency">Контакты</a>
+
+@@ db5f17a687
+VT21 Haute Ville, Антананариву, Мадагаскар
