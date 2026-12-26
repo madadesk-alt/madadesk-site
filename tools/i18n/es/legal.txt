@@ -43,8 +43,8 @@ Email
 @@ 8766cde612
 Alojamiento
 
-@@ 317e314425
-El sitio web está alojado por Hostinger. <span class="ph">[Compruebe la entidad exacta en su factura de Hostinger. Para la mayoría de los países: Hostinger International Ltd, 61 Lordou Vironos Street, 6023 Larnaca, Chipre]</span>. Sitio web: <a href="https://www.hostinger.com">hostinger.com</a>.
+@@ 54369d1621
+El sitio web está alojado por Hostinger International Ltd, 61 Lordou Vironos Street, 6023 Larnaca, Chipre. Sitio web: <a href="https://www.hostinger.com">hostinger.com</a>.
 
 @@ 3e694b7e8d
 Propiedad intelectual
